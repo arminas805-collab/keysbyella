@@ -48,3 +48,6 @@ Source: vidIQ outlier search (IG + TikTok), 3 queries. Credits left: ~81.
 - Play melodies in a lower, warmer register: transpose melodies down 1-2 octaves where the tune sits above C6; keep left hand in the bass/tenor range.
 - Add light room reverb, gentle velocity variation and slight timing humanisation; normalise loudness (about -14 LUFS) and roll off harsh highs (low-pass around 8-10 kHz or gentle high-shelf cut).
 - Check each render by listening/spectrum before posting; reject if it sounds bright, plinky or metallic.
+
+## 2026-11-29 (run 2)
+Part B skipped: vidIQ balance 26 (< 40 threshold, reset 2026-12-05). No new trend data; use 2026-11-23 to 11-29 findings (falling-note "6 weeks to learn this", Carol of the Bells, comment-keyword CTA).

@@ -92,3 +92,19 @@ Research: no new Reels algorithm announcement found (only feed personalization c
 Schedule change: none. WARNING: render queue nearly empty; briefs 14-25 need rendering.
 
 Next 24h: (1) Carol of the Bells one-finger, B; (2) Jingle Bells part 2, C; (3) vi-IV-I-V + left hand, A. Briefs 22-25 in next_briefs.md.
+
+## 2026-11-29 (scheduled run 2, vidIQ owner insights)
+Data: 41 followers; 14d views 21,900, reach 16,739 (follower time series empty = missing, not zero). Reels call truncated at 12 reels (limit); older ones as in earlier notes.
+
+Top 3 (views | saves+shares/view | watched %): Canon in D chords 1,860 | 1.9% | 32%; Joy to the World 1,377 | 1.7% | 22%; Merry Christmas 1,342 | 3.0% | 20%. Next: ii-V-I 1,341 (1.7%, skip 51.5%), chord loop 1,311 (best watched 40%, 7 shares, 15 saves).
+Bottom 3: Silent Night 288 (0.7%, skip 67%); three pedals 319 (11s, skip 75%); Twinkle 457 (0.7%, 15% watched). Greensleeves 525 (0.2%, ~1 day old, may lag).
+
+More of: chord-progression tutorials (best watched %, skip 47-53%), jazz ii-V-I, Christmas sing-along tunes in B/C slots.
+Drop: kids/very-basic songs (Twinkle, Silent Night), explainers, 10:07 UTC slot for now (A median ~386 vs B ~1,300; recheck 12-03).
+
+New reel ideas:
+1. hook "4 chords, 100 songs, part 2": vi-IV-I-V + left hand. caption: "same loop, new songs. save it and try it tonight"
+2. hook "6 weeks to learn this": Carol of the Bells falling-note. caption: "this one sounds so good once you know it. comment BELLS for the notes"
+3. hook "wait for it...": Canon in D chord loop at double speed. caption: "damn, this sounds beautiful"
+
+Queue order: Carol/Jingle Bells pt 2 (B), Canon part 2 (C), jazz ii-V-I variants (C), chord loops (B); keep Christmas songs first until Dec 25; push pure beginner songs (Twinkle, Silent Night, Greensleeves) to the end.
