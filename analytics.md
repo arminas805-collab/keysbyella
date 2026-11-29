@@ -77,3 +77,18 @@ Research: no Reels ranking change found; only Instagram's 90-minute long-form "F
 Schedule change: none. WARNING: queue is down to files 30, 32, 33 (+20 from 12-01), about 1 day. Briefs 14-21 need rendering.
 
 Next 24h: (1) O Come All Ye Faithful falling-note, B; (2) Moonlight Sonata every-note-and-finger, C; (3) I-V-vi-IV + left hand, A (slot control). Briefs 18-21 in next_briefs.md.
+
+## 2026-11-29
+Data: 22 reels, 41 followers (+1), 30d views 25,479, reach 19,211. Median reel 1,300, winner bar 2,600: no winner (Für Elise 2,328 = 1.8x).
+
+Best: Für Elise falling-note 2,328 (44 saves, 19 shares); 88 keys 2,064; Canon in D chords 1,860 (36 saves+shares). Worst: grand vs upright 201, find C 244, Silent Night 287 (A, 67% skip), pedals 319. Young: Greensleeves 369 (00:09 today), chord loop 1,275 (B, 24h+ nearly).
+
+Slots (UTC, automated since 11-23, 6 days): A 10:07 median 353 (n=6); B 17:07 1,320 (n=6); C 00:07 1,348 (n=6, 2 young). A = 27% of B, but under 10 days: no change. Re-check 2026-12-03; if A still under 60% of B, move A 10:07 -> 12:07 UTC.
+
+Types (avg views | saves+shares/view): chord 1,367 | 1.8%; jazz 1,362 | 2.0%; satisfying 1,358 | 0.4%; falling-note 1,087 | 1.9%; Christmas 1,014 | 1.9%; explainers 912 (median 347) | 0.6%. Chords and jazz most consistent; falling-note swings with hook/slot (Twinkle in A 387, Ode to Joy in B 1,264).
+
+Research: no new Reels algorithm announcement found (only feed personalization controls, April repost rules). Outlier search (balance 31 -> 26): "Jingle Bells Part 1" falling-note 77.6K for a 6.7K account (35x), Carol of the Bells one-finger 466K-1.1M, "simple left-hand progression" 90K. Next paid search needs balance above 25: only after 12-05 reset.
+
+Schedule change: none. WARNING: render queue nearly empty; briefs 14-25 need rendering.
+
+Next 24h: (1) Carol of the Bells one-finger, B; (2) Jingle Bells part 2, C; (3) vi-IV-I-V + left hand, A. Briefs 22-25 in next_briefs.md.

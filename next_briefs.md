@@ -166,3 +166,34 @@ Basis: 20 reels, median 1,317 views, winner bar 2,633: none (Für Elise 2,324 = 
 - Caption: "c g am f. same chords, now it sounds like a real song. save it 🎹"
 - Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pianotok
 - Slot: A (10:07 UTC), deliberately a proven format to separate slot effect from content effect
+
+## 2026-11-29
+Basis: 22 reels, median 1,300 views, winner bar 2,600: none (Für Elise 2,328 = 1.8x). Types (avg views | saves+shares/view): chord 1,367 | 1.8%; jazz 1,362 | 2.0%; falling-note 1,087 (median 826) | 1.9%; Christmas 1,014 | 1.9%; satisfying 1,358 | 0.4%; explainers 912 (median 347) | 0.6%. Slot A median 353 vs B 1,320 vs C 1,348 (n=6 each, 6 days). Outlier search (5 credits, balance 31 -> 26): @aupiano.fr "All I Want For Christmas" falling-note 3.6M (avoid, copyrighted audio); @perfectpianoreels "Jingle Bells Part 1" 77.6K (35x, 6.7K followers, numbered part series, sound from 0.0s); @keys.beginners / @linakeyboard "Carol of the Bells" numbered-key one-finger 466K-1.1M; @ryanaudy "simple left-hand chord progression" 90K.
+
+### Brief 22: Carol of the Bells, one-finger part 1 (PD, Leontovych 1914)
+- Format: falling-note or top-down, only the 4-note motif (3-2-3-1) looped, then the full phrase; sound from 0.0s, ~20s, loops
+- Hook (yellow, frame 0): "carol of the bells. one finger"
+- Caption: "the 4 notes everyone knows. save it and play it tonight 🎄"
+- Hashtags: #carolofthebells #christmaspiano #pianotutorial #easypiano #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 23: Jingle Bells part 2 (PD, Pierpont 1857), numbered series
+- Format: falling-note, second half of the melody, "part 2" in title, sound from 0.0s, ~25s
+- Hook: "jingle bells part 2. the hard part is easy"
+- Caption: "part 1 is on my page. save both 🎄"
+- Hashtags: #jinglebells #christmaspiano #pianotutorial #learnpiano #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 24: Canon in D, left hand added (chord template, best automated 1,860)
+- Format: top-down, D A Bm F#m G D G A, left-hand octaves + right-hand triads, chord names small, ~30s
+- Hook: "canon in d. now add the left hand"
+- Caption: "same chords, now it sounds like a real song. save it 🎹"
+- Hashtags: #canonind #pianochords #chordprogression #learnpiano #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 25: vi-IV-I-V sad progression, left-hand pattern (generic)
+- Format: chord template, Am F C G, simple broken-chord left hand, ~30s
+- Hook: "the saddest 4 chords in pop. now add this left hand"
+- Caption: "am f c g. save it and try it tonight 🎹"
+- Hashtags: #pianochords #sadsongs #chordprogression #learnpiano #pianotok
+- Slot: A (10:07 UTC) as slot-A control with a proven format (title text + sound at frame 0)
