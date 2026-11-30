@@ -108,3 +108,18 @@ New reel ideas:
 3. hook "wait for it...": Canon in D chord loop at double speed. caption: "damn, this sounds beautiful"
 
 Queue order: Carol/Jingle Bells pt 2 (B), Canon part 2 (C), jazz ii-V-I variants (C), chord loops (B); keep Christmas songs first until Dec 25; push pure beginner songs (Twinkle, Silent Night, Greensleeves) to the end.
+
+## 2026-11-30
+Data: 23 reels, 41 followers (+0), 30d views 25,819, reach 19,309. Median reel 1,319, winner bar 2,638: no winner (Für Elise 2,332 = 1.8x, 63 saves+shares).
+
+Best: Für Elise 2,332; 88 keys 2,064 (74% watched, 10s); Canon in D chords 1,862 (36 saves+shares). Worst: grand vs upright 201, find C 245, Silent Night 288 (67% skip), pedals 319. Greensleeves 559 (30h old, may lag).
+
+Slots (UTC, automated 11-23 to 11-29, 7 days, n=6 each): A 10:07 median 389 (245-1,590); B 17:07 1,331; C 00:07 1,350. A = 29% of B but under 10 days and A got the weakest songs: no change. Re-check 12-03; if A still under 60% of B, move A 10:07 -> 12:07 UTC.
+
+Types (avg views | saves+shares/view): chord 1,378 | 1.8%; jazz 1,364 | 2.0%; satisfying 1,359 | 0.4%; Christmas 1,015 | 1.9%; falling-note 1,155 | 1.8%; explainers 913 (median 347). Beginner songs (Twinkle 458, Silent Night 288, Greensleeves 559) lose; famous-title or chord-promise hooks sit at 1.3K+. Views cluster near 1.3K = seed audience; breakout needs better 3s hold (skip 47-67%).
+
+Research: no new Reels ranking announcement found (search returned only older originality/feed-control items). Christmas piano content is mostly tutorial blogs. No paid search: balance 21 (< 25), resets 12-05.
+
+Schedule change: none. BROKEN: no reel posted since 11-29 00:09 UTC. Tutorial queue is empty, so the 3 daily runs post nothing. Briefs 22-28 need rendering.
+
+Next 24h: (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) Für Elise part 2, A. Briefs 26-28 added.

@@ -197,3 +197,27 @@ Basis: 22 reels, median 1,300 views, winner bar 2,600: none (Für Elise 2,328 = 
 - Caption: "am f c g. save it and try it tonight 🎹"
 - Hashtags: #pianochords #sadsongs #chordprogression #learnpiano #pianotok
 - Slot: A (10:07 UTC) as slot-A control with a proven format (title text + sound at frame 0)
+
+## 2026-11-30
+Basis: 23 reels, median 1,319 views, winner bar 2,638: none (Für Elise 2,332 = 1.8x). All slot reels cluster at 1.2-1.9K when the hook is a famous title or chord promise; "easy/beginner" songs (Twinkle 458, Silent Night 288, Greensleeves 559) lose. BLOCKER: queue empty (files 01-34 posted or banned, 20 held to 12-01); render briefs 22-28 first, priority 22, 24, 11, 26.
+
+### Brief 26: House of the Rising Sun chords (traditional folk, PD), chord template
+- Format: top-down chord template as Canon in D (1,860): Am C D F, then Am E Am E, arpeggio pattern, ~30s, sound from 0.0s
+- Hook (yellow, frame 0): "the animals' hit. 4 chords"
+- Caption: "am c d f. you will recognise it in 2 seconds. save it 🎹"
+- Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 27: Auld Lang Syne falling-note (PD, trad. Scots), new year series
+- Format: falling-note, key C, right hand only, ~25s, numbered "new year piano 1"; post 12-26 to 12-31
+- Hook: "new year's eve. play this at midnight"
+- Caption: "the one song everyone sings on dec 31. learn it tonight 🥂 save it"
+- Hashtags: #newyear #auldlangsyne #pianotutorial #learnpiano #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 28: Hark! The Herald Angels Sing falling-note (PD, Mendelssohn 1840)
+- Format: falling-note, first 2 lines only, ~25s, same template as Für Elise/Joy to the World; sound from 0.0s
+- Hook: "hark the herald angels. first 2 lines"
+- Caption: "you know the tune, now you can play it 🎄 save it for christmas eve"
+- Hashtags: #christmaspiano #harktheheraldangelssing #pianotutorial #learnpiano #pianotok
+- Slot: B (17:07 UTC)
