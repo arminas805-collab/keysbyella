@@ -123,3 +123,16 @@ Research: no new Reels ranking announcement found (search returned only older or
 Schedule change: none. BROKEN: no reel posted since 11-29 00:09 UTC. Tutorial queue is empty, so the 3 daily runs post nothing. Briefs 22-28 need rendering.
 
 Next 24h: (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) Für Elise part 2, A. Briefs 26-28 added.
+
+## 2026-12-01
+BROKEN: vidIQ Instagram connection expired/revoked (both owner reels and account insights calls returned "access expired"). No fresh metrics today; Windsor has only TikTok connected, no Instagram. Missing metrics are not zero. Last known data: 11-30 report (23 reels, median 1,319, no winner).
+
+Slots / types: not updated (no data). Schedule change: none; the 12-03 slot-A re-check cannot run until data is back.
+
+Research: no new Reels algorithm announcement found (only "Your algorithm" feed controls, April repost/originality rules). Christmas piano search returned only tutorial blogs. No paid outlier search (balance 21, below 25; resets 12-05).
+
+Still broken from 11-30: render queue empty, nothing posted since 11-29 unless files were added; briefs 22-28 need rendering.
+
+Next 24h (unchanged from 11-30): (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) Für Elise part 2, A.
+
+ACTION for Arminas: reconnect Instagram in vidIQ (vidiq_social_account_connect, platform INSTAGRAM, oauth) with the same account.
