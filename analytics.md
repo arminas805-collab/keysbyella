@@ -136,3 +136,14 @@ Still broken from 11-30: render queue empty, nothing posted since 11-29 unless f
 Next 24h (unchanged from 11-30): (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) Für Elise part 2, A.
 
 ACTION for Arminas: reconnect Instagram in vidIQ (vidiq_social_account_connect, platform INSTAGRAM, oauth) with the same account.
+
+## 2026-12-02
+BROKEN (2nd day): vidIQ Instagram access expired/revoked; reels insights call fails ("reconnect Instagram"). No fresh metrics; missing is not zero. Last known data: 11-30 (23 reels, median 1,319, no winner).
+
+Slots / types: not updated. Schedule change: none; slot-A re-check due 12-03 cannot run without data (last known A median ~29% of B, n=6, under 10 days).
+
+Research: no new Reels ranking announcement found (only "Your algorithm" feed controls and April originality rules; no new Mosseri statement). Christmas piano search returned only tutorial blogs (Pianote, Skoove, Hoffman). No paid outlier search: vidIQ balance 21 (<25), resets 12-05.
+
+Next 24h (unchanged): (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) Für Elise part 2, A.
+
+ACTION for Arminas: reconnect Instagram in vidIQ (social account connect, INSTAGRAM, same account).
