@@ -147,3 +147,18 @@ Research: no new Reels ranking announcement found (only "Your algorithm" feed co
 Next 24h (unchanged): (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) Für Elise part 2, A.
 
 ACTION for Arminas: reconnect Instagram in vidIQ (social account connect, INSTAGRAM, same account).
+
+## 2026-12-03
+BROKEN: no fresh metrics (missing is not zero). vidIQ's credit log shows every Instagram analytics call from 11-30 17:07 to 12-03 00:08 UTC refunded (failed). The account now lists as connected, but that is unverified: no paid call made, balance 21 (<25).
+
+NEW RISK: Instagram analytics now cost 5 credits per successful call. The posting task makes one before each post (3/day = 15/day; plan 150/month). With 21 credits, about 4 successful calls remain until the 12-05 08:12 UTC reset, and a monthly allowance lasts about 10 days. Posting would then stop.
+
+Last known data (11-30): best Für Elise 2,332, 88 keys 2,064, Canon in D chords 1,862; worst grand vs upright 201, find C 245, Silent Night 288. Slot medians A 389 / B 1,331 / C 1,350 (n=6, 7 days). Types by avg views: chord 1,378, jazz 1,364, satisfying 1,359, falling-note 1,155, Christmas 1,015, explainer 913. No winners.
+
+Schedule change: none. The 12-03 slot-A re-check needs 10 days of data; we have 7.
+
+Research: no new Reels ranking announcement found; Christmas search returned song lists and tutorial blogs only.
+
+Briefs: none added (no new data or winners; 22-28 still unrendered).
+
+Next 24h: (1) Carol of the Bells one-finger, B (brief 22); (2) Canon in D + left hand, C (brief 24); (3) vi-IV-I-V + left hand, A (brief 25).
