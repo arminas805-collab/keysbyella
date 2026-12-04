@@ -162,3 +162,18 @@ Research: no new Reels ranking announcement found; Christmas search returned son
 Briefs: none added (no new data or winners; 22-28 still unrendered).
 
 Next 24h: (1) Carol of the Bells one-finger, B (brief 22); (2) Canon in D + left hand, C (brief 24); (3) vi-IV-I-V + left hand, A (brief 25).
+
+## 2026-12-04
+BROKEN: vidIQ lists Instagram @keysbyella as disconnected (connectionActive false, canPublish false). All Instagram analytics calls in the credit log from 11-30 17:07 to 12-04 00:07 UTC were refunded (failed). Posting runs have likely published nothing in that time (not verifiable). This corrects 12-03, which read the account as connected.
+
+Fix: reconnect Instagram in vidIQ (same account, OAuth), then check the next posting run.
+
+Credits: 21, reset 12-05 08:12 UTC. After reconnecting, each analytics call costs 5; posting uses 15/day against 150/month, so about 10 days. The posting task needs a cheaper duplicate check or more credits.
+
+Metrics: none new (missing is not zero). Last known 11-30: best Für Elise 2,332, 88 keys 2,064, Canon in D 1,862; worst grand vs upright 201, find C 245, Silent Night 288. Slots A/B/C medians 389 / 1,331 / 1,350 (n=6, 7 days). Types: chord 1,378, jazz 1,364, satisfying 1,359, falling-note 1,155, Christmas 1,015, explainer 913. No winners.
+
+Schedule change: none (7 days of slot data, 10 needed). Briefs: none added.
+
+Research: TechTimes (12-03) reports Meta said on 12-02 that unlabeled realistic AI content loses recommendations to non-followers. Our keyboard graphics do not look like realistic AI content, but label anything that does. No dated December piano trend found.
+
+Next 24h: (1) Carol of the Bells one-finger, B; (2) Canon in D + left hand, C; (3) vi-IV-I-V + left hand, A. All need rendering unless already added to schedule.csv.
