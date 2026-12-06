@@ -221,3 +221,27 @@ Basis: 23 reels, median 1,319 views, winner bar 2,638: none (Für Elise 2,332 = 
 - Caption: "you know the tune, now you can play it 🎄 save it for christmas eve"
 - Hashtags: #christmaspiano #harktheheraldangelssing #pianotutorial #learnpiano #pianotok
 - Slot: B (17:07 UTC)
+
+## 2026-12-06
+Basis: 24 reels, median 1,339, winner bar 2,678: none (Für Elise 3 steps 2,344 = 1.75x). Saves+shares/view: chord/jazz/tutorial ~1.7-2.0%, explainers 0.6%. BLOCKER: queue empty (files 01-34 all posted); briefs 22-28 still unrendered. Render order: 24 (Canon + left hand), 22 (Carol), 29, 30, then 26-28. Outlier search (5 credits, balance 140 -> 135): small/mid accounts win with song title as plain text + melody from 0.0s (@hanaisdao_ "in the pool simplified" 270K, 22.8x; @pian_odaily Christmas falling-note 76K at 340 followers; @ffunk_com Canon in D chord loop 32.5K, 9.5x). Our own PD "easy/beginner" songs lose (Twinkle 462, Silent Night 300); hooks naming a famous title or chord promise cluster at 1.3-1.9K.
+
+### Brief 29: Für Elise part 2, same "3 steps" template (PD, Beethoven)
+- Format: same layout as file 18 (2,344 views, 44 saves, 19 shares): right hand, left hand, then both, bars 9-23; sound from 0.0s, ~40s
+- Hook (yellow, frame 0): "fur elise part 2. same 3 steps"
+- Caption: "part 1 got saved a lot. here is the next section 🎹 save it"
+- Hashtags: #furelise #pianotutorial #learnpiano #beethoven #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 30: Jingle Bells jazz, 3 chords (PD melody, Dm7 G7 Cmaj7 voicings)
+- Format: top-down chord template as ii-V-I (1,349) and Autumn Leaves (1,395), melody on top, ~30s; familiar song plus surprising angle
+- Hook (yellow, frame 0): "jingle bells but make it jazz"
+- Caption: "3 chords turn jingle bells into jazz. save it for christmas eve 🎄"
+- Hashtags: #jazzpiano #jinglebells #christmaspiano #pianochords #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 31: 3 chords, every campfire song (generic I-IV-V in C: C F G C)
+- Format: chord template as "4 chords" (1,600), chord names small, simple root-position pattern then broken-chord version, ~30s
+- Hook (yellow, frame 0): "3 chords. every campfire song"
+- Caption: "c f g. once you know these you can play along with anything. save it 🎹"
+- Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pianotok
+- Slot: A (10:07 UTC), proven chord format in the weak slot

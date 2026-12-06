@@ -194,3 +194,22 @@ Research: searches surfaced no new Reels ranking announcement and no verified pi
 Queue: last notes (11-30) left only files 20, 30, 32, 33 unposted; briefs 22-28 need rendering. Analytics calls cost 5 credits each, so 3 posting runs a day would use 150/month in about 10 days.
 
 Next 24h: (1) Carol of the Bells one-finger, B (brief 22); (2) Canon in D + left hand, C (brief 24); (3) vi-IV-I-V + left hand, A (brief 25). If not rendered, use files 20, 32, 33.
+
+## 2026-12-06
+Data OK again (vidIQ Instagram reconnected, 5 credits/call, balance 135, resets 01-05). 24 reels, median 1,339; winner bar 2,678: none. Account 30d: 24.3K views, 42 followers (about 19 before).
+
+BLOCKER: posting queue is empty. No reel from 11-29 00:09 to 12-05 17:09 UTC; reach fell to 17-28/day (2-4K/day while posting). All files 01-34 are used, briefs 22-28 are unrendered, and the 12-06 00:07 run shows no new reel.
+
+Best: Für Elise 3 steps 2,344 (44 saves, 19 shares); Canon in D chords 1,875 (33 saves); 88 keys 2,066 (explainer, 10s). Worst: grand vs upright 210, find C 248, Silent Night 300, pedals 328.
+
+Slots (11-23 to 11-28, n=6 each): A 395 / B 1,349 / C 1,358. A is 29% of best, but only 6 posting days (10 needed) and A got most explainers and "easy song" reels. No change.
+
+Types by median views: jazz 1,372 (n=2), satisfying 1,366 (1), chord 1,339 (5), Christmas 1,210 (4), falling-note 929 (4), explainer 350 (7). Saves+shares/view 1.7-2.0% except explainers 0.6%.
+
+Hook note: 12-05 "oh, this got me thinking" has 73.5% skip rate and 140 views at 12h (lagging), so title-first hooks look better (about 52% skip).
+
+Research: no new Reels ranking news found. Falling-note tutorials of current songs are breaking out for small accounts.
+
+Schedule change: none. Briefs 29-31 added.
+
+Next 24h (all need rendering): (1) Canon in D + left hand, C (brief 24); (2) Carol of the Bells one-finger, B (brief 22); (3) 3 chords campfire, A (brief 31).
