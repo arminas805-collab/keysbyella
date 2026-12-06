@@ -62,7 +62,7 @@ Order = file number. The posting task takes `_xmas_` files first until 25 Dec, s
 
 Scale rule: a series gets more slots when its median is above the account median for 5+ reels. Cut rule: a series is paused when two consecutive reels are in the bottom quartile and its skip rate is above 60%.
 
-## 6. Supply: how the next 45 reels get made
+## 6. Supply (month fully rendered; use this to extend)
 
 - Chord loops: `tools/library.py` and `tools/variants.py` render any progression in any key. New progressions to add: I-V-vi-IV in C/G/D, 12-bar blues, 50s I-vi-IV-V, Heart and Soul loop, minor ii-V-i, sus-chord "dreamy loop".
 - Melodies: each tune is one text line (for example `E4:1 E4:1 E4:2`). Tunes that are certain and already rendered or ready: Jingle Bells, Silent Night, Joy to the World (first phrase), Deck the Halls (4 bars), Für Elise (first 20 s), Bach Prelude in C (4 bars), Ode to Joy. **Every other carol should be written and checked by Arminas before rendering.** A wrong note on a "real pianist" page costs more than a missing reel.
