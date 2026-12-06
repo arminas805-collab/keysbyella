@@ -213,3 +213,15 @@ Research: no new Reels ranking news found. Falling-note tutorials of current son
 Schedule change: none. Briefs 29-31 added.
 
 Next 24h (all need rendering): (1) Canon in D + left hand, C (brief 24); (2) Carol of the Bells one-finger, B (brief 22); (3) 3 chords campfire, A (brief 31).
+
+## 2026-12-07 (run: analytics + trends)
+Data: vidIQ IG OK (balance 115 before, ~95 after). 24 reels in last 30d, 42 followers (task said ~18). Account 14d: 22.4K views. Reach 2-4K/day while posting (11-22..28), then 17-28/day 11-29..12-04 (nothing posted), 129 on 12-05 after posting resumed. Newest reels lag (12-05 and 12-06 posts are <150 views).
+
+Top 3 (views | saves/views | shares/views | watched %): Für Elise 3 steps 2,344 | 1.9% | 0.8% | 20%; Canon chords (pachelbel) 1,875 | 1.8% | 0.2% | 32%; A0-C8 piano range fact 1,617 | 0.3% | 0 | 64% (13s).
+Bottom 3: grand vs upright 210 (0 saves, 75% skip, 14s); find C 248 (0.8% saves, 69% skip); Silent Night 300 (0.3% saves, 68% skip).
+Best saves/view among 1k+ reels: Für Elise, Canon chords, 4 chords 1.5%, Autumn Leaves chords 1.9%. Best shares/view: "easiest xmas song after jingle bells" 1.5%, Für Elise 0.8%. Best watched %: 13s fact (64%), 4-chord loop 39%, Jingle Bells 38%. Satisfying ball-drop has lowest skip rate (38.7%).
+Pattern: chord/progression tutorials and famous-melody tutorials (about 1,300-2,300 views, 1.5-1.9% saves) beat explainers (pedals 331, grand vs upright 210). Skip rate 47-56% on winners, 68-75% on losers. 30-40s tutorials get low watched % (15-25%) but still get saves. Christmas is OK (1,000-1,400) but not a breakout. Hook "oh, this got me thinking" (12-05) has 73.7% skip, vague hook; song-title/promise hooks do better.
+vs earlier notes: consistent with 12-06 (explainers weak, chords/Für Elise strong). No winner above 2,678 (2x median).
+Make more: chord progressions and famous-melody tutorials with a specific promise hook; satisfying ball-drop with text hook. Drop: explainers (hammer, pedals, find C, grand vs upright), vague hooks, Silent Night style slow carols.
+Queue: files 35-128 are rendered and scheduled (12-07 onward, all xmas rows before 12-25). Suggested order: keep chords first (41, 42, 49, 47, 52), Für Elise right hand (43), Canon variants, jingle bells jazz (38) and both hands (44), Deck the Halls (37) early; Silent Night full (39) and plain scale (35) last among xmas; falling-note with song-title hooks in B/C slots; explainers 15/16 off. A slot weak: only chord loops there.
+Ideas below are in research.md.

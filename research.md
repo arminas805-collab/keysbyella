@@ -51,3 +51,23 @@ Source: vidIQ outlier search (IG + TikTok), 3 queries. Credits left: ~81.
 
 ## 2026-11-29 (run 2)
 Part B skipped: vidIQ balance 26 (< 40 threshold, reset 2026-12-05). No new trend data; use 2026-11-23 to 11-29 findings (falling-note "6 weeks to learn this", Carol of the Bells, comment-keyword CTA).
+
+## 2026-12-07 (vidIQ outlier search, 10 credits, 2 queries; Gen Z/Alpha US/UK)
+Falling-note / tutorial outliers (last 30d):
+- @realpianicam IG 3.7M (120x median): hook "IMPRESS EVERYONE ON CHRISTMAS", black bg, falling bars, slowed chord breakdown then sped-up finished version, loop.
+- @pianofx.app IG 548K (172x, 2.1K followers): song title only on screen ("Drowning love"), melody from frame 0, loop.
+- @perfectpianoreels IG 78K: "Beginner Piano JINGLE BELLS part 1", Santa animation, countdown, loop. @pian_odaily 83K (starry bg).
+- TikTok: @keys.beginners 4M (Stand By Me, 17s top-down, title text only), @gnpiano 3M (Einaudi Experience, 18s, numbered keys), @pianostutorials 2.4M (Jingle Bell Rock falling notes), @pianocore.0 1M (Poster Boy), @jj882174 62K (game theme, Flamefrags/Minecraft).
+- Chord: @kseniaaa_kostina IG 92K "3 NOTES. 3 CHORDS. MAGIC." + "save this", @henning.dampel 301K minor-11 voicings, top-down.
+Satisfying/animated music outliers:
+- @gooriot IG 10.3M "80 sugar cubes, one empty square" 3D loop; @splitworks.fun IG 5.9M / TikTok 1.3M (balls into rotating funnel/iris, "which machine next?"); @starkmediainc IG 1.2M (balls in neon ring, hook "Reminds me of something...", CTA comment "Prompt"); @dotlume.studio 539K ("This Pattern Shouldn't Exist"); @bounce_harmony TikTok 9.8M (ball breaks one glass pane per note, hook = what the ball does, 36s); @weaponballarena1 434K, @nagasakti472 614K (30s ball drops).
+Extracted:
+- Hook: 1-6 words, static, plain; either song title only, or "impress everyone on christmas", "3 notes. 3 chords. magic.", "this pattern shouldn't exist", or a statement of the mechanic ("the ball breaks one glass pane on every note"). Sound and motion from frame 0.
+- Songs/themes: Christmas (Jingle Bells, Jingle Bell Rock), pop/anime/game melodies (Drowning Love, Poster Boy, Stand By Me, Einaudi Experience, Minecraft/Flamefrags). Copyright note: PD carols safest; for pop use chords-only or our own arrangement.
+- Format: falling notes on black bg or top-down; 17-36s on IG/TikTok; loops; slowed breakdown then fast final version. Satisfying: 30-36s loops, every collision plays a note, physics sim.
+- Captions: short, often just the song/title; CTA "save this", "comment <keyword>", "which machine next?".
+- Not run: hook search and watch_shortform (not needed).
+Concrete ideas:
+1. Falling-note, black bg: hook "impress everyone on christmas". Carol of the Bells slow then fast, loop. Caption: "learn this in 10 min and play it at the family dinner 🎄 comment carol and i'll slow it down"
+2. Ball drop plays Canon in D, one glass pane breaks per note. Hook: "the ball breaks one pane on every note". Caption: "oddly satisfying piano. which song next? 🎹"
+3. Top-down 17s chords: hook "3 notes. 3 chords. magic." Caption: "this sounds so beautiful and it's easy. save it for later 🎹"
