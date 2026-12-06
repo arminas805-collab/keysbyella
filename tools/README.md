@@ -22,3 +22,6 @@ python3 tools/add_schedule.py           # append rendered files to schedule.csv 
 
 ## Add a song
 Write a function in `library.py` decorated with `@song` that returns `build(title, hook, sub, [(right_hand_seq, 'R', velocity), (left_hand_seq, 'L', velocity)], bpm=...)`, set `caps` (on-screen chord names) and `pedal` (down, up) lists, then add it to `PLAN` in `batch.py`.
+
+## Month supply (files 57-128)
+`tools/chords.py` renders any progression in any key (`PROGS`, `register`, `blues`); `tools/tunes.py` holds the short public-domain melodies and transposed carols; `tools/month.py` lists the 72 entries in queue order, builds file names and captions, and `python3 tools/month.py schedule` appends the rows to `schedule.csv`. `python3 tools/batch.py` renders whatever is missing (about 75 s per reel).

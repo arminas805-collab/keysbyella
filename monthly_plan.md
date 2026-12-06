@@ -35,17 +35,17 @@ The remaining 10% is for tests: one reel per week trying a new hook, a new colou
 
 ## 4. Calendar
 
-Status key: **R** = rendered and in `schedule.csv`, **K** = key variant renderable by script today, **N** = needs notes written and checked (see section 6).
+Status: **R** = rendered and in `schedule.csv`. The whole month is rendered: 94 reels, files 35-128, built by `tools/batch.py` from `tools/month.py`.
 
 | Dates | Focus | Reels | Status |
 |---|---|---|---|
-| 7-13 Dec | Christmas week 1 plus first chord loops | 22 reels (files 35-56): Joy scale, Canon + left hand, Deck the Halls, Jingle Bells jazz, Silent Night, Rising Sun, campfire, saddest 4, Für Elise RH, Jingle Bells both hands, Andalusian, royal road, Canon in C, key variants, Bach Prelude | R |
-| 14-20 Dec | Christmas peak ("play it tonight") | 21 reels: 8 carols (O Come All Ye Faithful, Hark the Herald, First Noel, O Christmas Tree, Away in a Manger, We Wish You, God Rest Ye, Carol of the Bells), 7 chord loops in new keys or progressions, 3 jazz-ify, 3 classical | 8 N, rest K/N |
-| 21-27 Dec | Christmas Eve/Day push, then switch | 21 reels: "play this at dinner" carols, last Jingle Bells variants, first New Year hooks from 26 Dec | N |
-| 28 Dec - 3 Jan | New Year | 21 reels: Auld Lang Syne (30-31 Dec), "learn piano in 2027" chord loops, classical, jazz | N |
-| 4-6 Jan | New-skill wave | 9 reels: beginner-friendly chord loops and "first 3 songs" montages | K/N |
+| 7-13 Dec | Christmas week 1 plus first chord loops | 22 reels (files 35-56) | R |
+| 14-17 Dec | Christmas peak ("play it tonight") | files 57-66, all `_xmas_`: Jingle Bells in G and F, Silent Night in G and F, Deck the Halls in G, Joy to the World in G, christmas jazz in C, F, G, Bb | R |
+| 17 Dec - 6 Jan | Chord loops, classic tunes, New Year | files 67-128: pop loop, saddest 4, 50s loop, royal road, Andalusian, Canon, 3 folk chords, jazz ii-V-I, minor jazz, dreamy loop, rock loop and 12-bar blues in 3-6 keys each, plus 10 tunes (Ode to Joy x2, Twinkle x2, Mary, Happy Birthday, London Bridge, Frere Jacques, Beethoven 5th, Toccata motif) | R |
+| 21-25 Dec | Christmas Eve / Day | files 84, 86, 88, 90 (christmas jazz in Eb and A, dreamy loop in C and G with christmas hooks) land on 21-24 Dec in file order | R |
+| 28 Dec - 6 Jan | New Year | chord loops from file 82 on use "new year, new skill" hooks (pop, 50s, folk, rock, dreamy, royal loops) | R |
 
-Total: about 94 slots. Rendered or renderable by script today: 22 + about 25 key and progression variants. About 45 reels still need melody notes (section 6).
+Order = file number. The posting task takes `_xmas_` files first until 25 Dec, so files 57-66 go out 14-17 Dec and the rest follow in number order. Nothing at all was rendered for carols whose notes were not verified (Hark the Herald, O Come All Ye Faithful, First Noel, Away in a Manger, O Christmas Tree, We Wish You, Auld Lang Syne, Carol of the Bells).
 
 ## 5. Checkpoints and rules
 

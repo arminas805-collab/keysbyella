@@ -470,7 +470,7 @@ def _render_chunk(args):
     song, a, b, path = args
     sc = Scene(song)
     p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                          '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '25', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '30', path],
+                          '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '30', path],
                          stdin=subprocess.PIPE)
     for i in range(a, b):
         p.stdin.write(sc.frame(i / FPS).tobytes())

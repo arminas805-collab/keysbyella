@@ -10,6 +10,8 @@ PLAN = [('joy_scale', '35_xmas_tut_joy-to-the-world-scale.mp4'), ('canon_left_ha
         ('sad_pop_dm', '48_tut_saddest-4-chords-d-minor.mp4'), ('canon_in_g', '49_tut_canon-in-g.mp4'), ('andalusian_dm', '50_tut_andalusian-d-minor.mp4'),
         ('royal_road_g', '51_tut_royal-road-in-g.mp4'), ('campfire_g', '52_tut_campfire-3-chords-in-g.mp4'), ('sad_pop_em', '53_tut_saddest-4-chords-e-minor.mp4'),
         ('canon_in_f', '54_tut_canon-in-f.mp4'), ('campfire_d', '55_tut_folk-3-chords-in-d.mp4'), ('bach_prelude', '56_tut_bach-prelude-in-c.mp4')]
+import month
+PLAN = PLAN + month.PLAN
 if __name__ == '__main__':
     only = sys.argv[1:]
     for name, fn in PLAN:

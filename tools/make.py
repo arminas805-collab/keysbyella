@@ -3,7 +3,7 @@ import sys, os, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, cv2
 from scipy.io import wavfile
-import library, variants, piano, reel
+import library, variants, tunes, month, piano, reel
 
 def audio(s, path):
     y = piano.render(s['notes'], pedal=s.get('pedal', []), tail=2.2)
