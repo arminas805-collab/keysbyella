@@ -245,3 +245,27 @@ Basis: 24 reels, median 1,339, winner bar 2,678: none (Für Elise 3 steps 2,344 
 - Caption: "c f g. once you know these you can play along with anything. save it 🎹"
 - Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pianotok
 - Slot: A (10:07 UTC), proven chord format in the weak slot
+
+## 2026-12-07 (daily run)
+Basis: no winner (bar 2,678; best Für Elise 3 steps 2,344 = 1.75x). Early signal: Joy to the World scale reel (12-07 00:09 UTC) at 5h has 800 views, 37.8% skip, 47% watched, 6 saves, the best retention of any tutorial. 20s plus a single-idea hook ("just a scale") works. Briefs reuse the Für Elise "3 steps" and short single-idea falling-note templates.
+
+### Brief 32: Moonlight Sonata opening, "3 steps" template (PD, Beethoven)
+- Format: same layout as file 18 (Für Elise 3 steps): right hand, left hand, then both, first 4 bars (triplet arpeggio + bass octaves), ~40s, sound from 0.0s
+- Hook (yellow, frame 0): "moonlight sonata in 3 steps"
+- Caption: "the most famous slow piece ever. 3 steps, save it for tonight 🌙"
+- Hashtags: #moonlightsonata #beethoven #pianotutorial #learnpiano #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 33: O Come All Ye Faithful, "5 notes" falling-note (PD, Wade)
+- Format: single-idea short like the Joy scale reel: right hand only, first line, key C (G G D G A D, ...), ~20s, loop end
+- Hook (yellow, frame 0): "o come all ye faithful. first line only"
+- Caption: "you know it by heart, now you can play it 🎄 save it"
+- Hashtags: #christmaspiano #ocomeallyefaithful #pianotutorial #learnpiano #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 34: I-V-vi-IV with a left-hand arpeggio, chord template, key of C (C G Am F)
+- Format: top-down chord template as "4 chords" (1,600 views, 39% watched): block chords, then the same chords as a broken left-hand pattern, ~30s
+- Hook (yellow, frame 0): "c g am f. now make it sound pro"
+- Caption: "same 4 chords, one small change in the left hand. save it 🎹"
+- Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pianotok
+- Slot: A (10:07 UTC), proven chord format in the weak slot

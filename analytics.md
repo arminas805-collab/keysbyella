@@ -225,3 +225,18 @@ vs earlier notes: consistent with 12-06 (explainers weak, chords/Für Elise stro
 Make more: chord progressions and famous-melody tutorials with a specific promise hook; satisfying ball-drop with text hook. Drop: explainers (hammer, pedals, find C, grand vs upright), vague hooks, Silent Night style slow carols.
 Queue: files 35-128 are rendered and scheduled (12-07 onward, all xmas rows before 12-25). Suggested order: keep chords first (41, 42, 49, 47, 52), Für Elise right hand (43), Canon variants, jingle bells jazz (38) and both hands (44), Deck the Halls (37) early; Silent Night full (39) and plain scale (35) last among xmas; falling-note with song-title hooks in B/C slots; explainers 15/16 off. A slot weak: only chord loops there.
 Ideas below are in research.md.
+
+## 2026-12-07 (daily run)
+Data: vidIQ IG OK (credits 90 before, 85 after; no account call or outlier search, to save credits). 24 reels, median 1,339, winner bar 2,678: none. Account 30d unchanged from the earlier 12-07 note.
+
+Best: Für Elise 3 steps 2,344 (44 saves, 19 shares, 1.9% / 0.8%); 88 keys 2,066 (10s explainer); Canon chords 1,875 (33 saves). Worst: grand vs upright 210, find C 248, Silent Night 300. Lagging: 12-05 B hook "oh, this got me thinking" 143 (72.5% skip, 11% watched).
+New since last note: 12-06 B Canon + left hand 442 at 12h (51% skip, 21% watched, 3 saves); 12-07 C Joy to the World scale 800 at 5h (37.8% skip, 47% watched, 6 saves), the best early retention of any tutorial, so a short single-idea hook beats 40s walkthroughs.
+
+Slots (11-23 to 11-28, medians): A 397 (n=6), B 1,352 (n=6), C 1,359 (n=6, +11-29 584). A is 29% of B/C, but only 6 posting days (10 needed), and A got the explainers and easy songs. Not enough data; no change. Post-gap data (12-05 on) is too young to use.
+Types by median views: jazz 1,372 (2), satisfying 1,366 (1), chord 1,339 (5), Christmas 1,210 (5), falling-note 929 (4), explainer 350 (7). Saves+shares/view about 1.7-2.0% except explainers 0.6%.
+
+Research (headlines only, no page opened): Instagram "Your Algorithm" Reels control (users can steer topics), April 2026 originality rules, SocialPilot Reels algorithm page; no new December announcement found. Piano trend search returned only spam/aggregator pages; nothing verified.
+Credits: 85 left, reset 2027-01-05. Each analytics call costs 5; posting runs also use credits, so watch the balance (posting alone is about 15/day).
+
+Schedule change: none. Briefs 32-34 added.
+Next 24h: (1) Joy-to-the-World-style short single-idea tutorial (brief 33), C; (2) Für Elise part 2 or Moonlight 3 steps (briefs 29/32), B; (3) c g am f left-hand pattern (brief 34), A.
