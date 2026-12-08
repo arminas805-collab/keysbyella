@@ -240,3 +240,19 @@ Credits: 85 left, reset 2027-01-05. Each analytics call costs 5; posting runs al
 
 Schedule change: none. Briefs 32-34 added.
 Next 24h: (1) Joy-to-the-World-style short single-idea tutorial (brief 33), C; (2) Für Elise part 2 or Moonlight 3 steps (briefs 29/32), B; (3) c g am f left-hand pattern (brief 34), A.
+
+## 2026-12-08 (daily run)
+Data: vidIQ IG OK. 28 reels, median 1,298, winner bar 2,596: none. Credits 70 before, 65 after (skipped the account call and outlier search to save credits).
+
+Best: Für Elise 3 steps 2,345 (2.7% saves+shares/view); 88 keys 2,066; Canon chords 1,879 (1.9%). New: Joy scale (12-07 C) 1,399 at ~29h, 48.6% watched; Jingle Bells jazz (12-07 A) 1,019 at ~19h, best A reel since 11-23; Deck the Halls (12-08 C) 309 at 5h, 44.8% skip. Worst: Für Elise hook 144 (71.9% skip), grand vs upright 210, find C 248.
+Missed run: no reel between 12-07 10:10 and 12-08 00:09 (the 17:07 B run did not post).
+
+Slots (11-23 to 12-08, lifetime views): A median 463 (n=7, 14 days), B 1,332 (n=8), C 1,359 (n=8). A is 34% of C, so the rule is met. Planned change: A 10:07 to 12:07 UTC (7am ET, noon UK). update_trigger was blocked (a scheduled run can't change tasks without approval), so it is NOT applied. Arminas needs to change the cron to CRON_TZ=UTC 7 0,12,17 * * *.
+
+Types (median views): jazz 1,352 (3), satisfying 1,366 (1), chord 1,332 (6), Christmas 1,213 (6), falling-note 585 (5), explainer 350 (7). Saves+shares/view: falling-note and xmas melody up to 2.7-2.9%, chord/jazz 1.6-2.2%, explainers under 1%.
+
+Research: no new Reels ranking news (only the "Your Algorithm" controls and the April originality rules). No verified piano trend.
+
+CREDITS: 65 left, posting uses about 15/day, so it runs out around 12-12 (reset 01-05).
+
+Briefs 35-37 added. Next 24h: Carol of the Bells 4 notes (A), Silent Night jazz (B), First Noel scale (C). Until rendered, use queue files 41/42/44.

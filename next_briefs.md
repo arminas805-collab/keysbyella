@@ -269,3 +269,27 @@ Basis: no winner (bar 2,678; best Für Elise 3 steps 2,344 = 1.75x). Early signa
 - Caption: "same 4 chords, one small change in the left hand. save it 🎹"
 - Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pianotok
 - Slot: A (10:07 UTC), proven chord format in the weak slot
+
+## 2026-12-08 (daily run)
+Basis: no winner (median 1,298, bar 2,596; Für Elise 3 steps 2,345 = 1.8x). Best momentum: short single-idea Christmas reel (Joy to the World scale, 1,399 views at ~29h, 48.6% watched, 42.5% skip) and jazz Christmas in the weak A slot (Jingle Bells jazz, 1,019 at ~19h). Deck the Halls 19s: 40% watched at 5h. So: about 20s, one idea, sound from 0.0s, title-first hook.
+
+### Brief 35: Carol of the Bells, "it's just 4 notes" (PD melody, Leontovych 1914, no lyrics)
+- Format: single-idea falling-note like the Joy scale reel: ostinato Bb A Bb G in G minor, right hand only, then add a G-minor left-hand drone, ~20s, loop end
+- Hook (yellow, frame 0): "carol of the bells is just 4 notes"
+- Caption: "4 notes, over and over. that's the whole trick 🔔 save it"
+- Hashtags: #carolofthebells #christmaspiano #pianotutorial #learnpiano #pianotok
+- Slot: A (10:07 UTC; 12:07 if moved)
+
+### Brief 36: The First Noel, "it's basically a scale" (PD)
+- Format: same template as Joy to the World scale: show the scale first, then the first line in C (E D C D E F G A B C B A G), ~20s
+- Hook (yellow, frame 0): "the first noel is basically a scale"
+- Caption: "you already know this scale. now it's a carol 🎄 save it"
+- Hashtags: #thefirstnoel #christmaspiano #pianotutorial #easypiano #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 37: Silent Night but make it jazz (PD melody, Dm7 G7 Cmaj7 A7 reharm)
+- Format: chord template like Jingle Bells jazz and ii-V-I: plain version 3s, then jazz voicings under the same melody, ~25s
+- Hook (yellow, frame 0): "silent night but make it jazz"
+- Caption: "same melody, 4 jazzy chords underneath. save it for christmas eve 🎄"
+- Hashtags: #jazzpiano #silentnight #christmaspiano #pianochords #pianotok
+- Slot: B (17:07 UTC)
