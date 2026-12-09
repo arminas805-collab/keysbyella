@@ -293,3 +293,27 @@ Basis: no winner (median 1,298, bar 2,596; Für Elise 3 steps 2,345 = 1.8x). Bes
 - Caption: "same melody, 4 jazzy chords underneath. save it for christmas eve 🎄"
 - Hashtags: #jazzpiano #silentnight #christmaspiano #pianochords #pianotok
 - Slot: B (17:07 UTC)
+
+## 2026-12-09 (daily run)
+Basis: winner Für Elise "3 steps" 2,347 views (2.0x median 1,155; 2.7% saves+shares/view); shares leader "easiest xmas song after jingle bells" (1.5% shares/view, 2.9% saves+shares); Pachelbel chord template 1,884 (1.9%). Weak: hooks that open on bare chord symbols ("cmaj7 am7 dm7 g7...", 51% skip, 379 views in slot A). Use plain-language promise hooks, not chord names, and keep it to one idea.
+
+### Brief 38: Für Elise part 3, "the hard part in 3 steps" (PD, Beethoven)
+- Format: exact "3 steps" template of the 2,347 winner: right hand, left hand, both, ~40s, sound from 0.0s
+- Hook (yellow, frame 0): "the hard part of fur elise, in 3 steps"
+- Caption: "right hand, left hand, then both. save it and practice tonight 🎹"
+- Hashtags: #furelise #pianotutorial #learnpiano #beethoven #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 39: Away in a Manger, "easiest carol after silent night" (PD, Kirkpatrick tune "Cradle Song" 1895)
+- Format: falling-note melody in C, slow and clear, ~25s; mirrors the high-share "easiest christmas song after jingle bells" reel
+- Hook (yellow, frame 0): "the easiest christmas song after jingle bells"... swap to "an easy christmas song you can learn in 20 seconds"
+- Caption: "20 seconds, right hand only. send it to someone who wants to play 🎄"
+- Hashtags: #christmaspiano #awayinamanger #easypiano #pianotutorial #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 40: Canon in D, the 4 pop songs it hides in (progression I-V-vi-iii-IV-I-IV-V, key of C)
+- Format: Pachelbel chord template (1,884): block chords with caption text naming 3 pop-song families by feel, not by title, ~30s
+- Hook (yellow, frame 0): "these 8 chords are hiding in half of pop"
+- Caption: "same chords, hundreds of hits. save it and try it tonight 🎹"
+- Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pachelbel
+- Slot: A (12:07 UTC if moved, else 10:07), proven chord format for the weak slot

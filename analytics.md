@@ -256,3 +256,19 @@ Research: no new Reels ranking news (only the "Your Algorithm" controls and the 
 CREDITS: 65 left, posting uses about 15/day, so it runs out around 12-12 (reset 01-05).
 
 Briefs 35-37 added. Next 24h: Carol of the Bells 4 notes (A), Silent Night jazz (B), First Noel scale (C). Until rendered, use queue files 41/42/44.
+
+## 2026-12-09 (daily run)
+Data: vidIQ IG OK. 30 reels, median 1,155, winner bar 2,309. Credits 50 before, 40 after (reels + account calls = 10); no outlier search. Account: 46 followers, 31 posts.
+
+Winner: Für Elise 3 steps 2,347 (2.0x; 44 saves, 19 shares, 2.7% saves+shares/view). Best others: Pachelbel chords 1,884 (1.9%), 4 chords 1,606 (1.7%), Autumn Leaves 1,399 (2.2%); shares leader "easiest xmas after jingle bells" 1,366 (2.9%).
+Worst: grand vs upright 211, find C 248, Silent Night 300, pedals 332. Young: Xmas jazz 4 chords 175 at 5h and 379 at 19h (chord-symbol hook, 46-51% skip).
+
+Slots (11-23 to 12-09, median lifetime views): A 422 (n=8), B 1,322 (n=9), C 1,352 (n=9). A is 31% of C, under the 60% bar; 17 days of data. Slot A only: 12-07 jingle jazz 1,052 vs 12-08 379, so content matters too.
+Types (median views): chord 1,333 (6), satisfying 1,366 (1), jazz 1,202 (4), Christmas 1,158 (7), falling-note 585 (5; 2,347 and 1,277 at the top, 145 vague hook), explainer 350 (7).
+
+Schedule change: NOT applied. update_trigger was refused again (scheduled run needs user approval). Wanted: post task cron CRON_TZ=UTC 7 0,12,17 * * * (A 10:07 -> 12:07 UTC). Arminas must apply it.
+BREAKING RISK: 40 credits left (reset 2027-01-05). Each posting run calls reels insights (5 credits), so about 15/day; runs out around 12-11.
+
+Research: no new Reels ranking announcement (still "Your Algorithm" controls and April 2026 originality/repost rules). Piano search returned only lesson sites; no verified trend.
+
+Briefs 38-40 added. Next 24h: (1) Für Elise part 3 "3 steps", B; (2) Away in a Manger easy carol, C; (3) Canon 8 chords "half of pop", A.
