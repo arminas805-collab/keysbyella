@@ -306,7 +306,7 @@ Basis: winner Für Elise "3 steps" 2,347 views (2.0x median 1,155; 2.7% saves+sh
 
 ### Brief 39: Away in a Manger, "easiest carol after silent night" (PD, Kirkpatrick tune "Cradle Song" 1895)
 - Format: falling-note melody in C, slow and clear, ~25s; mirrors the high-share "easiest christmas song after jingle bells" reel
-- Hook (yellow, frame 0): "the easiest christmas song after jingle bells"... swap to "an easy christmas song you can learn in 20 seconds"
+- Hook (yellow, frame 0): "an easy christmas song you can learn in 20 seconds"
 - Caption: "20 seconds, right hand only. send it to someone who wants to play 🎄"
 - Hashtags: #christmaspiano #awayinamanger #easypiano #pianotutorial #pianotok
 - Slot: C (00:07 UTC)
