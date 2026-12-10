@@ -272,3 +272,20 @@ BREAKING RISK: 40 credits left (reset 2027-01-05). Each posting run calls reels 
 Research: no new Reels ranking announcement (still "Your Algorithm" controls and April 2026 originality/repost rules). Piano search returned only lesson sites; no verified trend.
 
 Briefs 38-40 added. Next 24h: (1) Für Elise part 3 "3 steps", B; (2) Away in a Manger easy carol, C; (3) Canon 8 chords "half of pop", A.
+
+## 2026-12-10 (daily run)
+Data: vidIQ IG OK, 34 reels, median 1,112, winner bar 2,224. Credits 25 before, 20 after (reels call only; no account call, no outlier search: balance not above 25).
+
+Winner: Für Elise 3 steps 2,348 (2.1x; 2.7% saves+shares/view). Best others: Pachelbel chords 1,885 (1.9%), 4 chords 1,608, Joy scale 1,407 (48% watched), Jingle both hands 1,199 (1.8%), Deck the Halls 4 bars 1,161 (38% watched).
+Worst: Für Elise "got me thinking" 145, Silent Night full 201 (61% skip), grand vs upright 211, xmas jazz "gmaj7 em7..." 245 at 12h. Jingle Bells new key (12-10 C, 54s) 173 at 5h, 17% watched.
+
+Slots (11-23 to 12-09, reels over 24h old, median views): A 426 (n=9), B 1,323 (n=9), C 1,353 (n=9). A is 31% of C, under the 60% bar, 17 days of data.
+Types (median): satisfying 1,366 (1), chord 1,336 (6, 1.7%), Christmas 1,180 (8, 1.5%), jazz 1,052 (5), falling-note 588 (5; range 145 to 2,348), explainer 350 (7).
+Pattern: short single-idea reels (19-20s) hold 38-48% watched; 40-54s reels sit at 13-19%. Chord-name hooks keep failing.
+
+Schedule change: NOT applied, third day in a row. update_trigger is refused in scheduled runs. Arminas must set the post task cron to CRON_TZ=UTC 7 0,12,17 * * * (A 10:07 -> 12:07 UTC).
+BREAKING RISK: 20 vidIQ credits left (reset 2027-01-05). Each posting run spends 5 on reels insights, so posting stops after about 4 runs (around 12-11).
+
+Research: no new Reels ranking announcement (still "Your Algorithm" controls and April 2026 originality rules). No verified piano trend.
+
+Briefs 41-43 added. Next 24h: (1) Jingle Bells "sound expensive" 20s, A; (2) Für Elise "9 notes everyone knows", B; (3) O Come All Ye Faithful in 4 bars, C. Until rendered, prefer short queue files (chord loops, Deck the Halls style) over 40s+ files.

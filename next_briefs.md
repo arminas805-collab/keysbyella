@@ -317,3 +317,27 @@ Basis: winner Für Elise "3 steps" 2,347 views (2.0x median 1,155; 2.7% saves+sh
 - Caption: "same chords, hundreds of hits. save it and try it tonight 🎹"
 - Hashtags: #pianochords #chordprogression #learnpiano #pianotutorial #pachelbel
 - Slot: A (12:07 UTC if moved, else 10:07), proven chord format for the weak slot
+
+## 2026-12-10 (daily run)
+Basis: winner Für Elise "3 steps" 2,348 (2.1x median 1,112). Short single-idea reels keep people watching: Joy "just a scale" 20s 1,407 (48% watched), Deck the Halls "4 bars" 19s 1,161 (38% watched). The 54s Jingle Bells repeats get 15-17% watched; the chord-name hooks ("cmaj7 am7 dm7 g7", "fmaj7...", "gmaj7...") got 285 / 426 / 245. Keep it under 25s, one idea, plain-language promise hook.
+
+### Brief 41: Für Elise, "the 9 notes everyone knows" (PD, Beethoven)
+- Format: falling-note, right hand only, opening motif E D# E D# E B D C A, slow then at tempo, ~18s
+- Hook (yellow, frame 0): "the 9 notes everyone knows"
+- Caption: "9 notes and you can play the famous part. save it 🎹"
+- Hashtags: #furelise #pianotutorial #easypiano #beethoven #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 42: O Come All Ye Faithful in 4 bars (PD, Wade 1751)
+- Format: Deck-the-Halls "4 bars" template: right hand first, then both hands (C, F, G under it), ~20s
+- Hook (yellow, frame 0): "a christmas carol in 4 bars"
+- Caption: "4 bars, right hand then both. play it before christmas 🎄 save it"
+- Hashtags: #christmaspiano #ocomeallyefaithful #easypiano #pianotutorial #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 43: Jingle Bells, "3 chords make it sound expensive" (PD melody; C, A7, Dm7 G7)
+- Format: plain melody 3s, then same melody with 3 jazz chords under it, ~20s (short version of the 1,052 jingle-jazz reel, the best A-slot reel since 11-23). No chord names in the hook.
+- Hook (yellow, frame 0): "make jingle bells sound expensive"
+- Caption: "same song, 3 chords underneath. save it for christmas eve 🎄"
+- Hashtags: #jinglebells #jazzpiano #christmaspiano #pianochords #pianotok
+- Slot: A (10:07 UTC; 12:07 if moved)
