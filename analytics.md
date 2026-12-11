@@ -289,3 +289,16 @@ BREAKING RISK: 20 vidIQ credits left (reset 2027-01-05). Each posting run spends
 Research: no new Reels ranking announcement (still "Your Algorithm" controls and April 2026 originality rules). No verified piano trend.
 
 Briefs 41-43 added. Next 24h: (1) Jingle Bells "sound expensive" 20s, A; (2) Für Elise "9 notes everyone knows", B; (3) O Come All Ye Faithful in 4 bars, C. Until rendered, prefer short queue files (chord loops, Deck the Halls style) over 40s+ files.
+
+## 2026-12-11 (daily run)
+Data: NO fresh Instagram metrics. vidIQ balance 5 credits (renewal 2027-01-05), so I skipped the reels and account calls (5 each) and the outlier search, leaving the last 5 for the 10:07 posting run. Windsor.ai has only TikTok connected, not Instagram. The numbers below are from the 12-10 run.
+
+Standing best: Für Elise 3 steps 2,348 (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608, Joy scale 1,407 (48% watched). Worst: Für Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots (12-10 data): A 426, B 1,323, C 1,353 (n=9 each, 17 days). A is 31% of C, under the 60% bar. Wanted change: A 10:07 to 12:07 UTC. Not applied: update_trigger was refused in scheduled runs on 12-08, 12-09 and 12-10, so I didn't retry today. Arminas must set the post task cron to CRON_TZ=UTC 7 0,12,17 * * *.
+Types (median views): satisfying 1,366 (1), chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588 (wide range), explainer 350.
+
+Research: on 12-02 Instagram said unlabeled realistic AI content loses recommendation eligibility. Our rendered keyboard visuals aren't realistic AI footage, but never post AI-generated "real person" hands or faces without the label. Also on 12-08: Instagram for TV expansion, not a ranking change. No confirmed Reels ranking change. No verified piano trend.
+
+BROKEN: after the next posting run, vidIQ credits hit 0. Posting runs need 5 per run for insights, so posting likely stops from 17:07 UTC today until 2027-01-05 unless credits are added.
+
+Briefs 44-46 added. Next 24h: Carol of the Bells 4 notes (C), Für Elise part 2 (B), We Three Kings 4 bars (A).

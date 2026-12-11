@@ -341,3 +341,27 @@ Basis: winner Für Elise "3 steps" 2,348 (2.1x median 1,112). Short single-idea 
 - Caption: "same song, 3 chords underneath. save it for christmas eve 🎄"
 - Hashtags: #jinglebells #jazzpiano #christmaspiano #pianochords #pianotok
 - Slot: A (10:07 UTC; 12:07 if moved)
+
+## 2026-12-11 (daily run)
+Basis: no fresh metrics today (vidIQ credits at 5, kept for posting). Built on the standing winners: Für Elise "3 steps" 2,348 (2.1x median), short single-idea Christmas reels (Joy "just a scale" 1,407, 48% watched; Deck the Halls "4 bars" 1,161). 2 weeks to Christmas, so Christmas gets 2 of 3. Keep under 25s, plain-language promise hook, no chord names in the hook.
+
+### Brief 44: Carol of the Bells, "4 notes, whole song" (PD, Leontovych 1914)
+- Format: falling-note, right hand only, the 4-note ostinato Bb A Bb G (in G minor) looped 4 times, then left hand adds G and Eb under it, ~18s
+- Hook (yellow, frame 0): "this whole song is 4 notes"
+- Caption: "4 notes on repeat and it sounds like christmas. save it 🎄"
+- Hashtags: #carolofthebells #christmaspiano #easypiano #pianotutorial #pianotok
+- Slot: C (00:07 UTC), US evening
+
+### Brief 45: Für Elise, "the hard part is 3 moves" (PD, Beethoven)
+- Format: same "3 steps" template as the 2,348 winner: step 1 right hand A section, step 2 left hand A-E-A broken chord, step 3 together slow then at tempo, ~22s. Sequel framing: "part 2" sticker.
+- Hook (yellow, frame 0): "für elise part 2: still just 3 steps"
+- Caption: "you asked for the next bit. same 3 steps. save it 🎹"
+- Hashtags: #furelise #pianotutorial #beethoven #learnpiano #pianotok
+- Slot: B (17:07 UTC), US lunch / EU evening
+
+### Brief 46: We Three Kings in 4 bars (PD, Hopkins 1857)
+- Format: Deck-the-Halls "4 bars" template: melody in E minor right hand (B B A F# G F# E), then both hands with Em, B7 under it, ~19s
+- Hook (yellow, frame 0): "the spookiest christmas carol in 4 bars"
+- Caption: "minor key christmas hits different. 4 bars, save it 🎄"
+- Hashtags: #christmaspiano #wethreekings #easypiano #pianotutorial #pianotok
+- Slot: A (10:07 UTC), weakest slot, so use the curiosity hook
