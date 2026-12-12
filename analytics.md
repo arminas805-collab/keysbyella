@@ -302,3 +302,17 @@ Research: on 12-02 Instagram said unlabeled realistic AI content loses recommend
 BROKEN: after the next posting run, vidIQ credits hit 0. Posting runs need 5 per run for insights, so posting likely stops from 17:07 UTC today until 2027-01-05 unless credits are added.
 
 Briefs 44-46 added. Next 24h: Carol of the Bells 4 notes (C), Für Elise part 2 (B), We Three Kings 4 bars (A).
+
+## 2026-12-12 (daily run)
+Data: NO fresh Instagram metrics. vidIQ balance 0 (renews 2027-01-05); Windsor.ai has TikTok only. Figures below are from 12-10.
+
+Posting: last insights charge was 12-11 10:10. The 12-11 17:07 and 12-12 00:07 runs made none, so duplicate checking is off and it is unverified whether they posted.
+
+Best: Für Elise 3 steps 2,348 (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst: Für Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots (median): A 426, B 1,323, C 1,353 (n=9 each). Types (median): satisfying 1,366 (n=1), chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588, explainer 350.
+
+Schedule change: none. monthly_plan.md sets the slot A decision for 12-17 (needs 10+ days of tutorial-only posting). This replaces the earlier "apply 12:07 now" asks.
+
+Research: no confirmed ranking change as of 12-09. 12-02: unlabeled realistic AI content is not recommended. US teens are getting a following-only feed option, so follows matter more. https://keywordseverywhere.com/news/instagram-algorithm-updates/ , https://metricool.com/instagram-news/ . No verified piano trend.
+
+Briefs 47-49 added. Next 24h (queue files, if not already posted): 61 Joy to the World in G, 60 Deck the Halls in G, 57 Jingle Bells in G.

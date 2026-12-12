@@ -365,3 +365,27 @@ Basis: no fresh metrics today (vidIQ credits at 5, kept for posting). Built on t
 - Caption: "minor key christmas hits different. 4 bars, save it 🎄"
 - Hashtags: #christmaspiano #wethreekings #easypiano #pianotutorial #pianotok
 - Slot: A (10:07 UTC), weakest slot, so use the curiosity hook
+
+## 2026-12-12 (daily run)
+Basis: no fresh metrics (vidIQ credits 0). Reuses the only 2x winner so far, the Für Elise "3 steps" template (2,348 views, 2.1x median, 12-10 data), on 3 public-domain tunes. Check the notes by ear before posting.
+
+### Brief 47: Ode to Joy in 3 steps (PD, Beethoven)
+- Format: right hand, left hand, both; ~22s; sound from 0.0s. RH: E E F G G F E D C C D E E D D. LH: C and G chords
+- Hook (yellow, frame 0): "ode to joy in 3 steps"
+- Caption: "right hand, left hand, then both. save this and try it tonight 🎹"
+- Hashtags: #odetojoy #beethoven #pianotutorial #learnpiano #pianotok
+- Slot: B (17:07 UTC)
+
+### Brief 48: Canon in D in 3 steps (PD, Pachelbel)
+- Format: RH: F# E D C# B A B C#. LH roots: D A B F# G D G A. Then both, ~25s
+- Hook (yellow, frame 0): "canon in d in 3 steps"
+- Caption: "you know this one. now your hands can too. save this and try it tonight 🎹"
+- Hashtags: #canonind #pachelbel #pianotutorial #learnpiano #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 49: Jingle Bells in 3 steps (PD, Pierpont)
+- Format: RH: E E E, E E E, E G C D E. LH: C held. Then both, ~20s
+- Hook (yellow, frame 0): "jingle bells in 3 steps"
+- Caption: "3 steps and it's christmas. save this and try it tonight 🎄"
+- Hashtags: #jinglebells #christmaspiano #easypiano #pianotutorial #pianotok
+- Slot: A (10:07 UTC)
