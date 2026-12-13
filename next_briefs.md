@@ -389,3 +389,20 @@ Basis: no fresh metrics (vidIQ credits 0). Reuses the only 2x winner so far, the
 - Caption: "3 steps and it's christmas. save this and try it tonight 🎄"
 - Hashtags: #jinglebells #christmaspiano #easypiano #pianotutorial #pianotok
 - Slot: A (10:07 UTC)
+
+## 2026-12-13 (daily run)
+Basis: no new own metrics (vidIQ 0). Signal: "Deck The Halls (Jazz)" reported at ~971K Reels (que.es, 2026-12-01). Use our own arrangement of the public-domain tune, never that recording. Check notes by ear before posting.
+
+### Brief 50: Deck the Halls, but jazz (PD, Welsh)
+- Format: plain version 4s, then swung with Cmaj7 Am7 Dm7 G7 under it, ~20s. Melody: G F E D C D E C / D E F D E D C B C
+- Hook (yellow, frame 0): "deck the halls, but make it jazz"
+- Caption: "same carol, warmer chords. save this and try it tonight 🎄"
+- Hashtags: #deckthehalls #jazzpiano #christmaspiano #pianotutorial #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 51: Minuet in G in 3 steps (PD, Petzold)
+- Format: right hand, left hand, both; ~22s. RH: D G A B C D G G / E C D E F# G G G. LH: G, B, C, B
+- Hook (yellow, frame 0): "that music box tune in 3 steps"
+- Caption: "you've heard this one. now play it. save this and try it tonight 🎹"
+- Hashtags: #minueting #classicalpiano #pianotutorial #learnpiano #pianotok
+- Slot: B (17:07 UTC)
