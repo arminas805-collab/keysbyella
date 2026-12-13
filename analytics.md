@@ -330,3 +330,21 @@ Schedule change: none. The 12-17 slot A re-check will lack new data unless acces
 Research: no new Reels ranking announcement found. Christmas sounds: a jazz "Deck the Halls" (~971K Reels) https://www.que.es/2026/12/01/tendencias-instagram-reels-audios/ and a Deck the Halls remix https://startups.co.uk/news/social-media-trends-december-2026/
 
 Briefs 50-51 added. Next 24h (if not already posted): 58 Christmas jazz in C, 60 Deck the Halls in G, 57 Jingle Bells in G.
+
+## 2026-12-13 (weekly run)
+No fresh data: vidIQ 0 credits (renews 2027-01-05); Windsor has TikTok only. Numbers are from 12-07 to 12-10; missing is not zero.
+
+**Top 3** (views, saves+shares/view): Für Elise 3 steps 2,348, 2.7% (watched 20% on 12-07); Pachelbel chords 1,885, 1.9% (32% watched); 4 chords 1,608, 1.7%. (The 88 keys explainer also had 2,066.)
+**Bottom 3** (tutorial/explainer): Für Elise "got me thinking" 145, ~73% skip; Silent Night full 201, 61% skip; grand vs upright 211, 75% skip.
+
+**More:** 19-20s single-idea reels (38-48% watched vs 13-19% at 40-54s), named-song or "3 steps" hooks, chord loops.
+**Drop:** explainers, vague hooks, long slow carols, chord-symbol hooks.
+
+**New ideas** (check notes by ear):
+1. "one left hand, 2 christmas songs" / "learn it once, get two carols. save this and try it tonight 🎄"
+2. "same melody. one sounds expensive" (Ode to Joy, plain then 7th chords) / "tiny change, big difference. save this and try it tonight 🎹"
+3. "wait for the fast part..." (Canon, slow to fast) / "slow first, then full speed. save this and try it tonight 🎹"
+
+**Queue** (skip anything already posted): 57, 61, 60, 58, 63, 62, 59, 65, 66, 64, all before 25 Dec; then short chord loops.
+
+**Posting likely stopped:** no insights charge since 12-11 10:10 UTC, and the post task needs that check first. Unverified; check the profile. Fix: add vidIQ credits, or remove the paid check from the post task. Its prompt also names a tool that no longer exists (vidiq_instagram_owner_insights; now vidiq_instagram_my_post_analytics).

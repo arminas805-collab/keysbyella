@@ -71,3 +71,7 @@ Concrete ideas:
 1. Falling-note, black bg: hook "impress everyone on christmas". Carol of the Bells slow then fast, loop. Caption: "learn this in 10 min and play it at the family dinner 🎄 comment carol and i'll slow it down"
 2. Ball drop plays Canon in D, one glass pane breaks per note. Hook: "the ball breaks one pane on every note". Caption: "oddly satisfying piano. which song next? 🎹"
 3. Top-down 17s chords: hook "3 notes. 3 chords. magic." Caption: "this sounds so beautiful and it's easy. save it for later 🎹"
+
+## 2026-12-13 (weekly run)
+Trend research skipped: vidIQ balance 0 (rule: skip below 40; renews 2027-01-05). No new hook, song or format findings. Latest outlier data is 2026-12-07 above: title or short-promise text from frame 0, falling notes, 17-36s loops, Christmas until 25 Dec.
+Note: ignore comment-keyword CTAs from older entries (ruled out in the project plan); use "save this and try it tonight".
