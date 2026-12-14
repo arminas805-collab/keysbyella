@@ -406,3 +406,20 @@ Basis: no new own metrics (vidIQ 0). Signal: "Deck The Halls (Jazz)" reported at
 - Caption: "you've heard this one. now play it. save this and try it tonight 🎹"
 - Hashtags: #minueting #classicalpiano #pianotutorial #learnpiano #pianotok
 - Slot: B (17:07 UTC)
+
+## 2026-12-14 (daily run)
+Basis: no new own metrics (vidIQ 0). Reuses the one 2x winner, the "3 steps" template (2,348 views, 12-10 data). Check notes by ear before posting.
+
+### Brief 52: Silent Night in 3 steps (PD, Gruber)
+- Format: right hand, left hand, both; under 25s, first phrases only (the 40s+ full version lost viewers). RH: G A G E / G A G E / D D B / C C G. LH: C, C, G, C
+- Hook (yellow, frame 0): "silent night in 3 steps"
+- Caption: "slow and soft, 3 steps. save this and try it tonight 🎄"
+- Hashtags: #silentnight #christmaspiano #easypiano #pianotutorial #pianotok
+- Slot: C (00:07 UTC)
+
+### Brief 53: Bach Prelude in C in 3 steps (PD, Bach)
+- Format: 1) left hand holds the bass note, 2) right hand broken chord, 3) together; ~22s. Bars: C-E-G-C-E, C-D-A-D-F, B-D-G-D-F, C-E-G-C-E
+- Hook (yellow, frame 0): "sounds hard. it's 3 steps"
+- Caption: "it sounds way harder than it is. save this and try it tonight 🎹"
+- Hashtags: #bach #classicalpiano #pianotutorial #learnpiano #pianotok
+- Slot: B (17:07 UTC)

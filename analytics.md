@@ -348,3 +348,17 @@ No fresh data: vidIQ 0 credits (renews 2027-01-05); Windsor has TikTok only. Num
 **Queue** (skip anything already posted): 57, 61, 60, 58, 63, 62, 59, 65, 66, 64, all before 25 Dec; then short chord loops.
 
 **Posting likely stopped:** no insights charge since 12-11 10:10 UTC, and the post task needs that check first. Unverified; check the profile. Fix: add vidIQ credits, or remove the paid check from the post task. Its prompt also names a tool that no longer exists (vidiq_instagram_owner_insights; now vidiq_instagram_my_post_analytics).
+
+## 2026-12-14 (daily run)
+Data: NO fresh Instagram metrics. vidIQ 0 credits (renews 2027-01-05); Windsor.ai has TikTok only. Figures are from 12-10.
+
+Posting: UNVERIFIED, likely stopped. The post task needs a paid insights call first; its 00:10 run today ended after 40 seconds. The public profile could not be read.
+
+Best: Für Elise 3 steps 2,348 (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst: Für Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots (median): A 426, B 1,323, C 1,353 (n=9 each). Types (median): satisfying 1,366 (n=1), chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588, explainer 350.
+
+Schedule change: none. The 12-17 slot A decision will have no new data.
+
+Research: no confirmed Reels ranking change (page updated 12-09, read only in part): https://keywordseverywhere.com/news/instagram-algorithm-updates/ . "Deck The Halls (Jazz)" about 971K Reels: https://www.que.es/2026/12/01/tendencias-instagram-reels-audios/
+
+Briefs 52-53 added. Next 24h (if not already posted): 57 Jingle Bells in G, 60 Deck the Halls in G, 58 Christmas jazz in C.
