@@ -6,4 +6,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - (none yet)
 
 ## Run notes (dated, short)
-- 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
+- 2026-12-15 run1: ~14 min for 15 reels. Slowest: writing the measure script and viewing frames one reel at a time. Now tools/qa_measure.py (json per reel + 5 thumbnails in $QA_OUT) and 5-frame montages stacked 3 per image (ffmpeg hstack/vstack): start from those. Caption/hook mismatch appears after renames; compare schedule caption with on-screen hook. Chroma/peak key check is coarse below 150 Hz; use chroma of first 3 s. Try next run: only review files without qa row first, cap montage view to 3 reels per image.
