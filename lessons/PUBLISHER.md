@@ -8,3 +8,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 ## Run notes (dated, short)
 - 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
 - 2026-12-15 run 10:07: posted 58 in ~4 min, 0 retries. Try next run: one python snippet to list next candidate + QA (inline script worked; save as tools/next_candidate.py if repeated).
+- 2026-12-15 COACH: replace the inline snippet with 'python3 tools/queue_count.py' (next 5 candidates by the xmas rule + hours since last post). Still check the sub-format rule (christmas-jazz never twice in a row) by eye.
