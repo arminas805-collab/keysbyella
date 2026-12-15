@@ -22,3 +22,17 @@ Source of truth lives in this repo (public). Always `git pull --rebase origin ma
 - NEVER call a paid vidIQ tool before posting. vidiq_video_upload and vidiq_instagram_publish_reel are free. Do not call my_post_analytics or my_account_analytics in the Publisher.
 - Caption + hashtags exactly from the CSV row. No AI label.
 - Never two reels within 3 hours: check posted.csv timestamps.
+
+## Learning loop (every agent, every run)
+1. START: read lessons/<YOUR ROLE>.md and the last 15 rows of kpis.csv. Apply them.
+2. WORK: note how long each step took, what failed, what you had to redo, what was unclear.
+3. END (before the final commit): (a) append ONE row to kpis.csv: date,role,run_utc,items_done,minutes,defects_or_retries,notes. Keep it honest and numeric. (b) update lessons/<ROLE>.md: add at most 3 dated run notes (what slowed you down, what broke, one concrete change to try next run), and delete or merge notes that are obsolete. If an earlier "try next run" worked, move it to Standing improvements; if it did not, delete it. (c) automate anything you did by hand twice: write a small script into tools/ (for example batch render, qa measurements, queue counters) and note it in the lessons file so the next run starts from it, not from scratch.
+4. One experiment per week per role, written as "hypothesis / change / how to measure / result". Results go in lessons.
+5. COACH (weekly, Sunday) audits kpis.csv, qa.csv vs real performance, ops_log.md and rewrites the lessons files. Agents never edit each other's lessons file; they leave a note in ops_log.md.
+
+## KPIs per role (what "better" means)
+- PRODUCER: minutes per finished reel (down), Reviewer FAIL rate (down), share of new reels from winning formats (up).
+- REVIEWER: minutes per reel (down), calibration: do PASS reels with high scores really get above-median views? (up), false PASS found later by humans or low retention (down).
+- PUBLISHER: posts on time with permalink (100%), minutes from start to PUBLISHED (down), zero double posts.
+- WATCHER: repairs needed per week (down), problems found before Arminas notices (up).
+- ANALYST: share of briefs whose reels beat the account median (up), forecasts of best slot/type that held up (up).

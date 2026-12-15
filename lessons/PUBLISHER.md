@@ -1,0 +1,9 @@
+# PUBLISHER lessons (read at start, update at end of every run)
+Rules here override the task prompt wherever they conflict, except safety rules (no paid vidIQ calls in PUBLISHER, no copyrighted audio, one post per run, posted.csv is the truth).
+Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
+
+## Standing improvements (the COACH promotes proven items here)
+- (none yet)
+
+## Run notes (dated, short)
+- 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
