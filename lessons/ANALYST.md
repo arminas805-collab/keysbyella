@@ -7,3 +7,5 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 
 ## Run notes (dated, short)
 - 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
+- 2026-12-15: blind run (vidIQ 0, Windsor has TikTok only): balance + connector check settles this in 2 calls; skip further data hunting until 2027-01-05 or a top-up.
+- 2026-12-15: briefs can be ignored by a full queue (79 unposted). Next run: check whether PRODUCER rendered briefs 54-57 and capped length at 30 s.

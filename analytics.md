@@ -362,3 +362,19 @@ Schedule change: none. The 12-17 slot A decision will have no new data.
 Research: no confirmed Reels ranking change (page updated 12-09, read only in part): https://keywordseverywhere.com/news/instagram-algorithm-updates/ . "Deck The Halls (Jazz)" about 971K Reels: https://www.que.es/2026/12/01/tendencias-instagram-reels-audios/
 
 Briefs 52-53 added. Next 24h (if not already posted): 57 Jingle Bells in G, 60 Deck the Halls in G, 58 Christmas jazz in C.
+
+## 2026-12-15 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only, no Instagram. No paid calls.
+
+Posting resumed: 57 Jingle Bells in G posted manually 04:58 UTC; no metrics for it yet.
+
+Last known (12-10): best Für Elise 3 steps 2,348 views (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst Für Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Types, median: satisfying 1,366 (n=1), chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588, explainer 350.
+
+Schedule change: none. No 10+ days of tutorial posting and no new data; the 12-17 slot A decision should wait.
+
+Queue: 79 unposted, 68 longer than 30 s (target 19-30 s).
+
+Research: no confirmed Reels ranking change since 12-01. Unlabeled realistic AI content is not recommended (12-02; our rendered keys are not realistic footage, my reading). https://keywordseverywhere.com/news/instagram-algorithm-updates/ . Trending audio is Christmas pop and holiday instrumentals, no piano trend: https://www.socialpilot.co/blog/instagram-reels-trends
+
+Briefs 54-57: Auld Lang Syne, Gymnopédie, Mountain King, two-carols experiment.

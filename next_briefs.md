@@ -423,3 +423,31 @@ Basis: no new own metrics (vidIQ 0). Reuses the one 2x winner, the "3 steps" tem
 - Caption: "it sounds way harder than it is. save this and try it tonight 🎹"
 - Hashtags: #bach #classicalpiano #pianotutorial #learnpiano #pianotok
 - Slot: B (17:07 UTC)
+
+## 2026-12-15 (daily run)
+Basis: no new own metrics (vidIQ 0 credits; Instagram not connected in Windsor). Winners so far: "3 steps" hook, chord loops, 19-20 s length. LENGTH CAP 30 s: 68 of 79 unposted files run longer. Check notes by ear. Priority 1 = render first.
+
+### Brief 54 (priority 1): Auld Lang Syne in 3 steps (PD, Scots trad.), New Year
+- Format: right hand, left hand, both; 22-28 s; key C, first phrase. RH: G C C C E D C D E C C E G A. LH roots: C G C F
+- Hook (yellow, frame 0): "play this at midnight on new year's"
+- Caption: "3 steps before new year's eve. save this and try it tonight 🎆"
+- Hashtags: #auldlangsyne #newyear #pianotutorial #easypiano #pianotok
+
+### Brief 55 (priority 2): Gymnopédie No.1 in 3 steps (PD, Satie), winter
+- Format: left hand (G then D, alternating), right hand, both; 25-30 s. RH: F# A G F# C# B C# D A
+- Hook (yellow, frame 0): "the snowy day song, in 3 steps"
+- Caption: "slow, soft, easier than it sounds. save this and try it tonight ❄️"
+- Hashtags: #gymnopedie #satie #pianotutorial #learnpiano #pianotok
+
+### Brief 56 (priority 3): In the Hall of the Mountain King (PD, Grieg), game-theme feel
+- Format: falling notes, right hand slow then fast, ~22 s; A minor. RH: A B C D E C E / D# B D# / D A# D / A B C D E C E A G E C E G
+- Hook (yellow, frame 0): "sounds like a boss fight. play it"
+- Caption: "start slow, then speed up. save this and try it tonight 🎹"
+- Hashtags: #grieg #gamemusic #pianotutorial #learnpiano #pianotok
+
+### Brief 57 (priority 4, today's experiment): one left hand, 2 carols
+- Hypothesis: a "learn once, get two" promise gets more saves per view than a single-song "3 steps". Measure: saves+shares/view against briefs 49/52.
+- Format: LH C - G - C held; RH Jingle Bells line 1, then Joy to the World line 1 (transposed to C); ~28 s. Post before 25 Dec, so name the file _xmas_.
+- Hook (yellow, frame 0): "1 left hand. 2 christmas songs"
+- Caption: "learn it once, get two carols. save this and try it tonight 🎄"
+- Hashtags: #christmaspiano #easypiano #pianotutorial #learnpiano #pianotok
