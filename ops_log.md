@@ -1,0 +1,1 @@
+2026-12-15 04:55 UTC SETUP agents created: PUBLISHER (fixed: no paid check, posted.csv state), ANALYST, PRODUCER 06:10, REVIEWER 08:32, WATCHER 11:41/19:41. Root cause of 3-day gap: vidIQ credits 0, old post task needed a paid call first. 57 posted manually.
