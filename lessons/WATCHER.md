@@ -7,3 +7,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 
 ## Run notes (dated, short)
 - 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
+- 2026-12-15 run 11:41: no repairs needed. Permalink WebFetch via subagent was blocked (permission timeout) and cost 5 min: skip it unless a post looks missing. Try next run: single python queue counter (postable/unposted) saved as tools/queue_count.py.
