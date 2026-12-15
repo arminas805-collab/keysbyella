@@ -7,3 +7,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 
 ## Run notes (dated, short)
 - 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
+- 2026-12-15 run 10:07: posted 58 in ~4 min, 0 retries. Try next run: one python snippet to list next candidate + QA (inline script worked; save as tools/next_candidate.py if repeated).
