@@ -96,11 +96,14 @@ def build_entries():
             tags = (TAGS.get(p) or chords.PROGS[p]['tag']) + ' #learnpiano #pianotutorial #pianotok'
             tags = ' '.join(dict.fromkeys(tags.split()))[:200]
             xm = flagged and p == 'jazz1625'
-            ents.append(dict(num=num, lib=name, slug=f"{SLUG[p]}-{k.lower().replace('#', 's')}", cap=cap, tags=tags, xmas=flagged))
+            ents.append(dict(num=num, lib=name, slug=f"{SLUG[p]}-{k.lower().replace('#', 's')}", cap=cap, tags=tags, xmas=flagged or num in (84, 86, 88, 90)))
     return ents
 
 
 ENTRIES = build_entries()
+for _e in ENTRIES:
+    if _e['num'] == 92: _e['num'] = 134   # slot 92 now holds Auld Lang Syne (tools/briefs.py)
+SKIP_SCHEDULE = {'63_xmas_tut_jingle-bells-in-f.mp4'}  # pulled from queue: variety rule
 PLAN = [(e['lib'], f"{e['num']}_{'xmas_' if e['xmas'] else ''}tut_{e['slug']}.mp4") for e in ENTRIES]
 
 
@@ -112,7 +115,7 @@ def add_schedule():
     out = []
     for e, (_, fn) in zip(ENTRIES, PLAN):
         i = e['num'] - 35
-        if fn in have or not os.path.exists(os.path.join(ROOT, fn)):
+        if fn in have or fn in SKIP_SCHEDULE or not os.path.exists(os.path.join(ROOT, fn)):
             continue
         d = day + datetime.timedelta(days=i // 3)
         out.append([e['num'], d.isoformat(), slots[i % 3], fn, e['cap'] + E[i % 3], e['tags']])

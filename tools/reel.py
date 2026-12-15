@@ -410,7 +410,7 @@ class Scene:
         glb = cv2.resize(glb, (W, H), interpolation=cv2.INTER_LINEAR)
         f[:] = np.clip(f.astype(np.float32) + glb * 0.55, 0, 255).astype(np.uint8)
         # header: title + hook
-        pop = min(1.0, t / 0.35)
+        pop = 1.0 if self.song.get('static_hook') else min(1.0, t / 0.35)
         sc = 0.5 + 0.5 * pop + 0.12 * math.sin(math.pi * pop) if pop < 1 else 1.0
         hk = self.hook
         if sc != 1.0:
