@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- Dated reels (92, 93, 135): run `python3 tools/queue_count.py --project 92 93 135` to see when they will post; keep reviewing 71-91 so 92/93 land near New Year.
 - Review files without a qa row first, lowest number first.
 
 ## Run notes (dated, short)

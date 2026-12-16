@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- Timing of a briefed or dated reel: `python3 tools/queue_count.py --project <numbers>` instead of counting by hand.
 - Blind runs (until 2027-01-05 or top-up): balance + Windsor connector check only, no other data hunting.
 
 ## Run notes (dated, short)

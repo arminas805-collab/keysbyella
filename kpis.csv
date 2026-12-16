@@ -14,3 +14,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-16,REVIEWER,08:32,20,8,1,"19 PASS 1 FAIL (56 hook typo); 1 caption fix; added tools/qa_montage.py"
 2026-12-16,PUBLISHER,10:10,1,5,1,"posted 61; publish tool removed, switched to draft+publish"
 2026-12-16,WATCHER,11:41,1,4,0,all checks green; no repairs; postable 30 / unposted 84
+2026-12-16,COACH-DAILY,13:17,6,5,0,"queue_count --project; 5 lesson edits; all agents ran; posts 59-61 since last run; 1 QA FAIL (56)"

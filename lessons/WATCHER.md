@@ -3,10 +3,9 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
-- (none yet)
+- Weekly or after queue changes: `python3 tools/queue_count.py --project 92 93` should show 12-26..12-31; if not, note it in ops_log.
 
 ## Run notes (dated, short)
-- 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
 - 2026-12-15 run 11:41: no repairs needed. Permalink WebFetch via subagent was blocked (permission timeout) and cost 5 min: skip it unless a post looks missing. Try next run: single python queue counter (postable/unposted) saved as tools/queue_count.py.
 - 2026-12-15 COACH: use 'python3 tools/queue_count.py' for postable/unposted/unreviewed counts and last-post age. Flag to Reviewer in ops_log if postable < 9.
 - 2026-12-15 run 19:41: no repairs; list_triggers takes 2 pages (Publisher/Analyst on page 2) -> always pass limit=100. queue_count.py worked.
