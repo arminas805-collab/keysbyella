@@ -86,6 +86,40 @@ def minuet_3steps():
     return steps("Minuet in G", "that music box tune\nin 3 steps", "3 steps · petzold", rh, lh, 112, 3)
 
 
+@song
+def carol_bells():
+    m = "Bb4:1 A4:.5 Bb4:.5 G4:1 "
+    lh = "G2+D3:6 Eb2+Eb3:6"
+    return make("Carol of the Bells", "carol of the bells\nis just 4 notes", "slow, then full speed · g minor",
+                [("right hand, slow", (m * 4).strip(), '', 100), ("add the left hand", (m * 4).strip(), lh, 124),
+                 ("full speed", (m * 6).strip(), lh + " G2+D3:6", 168)], 3, pedal=False)
+
+
+@song
+def four_2027():
+    rh = "C4+E4+G4:4 B3+D4+G4:4 C4+E4+A4:4 C4+F4+A4:4"
+    bass = "C3:4 G2:4 A2:4 F2:4"
+    return make("4 Chords for 2027", "new year, new skill.\n4 chords", "c · g · am · f",
+                [("C   G   Am   F", rh, '', 96), ("now add the bass", rh, bass, 96)], 4)
+
+
+@song
+def entertainer_3steps():
+    rh = ("D4:.5 D#4:.5 E4:.5 C5:1 E4:.5 C5:1 E4:.5 C5:3 "
+          "C5:.5 D5:.5 D#5:.5 E5:.5 C5:.5 D5:.5 E5:1 B4:.5 D5:1 C5:3")
+    lh = "R:1 C3+G3:2 C3+G3:2 F2+C3:2 C3+G3:2 C3+G3:2 G2+D3:2 C3+G3:3"
+    return steps("The Entertainer", "the old movie piano song,\nin 3 steps", "3 steps · scott joplin", rh, lh, 112, 4)
+
+
+@song
+def morning_mood():
+    p = "G4:.5 E4:.5 D4:.5 C4:.5 D4:.5 E4:.5 "
+    rh = (p * 3 + "G4:.5 E4:.5 D4:.5 C4:2").strip()
+    lh = "C3+G3:3 C3+G3:3 C3+G3:3 C3+G3:3.5"
+    return make("Morning Mood", "this sounds like\na sunrise", "grieg · c major",
+                [("right hand", rh, '', 80), ("now both hands", rh, lh, 76)], 3)
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (92, 'auld_3steps', '92_tut_auld-lang-syne-3-steps.mp4', "3 steps before new year's eve. save this and try it tonight 🎆 ",
@@ -100,6 +134,14 @@ ENTRIES = [
      "#gymnopedie #satie #pianotutorial #learnpiano #pianotok"),
     (133, 'minuet_3steps', '133_tut_minuet-in-g-3-steps.mp4', "you've heard this one. now play it. save this and try it tonight 🎹 ",
      "#minueting #classicalpiano #pianotutorial #learnpiano #pianotok"),
+    (135, 'carol_bells', '135_xmas_tut_carol-of-the-bells.mp4', "4 notes on repeat. save this and try it tonight 🎄 ",
+     "#carolofthebells #christmaspiano #easypiano #pianotutorial #pianotok"),
+    (93, 'four_2027', '93_tut_4-chords-for-2027.mp4', "start before 2027 does. save this and try it tonight 🎹 ",
+     "#newyear #pianochords #learnpiano #pianotutorial #pianotok"),
+    (136, 'entertainer_3steps', '136_tut_entertainer-3-steps.mp4', "you know it after 3 notes. save this and try it tonight 🎹 ",
+     "#theentertainer #ragtime #pianotutorial #learnpiano #pianotok"),
+    (137, 'morning_mood', '137_tut_morning-mood.mp4', "slow and soft. save this and try it tonight ☀️ ",
+     "#grieg #morningmood #pianotutorial #easypiano #pianotok"),
 ]
 
 
