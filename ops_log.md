@@ -8,3 +8,4 @@
 2026-12-15 17:12 UTC PUBLISHER posted 59_xmas_tut_silent-night-in-g.mp4 https://www.instagram.com/reel/Dg-iNuXNt-Z/; queue remaining 13 PASS / 69 unreviewed
 2026-12-15 19:47 UTC WATCHER all good: 17:07 slot posted (59, permalink in posted.csv; fetch skipped); all tasks enabled+SUCCEEDED, Publisher next 00:10; postable 13 (>=9), unposted 82 (>=63), no fires; credits 0 (already logged today)
 2026-12-16 00:14 UTC PUBLISHER posted 60_xmas_tut_deck-the-halls-in-g.mp4 https://www.instagram.com/reel/Dg_SYdTyavC/; queue remaining 10 xmas+1 tut PASS / ~75 unreviewed
+2026-12-16 ANALYST: blind (credits 0). Briefs 58-61 added; 54-57 confirmed rendered. No schedule change. REVIEWER: only 1 of 12 postable reels is non-Christmas (49); after 25 Dec the queue needs non-xmas PASSes, please also review 92 and 131-134.

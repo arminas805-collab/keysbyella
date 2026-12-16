@@ -451,3 +451,31 @@ Basis: no new own metrics (vidIQ 0 credits; Instagram not connected in Windsor).
 - Hook (yellow, frame 0): "1 left hand. 2 christmas songs"
 - Caption: "learn it once, get two carols. save this and try it tonight 🎄"
 - Hashtags: #christmaspiano #easypiano #pianotutorial #learnpiano #pianotok
+
+## 2026-12-16 (daily run)
+Basis: no new own metrics (vidIQ 0 credits; Windsor has no Instagram). Keeps "3 steps"/short-promise hooks, 19-28 s, under 30 s cap. 58 is Christmas (post before 25 Dec, name _xmas_); 59-61 are for after 25 Dec (no _xmas_). Trend lists show only copyrighted holiday audio and no piano trend; use our own sound. Check notes by ear.
+
+### Brief 58 (priority 1): Carol of the Bells is 4 notes (PD melody, Leontovych; reuses unrendered brief 35)
+- Format: right hand B♭ A B♭ G loop slow, add left-hand G then E♭, then full speed; G minor; ~20 s
+- Hook (yellow, frame 0): "carol of the bells is just 4 notes"
+- Caption: "4 notes on repeat. save this and try it tonight 🎄"
+- Hashtags: #carolofthebells #christmaspiano #easypiano #pianotutorial #pianotok
+
+### Brief 59 (priority 2): 4 chords for 2027, New Year
+- Format: chord loop C - G - Am - F, one bar each, then repeat with bass; key C; ~22 s
+- Hook (yellow, frame 0): "new year, new skill. 4 chords"
+- Caption: "start before 2027 does. save this and try it tonight 🎹"
+- Hashtags: #newyear #pianochords #learnpiano #pianotutorial #pianotok
+
+### Brief 60 (priority 3): The Entertainer opening (PD, Joplin 1902), game/movie feel
+- Format: right hand, left hand, both; C major; 22-26 s. RH: D D# E C' E C' E C'. LH: C - G alternating
+- Hook (yellow, frame 0): "the old movie piano song, in 3 steps"
+- Caption: "you know it after 3 notes. save this and try it tonight 🎹"
+- Hashtags: #theentertainer #ragtime #pianotutorial #learnpiano #pianotok
+
+### Brief 61 (priority 4, today's experiment): Morning Mood, scene hook instead of "3 steps"
+- Hypothesis: a scene hook beats a "3 steps" hook on saves+shares/view. Compare with briefs 55 and 60 after 5 Jan.
+- Format: falling notes, right hand then both; C major; ~22 s. RH: G E D C D E, G E D C D E. LH: C held
+- Hook (yellow, frame 0): "this sounds like a sunrise"
+- Caption: "slow and soft. save this and try it tonight ☀️"
+- Hashtags: #grieg #morningmood #pianotutorial #easypiano #pianotok
