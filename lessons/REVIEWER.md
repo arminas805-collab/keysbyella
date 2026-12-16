@@ -3,8 +3,9 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
-- (none yet)
+- Review files without a qa row first, lowest number first.
 
 ## Run notes (dated, short)
-- 2026-12-15 run1: ~14 min for 15 reels. Slowest: writing the measure script and viewing frames one reel at a time. Now tools/qa_measure.py (json per reel + 5 thumbnails in $QA_OUT) and 5-frame montages stacked 3 per image (ffmpeg hstack/vstack): start from those. Caption/hook mismatch appears after renames; compare schedule caption with on-screen hook. Chroma/peak key check is coarse below 150 Hz; use chroma of first 3 s. Try next run: only review files without qa row first, cap montage view to 3 reels per image.
+- 2026-12-16 run2: 20 reels in ~8 min; qa_measure in parallel (xargs -P 4) + new tools/qa_montage.py (4 reels/image is still readable) worked. Read every yellow hook for typos (56: "at 1722"). Python text mode rewrites schedule.csv line endings: edit it in binary. Try next run: lint hooks/captions in code before viewing frames.
+- 2026-12-15 run1: ~14 min for 15 reels. Slowest: writing the measure script and viewing frames one reel at a time. Now tools/qa_measure.py (json per reel + 5 thumbnails in $QA_OUT) and 5-frame montages stacked 3 per image (ffmpeg hstack/vstack): start from those. Caption/hook mismatch appears after renames; compare schedule caption with on-screen hook. Chroma/peak key check is coarse below 150 Hz; use chroma of first 3 s.
 - 2026-12-15 COACH: 14 postable vs 3 posts/day = under 5 days of buffer, 69 unreviewed. Review the lowest-numbered unreviewed files first, 15+ per run (low numbers post first); 131-133 (new, short) and 92 still have no QA row. Use tools/queue_count.py to list them.
