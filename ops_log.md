@@ -7,3 +7,4 @@
 2026-12-15 COACH-DAILY: all agents ran and logged. Added tools/queue_count.py and one lesson line per role. Risk: postable=14 (<5 days), 69 unreviewed; Reviewer to prioritize low numbers and 131-133.
 2026-12-15 17:12 UTC PUBLISHER posted 59_xmas_tut_silent-night-in-g.mp4 https://www.instagram.com/reel/Dg-iNuXNt-Z/; queue remaining 13 PASS / 69 unreviewed
 2026-12-15 19:47 UTC WATCHER all good: 17:07 slot posted (59, permalink in posted.csv; fetch skipped); all tasks enabled+SUCCEEDED, Publisher next 00:10; postable 13 (>=9), unposted 82 (>=63), no fires; credits 0 (already logged today)
+2026-12-16 00:14 UTC PUBLISHER posted 60_xmas_tut_deck-the-halls-in-g.mp4 https://www.instagram.com/reel/Dg_SYdTyavC/; queue remaining 10 xmas+1 tut PASS / ~75 unreviewed
