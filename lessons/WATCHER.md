@@ -9,4 +9,5 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 2026-12-15 first version: no history yet. Start measuring time and defects from the first run.
 - 2026-12-15 run 11:41: no repairs needed. Permalink WebFetch via subagent was blocked (permission timeout) and cost 5 min: skip it unless a post looks missing. Try next run: single python queue counter (postable/unposted) saved as tools/queue_count.py.
 - 2026-12-15 COACH: use 'python3 tools/queue_count.py' for postable/unposted/unreviewed counts and last-post age. Flag to Reviewer in ops_log if postable < 9.
-- 2026-12-15 run 19:41: no repairs; list_triggers takes 2 pages (Publisher/Analyst on page 2) -> always pass limit=100. queue_count.py worked. Try next run: skip balance call if ops_log already has credits-0 line today.
+- 2026-12-15 run 19:41: no repairs; list_triggers takes 2 pages (Publisher/Analyst on page 2) -> always pass limit=100. queue_count.py worked.
+- 2026-12-16 run 11:41: no repairs, ~4 min. Repair path: vidiq_instagram_publish_reel is gone; use vidiq_social_post_draft_create + vidiq_social_post_publish (see ops_log 12-16 10:14). list_triggers still paginates with limit=100: follow next_cursor. Try next run: enabled=true filter on list_triggers to shrink output (also check none of the 4 agents is missing from it).
