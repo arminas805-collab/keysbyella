@@ -120,8 +120,57 @@ def morning_mood():
                 [("right hand", rh, '', 80), ("now both hands", rh, lh, 76)], 3)
 
 
+def plain(s):
+    s['theme'] = 'plain'
+    return s
+
+
+@song
+def elise_next():
+    # unit = one 16th note, 6 per bar
+    rh = ("A4:2 R:1 C4:1 E4:1 A4:1 B4:2 R:1 E4:1 G#4:1 B4:1 C5:2 R:1 E4:1 E5:1 D#5:1 "
+          "E5:1 D#5:1 E5:1 B4:1 D5:1 C5:1 A4:4")
+    lh = "A2:1 E3:1 A3:1 R:3 E2:1 E3:1 G#3:1 R:3 A2:1 E3:1 A3:1 R:3 R:6 A2:1 E3:1 A3:1 R:1"
+    return plain(steps("Fur Elise, part 2", "you know the start.\nplay the next bit", "3 steps \u00b7 beethoven", rh, lh, 224, 6))
+
+
+@song
+def movie_chords():
+    blocks = "A3+C4+E4:4 A3+C4+F4:4 G3+C4+E4:4 G3+B3+D4:4"
+    arp = " ".join(f"{n}:.5" for c in ("A3 C4 E4 A4", "A3 C4 F4 A4", "G3 C4 E4 G4", "G3 B3 D4 G4")
+                   for n in (c.split() + c.split()[::-1]))
+    bass = "A2:4 F2:4 C3:4 G2:4"
+    return plain(make("Movie Chords", "4 chords that sound\nlike a movie", "am \u00b7 f \u00b7 c \u00b7 g",
+                      [("Am  F  C  G", blocks, bass, 94), ("now one note at a time", arp, bass, 94)], 4))
+
+
+@song
+def chopin_e_minor():
+    lh = " ".join(f"{c}:.5 " * 4 for c in ("G3+B3+E4", "G3+B3+E4", "F#3+A3+E4", "F3+A3+E4", "F3+A3+Eb4", "F3+Ab3+Eb4"))
+    lh = " ".join(lh.split())
+    rh = "B4:3 C5:1 B4:3 C5:1 B4:3 C5:1"
+    return plain(make("Prelude in E minor", "the right hand is\nmostly 2 notes", "chopin \u00b7 the opening",
+                      [("1. left hand slides down", '', lh, 66), ("2. add the right hand", rh, lh, 62)], 2))
+
+
+@song
+def swan_theme():
+    rh = "E5:2 A4:.5 B4:.5 C5:.5 D5:.5 E5:1.5 C5:.5 E5:1.5 C5:.5 E5:1.5 A4:.5 C5:.5 A4:.5 F4:.5 C5:.5 A4:4"
+    lh = "A2+E3:4 A2+E3:4 A2+E3:2 D3+F3+A3:2 A2+C3+E3:4"
+    return plain(make("Winter Ballet", "you know this.\ncan you name it?", "right hand, then both",
+                      [("right hand", rh, '', 92), ("now both hands", rh, lh, 88)], 4))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
+    (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
+     "#furelise #beethoven #pianotutorial #learnpiano #pianotok"),
+    (140, 'movie_chords', '140_tut_movie-chords.mp4', "play them slow and it's a whole scene. save this and try it tonight \U0001F3AC ",
+     "#pianochords #cinematicpiano #learnpiano #pianotutorial #pianotok"),
+    (141, 'chopin_e_minor', '141_tut_chopin-prelude-e-minor.mp4', "sad, slow and easier than it looks. save this and try it tonight \U0001F327\uFE0F ",
+     "#chopin #classicalpiano #pianotutorial #learnpiano #pianotok"),
+    (142, 'swan_theme', '142_tut_swan-lake-theme.mp4', "winter ballet, one hand first. save this and try it tonight \U0001F9A2 ",
+     "#swanlake #tchaikovsky #pianotutorial #easypiano #pianotok"),
     (92, 'auld_3steps', '92_tut_auld-lang-syne-3-steps.mp4', "3 steps before new year's eve. save this and try it tonight 🎆 ",
      "#auldlangsyne #newyear #pianotutorial #easypiano #pianotok"),
     (129, 'two_carols', '129_xmas_tut_2-carols-1-left-hand.mp4', "learn it once, get two carols. save this and try it tonight 🎄 ",

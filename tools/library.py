@@ -229,7 +229,8 @@ def bach_prelude():
     rh = " ".join(bars) + " " + " ".join(bars) + " C4+E4+G4+C5+E5:4"
     bass = ["C3", "C3", "B2", "C3"]
     lh = " ".join(f"{b}:4" for b in bass) + " " + " ".join(f"{b}:4" for b in bass) + " C2+C3:4"
-    s = build("Prelude in C", "bach wrote this\nat 1722. it's 4 bars", "bach \u00b7 well-tempered clavier", [(rh, 'R', 0.50), (lh, 'L', 0.46)], bpm=bpm, tail=3.0)
+    s = build("Prelude in C", "bach wrote this in 1722.\nplay the first 4 bars", "bach \u00b7 well-tempered clavier", [(rh, 'R', 0.50), (lh, 'L', 0.46)], bpm=bpm, tail=3.0)
+    s['theme'] = 'plain'
     spb = 60 / bpm; lead = s['lead']
     names = ["C", "Dm7/C", "G7/B", "C"]
     s['caps'] = [(lead + i * 4 * spb, lead + (i + 1) * 4 * spb, names[i % 4]) for i in range(8)] + [(lead + 32 * spb, lead + 36 * spb, "C")]

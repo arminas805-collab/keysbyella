@@ -153,6 +153,7 @@ def glow_sprite(r, col):
 class Scene:
     def __init__(self, song):
         self.song = song
+        self.plain = song.get('theme') == 'plain'   # no Christmas decor (posts after 25 Dec)
         notes = song['notes']
         lo = min(n['m'] for n in notes); hi = max(n['m'] for n in notes)
         # keyboard range: start on C, end on B/E, at least 15 white keys
@@ -199,7 +200,7 @@ class Scene:
         self.brand = text_sprite('@keysbyella', self.fn[40], (255, 255, 255, 255))
         self.save = text_sprite('save for later', self.fn[34], (80, 30, 90, 255))
         self.bookmark = emoji_sprite('\U0001F516', 44)
-        self.tree = emoji_sprite('\U0001F384', 64)
+        self.tree = emoji_sprite('\U0001F3B9' if self.plain else '\U0001F384', 48 if self.plain else 64)
         self.sparkle = emoji_sprite('✨', 56)
         self.bulb = [bulb_sprite(c) for c in [(255, 120, 150), (255, 210, 100), (140, 230, 170), (130, 200, 255), (200, 160, 255)]]
         self.glow = {c: glow_sprite(46, CANDY[c]) for c in range(12)}
@@ -223,7 +224,7 @@ class Scene:
         # distant pines with tiny lights behind the falling area (very soft)
         tree = np.zeros_like(bg)
         rng = np.random.default_rng(9)
-        for x in range(-20, W + 60, 130):
+        for x in ([] if self.plain else range(-20, W + 60, 130)):
             hgt = rng.integers(260, 420); base = KEY_TOP + 30
             for i in range(4):
                 w = 120 - i * 24; top_y = base - hgt + i * (hgt // 4) - 0
@@ -233,7 +234,7 @@ class Scene:
         bg = np.where(mask, (bg * 0.55 + tree * 0.45).astype(np.uint8), bg)
         # snow ground behind keyboard
         cv2.rectangle(bg, (0, KEY_TOP + 20), (W, H), (232, 228, 250), -1)
-        for x in range(0, W + 80, 80):
+        for x in ([] if self.plain else range(0, W + 80, 80)):
             cv2.circle(bg, (x, KEY_TOP + 20), 46, (232, 228, 250), -1, cv2.LINE_AA)
         shade = np.linspace(0, 1, H - KEY_TOP, dtype=np.float32)[:, None, None]
         bg[KEY_TOP:] = (bg[KEY_TOP:] * (1 - 0.22 * shade) + np.array([120, 90, 190]) * 0.22 * shade).astype(np.uint8)
@@ -288,7 +289,7 @@ class Scene:
             blit(f, gl, x - 26, y + 14 - 26 + 8, alpha=0.55 * lit)
             blit(f, b, x - 16, y, alpha=0.6 + 0.4 * lit)
         # snow
-        for x, y, r, v, ph, fr in self.flakes:
+        for x, y, r, v, ph, fr in ([] if self.plain else self.flakes):
             yy_ = (y + v * t) % (H + 20) - 10
             xx_ = (x + 28 * math.sin(t * fr + ph)) % W
             cv2.circle(f, (int(xx_), int(yy_)), int(r), (244, 248, 255), -1, cv2.LINE_AA)
@@ -416,6 +417,8 @@ class Scene:
         if sc != 1.0:
             hk = cv2.resize(hk, (max(2, int(hk.shape[1] * sc)), max(2, int(hk.shape[0] * sc))), interpolation=cv2.INTER_AREA)
         pill_w = max(self.title.shape[1] + 150, 520)
+        if self.plain and self.sub is not None:
+            pill_w = max(pill_w, self.sub.shape[1] + 180)
         pill = f[150:290, (W - pill_w) // 2:(W + pill_w) // 2]
         ov = pill.copy()
         rrect(ov, 0, 0, pill_w - 1, 138, 62, (92, 44, 130))
@@ -443,8 +446,9 @@ class Scene:
         # footer: snowman, gift, brand
         beat = abs(math.sin(t * math.pi * 2 * 1.1))
         yb = KEY_TOP + KEY_H + 10
-        blit(f, self.sn, 40, yb - 8 - int(10 * beat))
-        blit(f, self.gift, W - 40 - 120, yb + 40 - int(8 * beat))
+        if not self.plain:
+            blit(f, self.sn, 40, yb - 8 - int(10 * beat))
+            blit(f, self.gift, W - 40 - 120, yb + 40 - int(8 * beat))
         pw = self.brand.shape[1] + 70
         ov = f[yb + 56:yb + 56 + 84, (W - pw) // 2:(W + pw) // 2].copy()
         rrect(ov, 0, 0, pw - 1, 83, 40, (92, 44, 130))
