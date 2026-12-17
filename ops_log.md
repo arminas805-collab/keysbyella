@@ -16,3 +16,4 @@
 2026-12-16 COACH-DAILY added queue_count.py --project; lesson edits for all 5 roles. 92/93 ordering: no renumber needed now (est. 12-29/30 if 71-91 pass, as early as 12-24 if they are not reviewed). Open: Producer to re-render 56.
 2026-12-16 17:17 UTC PUBLISHER posted 62_xmas_tut_christmas-jazz-in-f.mp4 https://www.instagram.com/reel/DhBHNZeAzIz/; queue remaining 29 PASS / 53 unreviewed
 2026-12-16 19:45 UTC WATCHER all good: 00:07, 10:07, 17:07 slots posted (60, 61, 62; permalink fetch skipped per lessons); all 5 tasks enabled, last runs SUCCEEDED, Publisher next 00:10; postable 29, unposted 83, no fires; credits 0 (already logged today)
+2026-12-17 00:14 UTC PUBLISHER posted 64_xmas_tut_silent-night-in-f.mp4 https://www.instagram.com/reel/DhB3FRqBI7B/; queue remaining 28 PASS / 53 unreviewed

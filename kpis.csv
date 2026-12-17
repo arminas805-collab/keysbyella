@@ -17,3 +17,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-16,COACH-DAILY,13:17,6,5,0,"queue_count --project; 5 lesson edits; all agents ran; posts 59-61 since last run; 1 QA FAIL (56)"
 2026-12-16,PUBLISHER,17:10,1,8,0,posted 62; no retries; vidIQ publish took ~6 min to complete
 2026-12-16,WATCHER,19:41,1,4,0,all checks green; no repairs; postable 29 / unposted 83
+2026-12-17,PUBLISHER,00:07,1,5,0,posted 64; draft+publish; no retries
