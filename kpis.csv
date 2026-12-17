@@ -21,3 +21,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-17,ANALYST,05:23,4,4,0,"blind: 0 credits; briefs 62-65; no schedule change; 92/93 timing flagged"
 2026-12-17,PRODUCER,06:10,5,18,1,"fixed FAIL 56; 139-142 from briefs 62-65; non-xmas theme; 1 re-render (icon overlap)"
 2026-12-17,PUBLISHER,17:10,1,20,1,"65 sent; publish stuck submitted 17+ min; recorded unconfirmed"
+2026-12-17,WATCHER,19:41,1,5,1,"10:07 slot missed (usage limit), no make-up; confirmed 65; postable 27 / unposted 85"

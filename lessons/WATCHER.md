@@ -11,3 +11,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 2026-12-15 run 19:41: no repairs; list_triggers takes 2 pages (Publisher/Analyst on page 2) -> always pass limit=100. queue_count.py worked.
 - 2026-12-16 run 11:41: no repairs, ~4 min. Repair path: vidiq_instagram_publish_reel is gone; use vidiq_social_post_draft_create + vidiq_social_post_publish (see ops_log 12-16 10:14). list_triggers still paginates with limit=100: follow next_cursor. 
 - 2026-12-16 run 19:41: no repairs. enabled=true still returns 2 pages (long prompts): always follow next_cursor, the Publisher and Analyst are on page 2.
+- 2026-12-17 run 19:41: usage limit killed runs ~08:32-13:19 UTC (10:07 post, 11:41 watcher, reviewer, coach). Check each of the 3 slots has its own posted.csv row, not just 'a row since'; vidiq_social_post_list confirms what really went out. Try next run: check list_triggers last_run for USAGE_LIMIT first.
