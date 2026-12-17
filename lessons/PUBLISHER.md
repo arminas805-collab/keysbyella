@@ -8,6 +8,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Check the raw file with: curl -sI <url> | grep -iE "^HTTP|content-length" (first line is the proxy's 200; read the HTTP/2 line).
 
 ## Run notes (dated, short)
+- 2026-12-17 run 17:10: 65 stuck 'submitted' 17+ min (attempts 0). Recorded UNCONFIRMED in posted.csv to block a repost. Next run: check post d7d7fc04 status first.
 - 2026-12-17 run 00:10: posted 64 cleanly; publish took ~4 min. social_post_list (free) confirms no duplicate before drafting. draft_create says to wait for approval; Arminas's standing authorization in the task prompt covers publish.
 - 2026-12-16 run 17:10: publish sat in "submitted" for several minutes, then completed; poll post_status every 2 min, do not republish. ffmpeg -ss needs 0.5 not .5.
 - 2026-12-15 COACH: replace the inline snippet with 'python3 tools/queue_count.py' (next 5 candidates by the xmas rule + hours since last post). Still check the sub-format rule (christmas-jazz never twice in a row) by eye.
