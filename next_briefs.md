@@ -479,3 +479,31 @@ Basis: no new own metrics (vidIQ 0 credits; Windsor has no Instagram). Keeps "3 
 - Hook (yellow, frame 0): "this sounds like a sunrise"
 - Caption: "slow and soft. save this and try it tonight ☀️"
 - Hashtags: #grieg #morningmood #pianotutorial #easypiano #pianotok
+
+## 2026-12-17 (daily run)
+Basis: no own metrics (vidIQ 0 credits; Windsor has TikTok only). Keeps last known winners (Für Elise "3 steps", chord loops, 19-28 s). Queue already holds 80+ reels, so new numbers (139+) post in January: no Christmas. Hooks plain yellow lowercase, frame 0. Own sound only. Check all notes by ear.
+
+### Brief 62 (priority 1): Für Elise, the next part, in 3 steps (PD, Beethoven)
+- Format: right hand, left hand, both; A minor; 20-25 s. RH (answer phrase after the opening): C E A B, E G# B C. LH: A E A / E E G#
+- Hook: "you know the start. play the next bit"
+- Caption: "3 steps past the part everyone knows. save this and try it tonight 🎹"
+- Hashtags: #furelise #beethoven #pianotutorial #learnpiano #pianotok
+
+### Brief 63 (priority 2): movie chords (generic i-VI-III-VII)
+- Format: chord loop Am - F - C - G, blocks then arpeggio; A minor; 20 s
+- Hook: "4 chords that sound like a movie"
+- Caption: "play them slow and it's a whole scene. save this and try it tonight 🎬"
+- Hashtags: #pianochords #cinematicpiano #learnpiano #pianotutorial #pianotok
+
+### Brief 64 (priority 3): Chopin Prelude in E minor, opening (PD)
+- Format: left hand repeating chords (slow half-step slide), then add right hand (mostly B and C); E minor; 25-30 s
+- Hook: "the right hand is mostly 2 notes"
+- Caption: "sad, slow and easier than it looks. save this and try it tonight 🌧️"
+- Hashtags: #chopin #classicalpiano #pianotutorial #learnpiano #pianotok
+
+### Brief 65 (priority 4, today's experiment): Swan Lake theme (PD, Tchaikovsky)
+- Hypothesis: a question hook gets more shares per view than a statement hook (compare brief 63). Measure shares/view once metrics return.
+- Format: falling notes, right hand then both; A minor; ~22 s. RH: E A B C D E C E C E A C A F C A. LH: Am held, Dm
+- Hook: "you know this. can you name it?"
+- Caption: "winter ballet, one hand first. save this and try it tonight 🦢"
+- Hashtags: #swanlake #tchaikovsky #pianotutorial #easypiano #pianotok

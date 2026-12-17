@@ -394,3 +394,19 @@ Queue: 81 unposted, 12 postable, 69 unreviewed. Briefs 54-57 rendered at 19-28 s
 Research: no confirmed Reels ranking change 12-08 to 12-16 https://keywordseverywhere.com/news/instagram-algorithm-updates/ . Listed trending audio is holiday/winter, no piano trend https://www.socialpilot.co/blog/instagram-reels-trends
 
 Briefs 58-61: Carol of the Bells, New Year 4 chords, The Entertainer, Morning Mood (experiment).
+
+## 2026-12-17 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only. No paid calls.
+
+Posting on time: 61, 62, 64 posted 12-16 10:14 to 12-17 00:14 UTC; no metrics.
+
+Best/worst (last known, 12-10): Für Elise 3 steps 2,348 views (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst: Für Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Types: satisfying 1,366 (n=1), chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588, explainer 350.
+
+Schedule change: none. The 12-17 slot A re-check (monthly plan) cannot run without new data.
+
+Queue: 82 unposted, 28 postable, 53 unreviewed. Projection: New Year reels 92/93 post 12-24 if only current PASS files go, ~12-29/30 if the rest pass review.
+
+Research: no Reels ranking change dated 12-09 to 12-17 found; 12-02 rule on unlabeled realistic AI content stands (partly read) https://keywordseverywhere.com/news/instagram-algorithm-updates/ . No current mid-December piano trend list found.
+
+Briefs 62-65 (January, non-Christmas): Für Elise next part, movie chords, Chopin E minor, Swan Lake (experiment: question hook).

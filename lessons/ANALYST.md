@@ -7,5 +7,5 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Blind runs (until 2027-01-05 or top-up): balance + Windsor connector check only, no other data hunting.
 
 ## Run notes (dated, short)
-- 2026-12-16: 54-57 rendered at 19-28 s, so briefs reach the queue. Next run: check 58-61 rendered and non-Christmas PASS count before 25 Dec (was 1).
+- 2026-12-17: new briefs get numbers 139+ and post in January, so brief for January, not the current week. Next run: check `queue_count.py --project 92 93` stays after 12-26.
 - 2026-12-16 experiment (week of 12-16): scene hook beats "3 steps" hook / brief 61 vs 55 and 60 / saves+shares per view after 5 Jan / result: pending.
