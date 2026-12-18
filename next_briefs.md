@@ -507,3 +507,31 @@ Basis: no own metrics (vidIQ 0 credits; Windsor has TikTok only). Keeps last kno
 - Hook: "you know this. can you name it?"
 - Caption: "winter ballet, one hand first. save this and try it tonight 🦢"
 - Hashtags: #swanlake #tchaikovsky #pianotutorial #easypiano #pianotok
+
+## 2026-12-18 (daily run)
+Basis: blind again (vidIQ 0 credits, Windsor TikTok only). Keeps last known winners (classical "steps" reels, chord loops, 19-28 s). Numbers 143+ post in January, non-Christmas. Hooks plain yellow lowercase, frame 0. Own sound only. Check all notes by ear before render.
+
+### Brief 66 (priority 1): Moonlight Sonata opening (PD, Beethoven)
+- Format: left hand octave bass, then right-hand triplets, then both; C# minor; 22-28 s. RH triplet G# C# E repeated; bass C# (bars 1-2), B (bar 3), A (bar 4). Verify bars 3-4 by ear; if unsure render bars 1-2 only
+- Hook: "the most famous piano piece. one repeating pattern"
+- Caption: "same 3 notes, over and over. save this and try it tonight 🌙"
+- Hashtags: #moonlightsonata #beethoven #pianotutorial #learnpiano #pianotok
+
+### Brief 67 (priority 2): left hand pop loop with octave bass (generic I-V-vi-IV)
+- Format: chord loop C G Am F, left-hand octaves first, then chords on top; C major; 20-24 s
+- Hook: "one trick makes any chord loop sound pro"
+- Caption: "bass note first, chords second. save this and try it tonight 🎹"
+- Hashtags: #pianochords #pianotricks #learnpiano #pianotutorial #pianotok
+
+### Brief 68 (priority 3): Clair de Lune opening (PD, Debussy)
+- Format: falling-note style, right hand only, first phrase, then simple left hand; Db major (or C major simplified if black keys clutter); 22-28 s. Verify notes by ear
+- Hook: "sounds hard. the first phrase isn't"
+- Caption: "slow, soft, one hand. save this and try it tonight ✨"
+- Hashtags: #clairdelune #debussy #classicalpiano #pianotutorial #pianotok
+
+### Brief 69 (priority 4, today's experiment): "20 seconds" time-promise hook
+- Hypothesis: a time-promise hook ("in 20 seconds") beats statement/question hooks on watched % and saves+shares/view. Compare with 63 (statement) and 65 (question) after 5 Jan.
+- Format: chord loop Am F C G → no, use Em C G D (pop-folk), blocks then arpeggio; E minor; ~20 s, reel length equals the promised time
+- Hook: "learn this loop in 20 seconds"
+- Caption: "pause and copy. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
