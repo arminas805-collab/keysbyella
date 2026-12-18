@@ -27,3 +27,4 @@
 2026-12-18 REVIEWER checked 15: 15 pass, 0 fail, 0 hold; PASS reels ready in queue: 41 (46 unreviewed left: 87,89,91,94-128,138-145; 92/93 already reviewed). Non-xmas reels carry garland/snowman theme: fine until 25 Dec, consider plain theme later. Audio judged from measurements only.
 2026-12-18 10:16 UTC PUBLISHER posted 66_xmas_tut_christmas-jazz-in-bb.mp4 https://www.instagram.com/reel/DhFgo3eRLkW/; queue remaining 40 PASS / 46 unreviewed
 2026-12-18 11:46 UTC WATCHER all good: 00:07 and 10:07 slots posted (86, 66; 65 at 17:29 yesterday; permalink fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 17:10; postable 40, unposted 86, no fires; credits 0, analytics blind until 2027-01-05 or top-up
+2026-12-18 COACH-DAILY qa_measure.py auto-creates QA_OUT; lesson tweaks for Producer/Reviewer/Watcher/Publisher. Open: 46 unreviewed, Reviewer do 20+ per run; postable 40 ok.

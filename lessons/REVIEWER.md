@@ -4,7 +4,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 
 ## Standing improvements (the COACH promotes proven items here)
 - Dated reels (92, 93, 135): run `python3 tools/queue_count.py --project 92 93 135` to see when they will post; keep reviewing 71-91 so 92/93 land near New Year.
-- Review files without a qa row first, lowest number first.
+- Review files without a qa row first, lowest number first. 12-18: 46 unreviewed (87,89,91,94-128,138-145) after the 12-17 run was lost to the usage limit: do 20+ per run until under 20 left; 143 (moonlight, bars 1-2 only) check the notes.
 
 ## Run notes (dated, short)
 - 2026-12-18 run3: 15 reels ~13 min with qa_measure (xargs -P4) + qa_montage; zero rework. Hook lint by eye caught nothing new. Try next run: write qa rows from a dict in code (done today) and add a hook-lint script comparing OCR/schedule text.

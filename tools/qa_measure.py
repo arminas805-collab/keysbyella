@@ -4,6 +4,7 @@ import sys,subprocess,json,os,re,numpy as np
 from scipy.io import wavfile
 from scipy.signal import stft
 f=sys.argv[1]; out=os.environ.get('QA_OUT','/tmp/claude-0/qa'); stem=os.path.basename(f)[:-4]
+os.makedirs(out,exist_ok=True)
 def sh(c): return subprocess.run(c,capture_output=True,text=True)
 pr=json.loads(sh(['ffprobe','-v','error','-show_streams','-show_format','-of','json',f]).stdout)
 v=[s for s in pr['streams'] if s['codec_type']=='video'][0]; a=[s for s in pr['streams'] if s['codec_type']=='audio']

@@ -5,6 +5,8 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 ## Standing improvements (the COACH promotes proven items here)
 - Weekly or after queue changes: `python3 tools/queue_count.py --project 92 93` should show 12-26..12-31; if not, note it in ops_log.
 
+- 12-18 COACH: your run notes stopped after 12-17; add one dated note per run (or 'no change').
+
 ## Run notes (dated, short)
 - 2026-12-15 run 11:41: no repairs needed. Permalink WebFetch via subagent was blocked (permission timeout) and cost 5 min: skip it unless a post looks missing. Try next run: single python queue counter (postable/unposted) saved as tools/queue_count.py.
 - 2026-12-15 COACH: use 'python3 tools/queue_count.py' for postable/unposted/unreviewed counts and last-post age. Flag to Reviewer in ops_log if postable < 9.
