@@ -8,6 +8,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Check the raw file with: curl -sI <url> | grep -iE "^HTTP|content-length" (first line is the proxy's 200; read the HTTP/2 line).
 
 ## Run notes (dated, short)
+- 2026-12-18 run 17:10: 90 posted; submitted ~5 min then completed (attempts 1). Poll with sleep 60-110 x3. Skipped jazz 84/88 for sub-format rule.
 - 2026-12-18 run 10:10: 66 posted; submitted->completed in ~5 min (attempts 2), normal. Poll status with sleep 60 x N (sleep 120 hits the tool timeout); 3 runs in a row took 5-9 min to complete, do not redraft.
 - 2026-12-18 run 00:10: 86 went inProgress -> 'submitted: Instagram still processing' -> completed after ~9 min (attempts 2). That state is normal; wait up to 15 min, never redraft.
 - 2026-12-17 run 17:10: 65 stuck 'submitted' 17+ min (attempts 0). Recorded UNCONFIRMED in posted.csv to block a repost. Next run: check post d7d7fc04 status first.

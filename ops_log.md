@@ -28,3 +28,4 @@
 2026-12-18 10:16 UTC PUBLISHER posted 66_xmas_tut_christmas-jazz-in-bb.mp4 https://www.instagram.com/reel/DhFgo3eRLkW/; queue remaining 40 PASS / 46 unreviewed
 2026-12-18 11:46 UTC WATCHER all good: 00:07 and 10:07 slots posted (86, 66; 65 at 17:29 yesterday; permalink fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 17:10; postable 40, unposted 86, no fires; credits 0, analytics blind until 2027-01-05 or top-up
 2026-12-18 COACH-DAILY qa_measure.py auto-creates QA_OUT; lesson tweaks for Producer/Reviewer/Watcher/Publisher. Open: 46 unreviewed, Reviewer do 20+ per run; postable 40 ok.
+2026-12-18 17:15 UTC PUBLISHER posted 90_xmas_tut_dreamy-loop-in-g.mp4 https://www.instagram.com/reel/DhGQ8wMs3fa/; queue remaining 39 PASS / 46 unreviewed (skipped 84/88 jazz sub-format twice in a row)
