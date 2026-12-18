@@ -34,3 +34,18 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 135_xmas_tut_carol-of-the-bells.mp4,2026-12-16T08:34Z,PASS,4,5,4,"-13.6LUFS TP-1.5 hb0.01% c385Hz 21.3s st0.05s; key ok; trending carol, post before 25 Dec; Bb key has no letter label"
 136_tut_entertainer-3-steps.mp4,2026-12-16T08:34Z,PASS,4,5,4,"-13.5LUFS TP-1.5 hb0.01% c522Hz 27.5s st0.05s; key ok; known tune, 3 steps"
 137_tut_morning-mood.mp4,2026-12-16T08:34Z,PASS,3,5,4,-14.3LUFS TP-3.6 hb0.01% c684Hz 21.0s st0.05s; key ok; known tune
+56_tut_bach-prelude-in-c.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.0LUFS TP-2.4 hb0.01% c573Hz 32.3s st0.18s; hook typo fixed; first bars of Prelude in C, key ok; beginner-friendly classic"
+71_tut_royal-road-in-d.mp4,2026-12-18T08:45Z,PASS,4,5,4,"-15.4LUFS TP-4.4 hb0.0% c323Hz 35.4s st0.17s; key ok (G first); anime chord loop, popular"
+72_tut_andalusian-in-em.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.8LUFS TP-4.5 hb0.0% c345Hz 36.8s st0.17s; key ok (Em first); drama loop evergreen
+73_tut_canon-chords-in-a.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.1LUFS TP-4.4 hb0.0% c234Hz 43.7s st0.17s; key ok (A first); Pachelbel top performer
+74_tut_3-chords-in-f.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.3LUFS TP-4.7 hb0.01% c531Hz 34.1s st0.17s; key ok (F first); hook ""I IV V."" roman numerals less beginner-friendly"
+75_tut_jazz-251-in-c.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.7LUFS TP-5.2 hb0.0% c227Hz 38.3s st0.17s; key ok (Dm7 first); jazz median ok; jazz sub-format, avoid back-to-back"
+76_tut_twinkle-twinkle-left-hand.mp4,2026-12-18T08:45Z,PASS,4,5,4,"-12.9LUFS TP-1.4 hb0.01% c450Hz 28.6s st0.18s; right hand then left, 3 chords; loud -12.9 but TP ok; familiar tune"
+77_tut_minor-jazz-in-am.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.6LUFS TP-4.6 hb0.0% c393Hz 40.0s st0.17s; key ok (Bm7b5 first); jazz sub-format, avoid back-to-back"
+78_tut_dreamy-loop-in-d.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.7LUFS TP-5.0 hb0.0% c215Hz 41.9s st0.17s; key ok (Dmaj7 first); dreamy lofi loop, 2 dreamy xmas posted recently"
+79_tut_rock-chords-in-d.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.0LUFS TP-4.8 hb0.0% c227Hz 32.9s st0.17s; key ok (D first); rock loop clear promise
+80_tut_12-bar-blues-in-c.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.6LUFS TP-5.8 hb0.0% c361Hz 29.6s st0.17s; key ok (C7 first); blues, falling notes busy but aligned"
+81_tut_mary-had-a-little-lamb.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-13.4LUFS TP-1.4 hb0.01% c503Hz 38.5s st0.19s; familiar tune, beginner; low virality ceiling"
+82_tut_pop-loop-in-d.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.0LUFS TP-4.3 hb0.0% c246Hz 35.4s st0.17s; key ok (D first); pop loop evergreen
+83_tut_saddest-4-chords-in-gm.mp4,2026-12-18T08:45Z,PASS,4,5,4,-16.2LUFS TP-3.9 hb0.0% c367Hz 41.9s st0.17s; key ok (Gm first); LUFS 0.2 under -16 but fine; saddest chords proven format
+85_tut_50s-loop-in-g.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.4LUFS TP-5.3 hb0.0% c271Hz 36.8s st0.17s; key ok (G first); doo-wop loop
