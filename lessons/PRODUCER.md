@@ -11,4 +11,5 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 2026-12-16: all numbers 1-138 are used: for a dated reel, rename an unreviewed later file (no QA row) to the next free number and reuse its number (93 -> 138).
 - 2026-12-16: static hook fix works. Theme flag worked (next line).
 - 2026-12-17: reels posting after 26 Dec: wrap the song in briefs.plain() (s['theme']='plain': no trees/snow/snowman, piano icons). Check the title pill at full frame: a new icon overlapped the text, cost one re-render of 5.
+- 2026-12-18: 3 reels in ~2 min (33-39 s each). qa_measure.py needs /tmp/claude-0/qa/<name>.wav first (ffmpeg -vn). Try next run: add that step to tools/ as a wrapper. Skip a brief whose notes cannot be verified instead of guessing.
 - 2026-12-17: experiment: hypothesis question hook gets more shares/view than a statement; change 142 (question) vs 140 (statement); measure shares/view when analytics return; result: pending.

@@ -161,6 +161,33 @@ def swan_theme():
                       [("right hand", rh, '', 92), ("now both hands", rh, lh, 88)], 4))
 
 
+@song
+def moonlight_pattern():
+    # unit = one triplet eighth, 12 per bar; bars 1-2 of the opening (C#m, then C#m over B)
+    tri = " ".join(["G#3:1 C#4:1 E4:1"] * 4)
+    rh = tri + " " + tri
+    lh = "C#2+C#3:12 B1+B2:12"
+    return plain(steps("Moonlight Sonata", "the most famous piano piece.\none repeating pattern", "3 steps \u00b7 beethoven \u00b7 c# minor", rh, lh, 170, 12, order='LR'))
+
+
+@song
+def octave_bass_loop():
+    ch = "C4+E4+G4:4 B3+D4+G4:4 A3+C4+E4:4 A3+C4+F4:4"
+    bass = "C2+C3:4 G1+G2:4 A1+A2:4 F1+F2:4"
+    return plain(make("Pro Chord Loop", "one trick makes any\nchord loop sound pro", "c \u00b7 g \u00b7 am \u00b7 f",
+                      [("1. bass in octaves", '', bass, 100), ("2. chords on top", ch, bass, 100)], 4))
+
+
+@song
+def loop_20s():
+    ch = "G3+B3+E4:4 G3+C4+E4:4 G3+B3+D4:4 F#3+A3+D4:4"
+    bass = "E2:4 C3:4 G2:4 D3:4"
+    arp = " ".join(f"{n}:.5" for c in ("G3 B3 E4 G4", "G3 C4 E4 G4", "G3 B3 D4 G4", "F#3 A3 D4 F#4")
+                   for n in (c.split() + c.split()[::-1]))
+    return plain(make("20 Second Loop", "learn this loop\nin 20 seconds", "em \u00b7 c \u00b7 g \u00b7 d",
+                      [("Em  C  G  D", ch, bass, 102), ("now one note at a time", arp, bass, 102)], 4, tail=0.6))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -191,6 +218,16 @@ ENTRIES = [
      "#theentertainer #ragtime #pianotutorial #learnpiano #pianotok"),
     (137, 'morning_mood', '137_tut_morning-mood.mp4', "slow and soft. save this and try it tonight ☀️ ",
      "#grieg #morningmood #pianotutorial #easypiano #pianotok"),
+]
+
+
+ENTRIES += [
+    (143, 'moonlight_pattern', '143_tut_moonlight-sonata-pattern.mp4', "same 3 notes, over and over. save this and try it tonight \U0001F319 ",
+     "#moonlightsonata #beethoven #pianotutorial #learnpiano #pianotok"),
+    (144, 'octave_bass_loop', '144_tut_octave-bass-chord-loop.mp4', "bass note first, chords second. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #pianotricks #learnpiano #pianotutorial #pianotok"),
+    (145, 'loop_20s', '145_tut_em-loop-in-20-seconds.mp4', "pause and copy. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
 ]
 
 

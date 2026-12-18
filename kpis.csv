@@ -24,3 +24,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-17,WATCHER,19:41,1,5,1,"10:07 slot missed (usage limit), no make-up; confirmed 65; postable 27 / unposted 85"
 2026-12-18,PUBLISHER,00:07,1,14,0,"posted 86; skipped jazz 66/84 (sub-format); publish ~9 min, 2 attempts inside vidIQ"
 2026-12-18,ANALYST,05:23,4,5,0,"blind: 0 credits; briefs 66-69; no schedule change"
+2026-12-18,PRODUCER,06:10,3,9,0,"briefs 66,67,69 rendered ~35 s each; 68 skipped (unsure notes); buffer 87"
