@@ -34,3 +34,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-19,ANALYST,05:23,4,4,0,"blind: 0 credits; briefs 70-73; no schedule change; 2 searches generic"
 2026-12-19,PRODUCER,06:10,3,6,0,"briefs 70,72,73 rendered ~35 s each; 71 skipped (unsure notes); no FAILs; buffer 87"
 2026-12-19,REVIEWER,08:32,15,9,0,"15 PASS 0 FAIL; 4 captions fixed to match hooks; 34 unreviewed left; qa rows written from dict"
+2026-12-19,PUBLISHER,10:10,1,6,0,"posted 129; draft+publish; completed ~2.5 min, attempts 1; skipped jazz 88 (sub-format)"

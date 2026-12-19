@@ -8,6 +8,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Check the raw file with: curl -sI <url> | grep -iE "^HTTP|content-length" (first line is the proxy's 200; read the HTTP/2 line).
 
 ## Run notes (dated, short)
+- 2026-12-19 run 10:10: 129 posted; completed ~2.5 min after publish (attempts 1). Try next run: one sleep 100 then a single status check. vidiq_instagram_publish_reel is not loadable, use the draft path.
 - 2026-12-19 run 00:10: 84 posted; completed within ~1 min of publish (attempts 1). One 60s sleep + one status check was enough.
 - 2026-12-18 run 17:10: 90 posted; submitted ~5 min then completed (attempts 1). Poll with sleep 60-110 x3. Skipped jazz 84/88 for sub-format rule.
 - 2026-12-18 run 10:10: 66 posted; submitted->completed in ~5 min (attempts 2), normal. Poll status with sleep 60 x N (sleep 120 hits the tool timeout); 3 runs in a row took 5-9 min to complete, do not redraft.
