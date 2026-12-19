@@ -32,3 +32,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-18,PUBLISHER,17:10,1,9,0,"posted 90; draft+publish; completed ~5 min after 2 status checks, attempts 1"
 2026-12-19,PUBLISHER,00:07,1,6,0,"posted 84; draft+publish; completed <2 min, attempts 1"
 2026-12-19,ANALYST,05:23,4,4,0,"blind: 0 credits; briefs 70-73; no schedule change; 2 searches generic"
+2026-12-19,PRODUCER,06:10,3,6,0,"briefs 70,72,73 rendered ~35 s each; 71 skipped (unsure notes); no FAILs; buffer 87"

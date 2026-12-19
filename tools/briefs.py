@@ -188,6 +188,35 @@ def loop_20s():
                       [("Em  C  G  D", ch, bass, 102), ("now one note at a time", arp, bass, 102)], 4, tail=0.6))
 
 
+@song
+def canon_d_steps():
+    chs = ["D4+F#4+A4", "C#4+E4+A4", "D4+F#4+B4", "C#4+F#4+A4", "B3+D4+G4", "D4+F#4+A4", "B3+D4+G4", "C#4+E4+A4"]
+    bs = ["D2", "A1", "B1", "F#1", "G1", "D2", "G1", "A1"]
+    ch = " ".join(c + ":2" for c in chs)
+    bass = " ".join(f"{b}+{b[:-1]}{int(b[-1])+1}:2" for b in bs)
+    return plain(make("Canon in D", "8 chords. every\nwedding song", "3 steps \u00b7 pachelbel \u00b7 d major",
+                      [("1. bass first", '', bass, 112), ("2. chords on top", ch, '', 112), ("3. both hands", ch, bass, 112)], 4))
+
+
+@song
+def winter_loop():
+    ch = "D4+F4+A4:4 Bb3+D4+F4:4 A3+C4+F4:4 G3+C4+E4:4"
+    bass = "D2:4 Bb1:4 F2:4 C2:4"
+    arp = " ".join(f"{n}:.5" for c in ("D4 F4 A4 D5", "Bb3 D4 F4 Bb4", "A3 C4 F4 A4", "G3 C4 E4 G4")
+                   for n in (c.split() + c.split()[::-1]))
+    return plain(make("Winter Loop", "4 chords for a\nsnowy evening", "dm \u00b7 bb \u00b7 f \u00b7 c",
+                      [("Dm  Bb  F  C", ch, bass, 96), ("now one note at a time", arp, bass, 96),
+                       ("save this for later", "D4+F4+A4+D5:4", "D2+D3:4", 96)], 4, tail=0.8))
+
+
+@song
+def gymnopedie_2chords():
+    lh2 = "G2:1 B2+D3+F#3:2 D2:1 A2+C#3+F#3:2"
+    rh = "R:1 F#4:1 A4:1 G4:1 F#4:1 C#4:1 B3:1 C#4:1 D4:1 A3:3"
+    return plain(make("Gymnopedie No.1", "the calmest piano piece.\n2 chords", "satie \u00b7 the opening",
+                      [("1. just 2 chords", '', lh2 + " " + lh2, 84), ("2. add the melody", rh, lh2 + " " + lh2, 84)], 3))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -228,6 +257,15 @@ ENTRIES += [
      "#pianochords #pianotricks #learnpiano #pianotutorial #pianotok"),
     (145, 'loop_20s', '145_tut_em-loop-in-20-seconds.mp4', "pause and copy. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+]
+
+ENTRIES += [
+    (146, 'canon_d_steps', '146_tut_canon-in-d-3-steps.mp4', "bass first, chords second. save this and try it tonight \U0001F3B9 ",
+     "#pachelbel #pianochords #learnpiano #pianotutorial #pianotok"),
+    (147, 'winter_loop', '147_tut_winter-loop-in-dm.mp4', "pause and copy. save this and try it tonight \u2744\ufe0f ",
+     "#pianochords #winterpiano #learnpiano #pianotutorial #pianotok"),
+    (148, 'gymnopedie_2chords', '148_tut_gymnopedie-2-chords.mp4', "slow, soft, easy. save this and try it tonight \U0001F319 ",
+     "#satie #gymnopedie #pianotutorial #easypiano #pianotok"),
 ]
 
 
