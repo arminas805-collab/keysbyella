@@ -535,3 +535,31 @@ Basis: blind again (vidIQ 0 credits, Windsor TikTok only). Keeps last known winn
 - Hook: "learn this loop in 20 seconds"
 - Caption: "pause and copy. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+## 2026-12-19 (daily run)
+Basis: blind again (vidIQ 0 credits, Windsor TikTok only). Keeps last known winners (classical "steps" reels, chord loops, 19-28 s). Numbers 146+ post in January, non-Christmas, plain theme. Hooks plain yellow lowercase, frame 0. Own sound only. Check all notes by ear; if unsure, render the part you are sure of.
+
+### Brief 70 (priority 1): Pachelbel-style chord loop with a left-hand 3-step build (generic I-V-vi-iii-IV-I-IV-V)
+- Format: steps: bass notes, chords, both; D major; 22-26 s (Pachelbel chords were a top-3 reel)
+- Hook: "8 chords. every wedding song"
+- Caption: "bass first, chords second. save this and try it tonight 🎹"
+- Hashtags: #pachelbel #pianochords #learnpiano #pianotutorial #pianotok
+
+### Brief 71 (priority 2): Für Elise, the middle part, in 3 steps (PD, Beethoven)
+- Format: continues 62; right hand, left hand, both; keep to bars you are sure of; A minor; 22-26 s (Für Elise 3 steps was the best reel, 2.1x median)
+- Hook: "the part after the part everyone knows"
+- Caption: "3 steps, one small section. save this and try it tonight 🎹"
+- Hashtags: #furelise #beethoven #pianotutorial #learnpiano #pianotok
+
+### Brief 72 (priority 3): Gymnopedie No.1 first phrase (PD, Satie)
+- Format: left hand chord pair (G, D/F# area) then right hand melody; D major; 22-28 s. Verify by ear; render only the certain opening
+- Hook: "the calmest piano piece. 2 chords"
+- Caption: "slow, soft, easy. save this and try it tonight 🌙"
+- Hashtags: #satie #gymnopedie #pianotutorial #easypiano #pianotok
+
+### Brief 73 (priority 4, today's experiment): winter chord loop with an on-screen "save for later" cue
+- Hypothesis: a final-second text "save this for later" lifts saves per view vs captions alone. Compare with 70 (no cue) after 5 Jan.
+- Format: chord loop Dm Bb F C, blocks then arpeggio; D minor; ~20 s, end card text yellow lowercase, last 2 s
+- Hook: "4 chords for a snowy evening"
+- Caption: "pause and copy. save this and try it tonight ❄️"
+- Hashtags: #pianochords #winterpiano #learnpiano #pianotutorial #pianotok

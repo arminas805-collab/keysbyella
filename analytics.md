@@ -426,3 +426,19 @@ Queue: 26 PASS postable, 58 unreviewed (Reviewer failed 12-17). 92/93 still at r
 Research: no new Reels ranking change found (Instagram "Your Algorithm" control is the known 2026 change) https://about.instagram.com/blog/announcements/reels-algorithm-control , https://keywordseverywhere.com/news/instagram-algorithm-updates/ . No current piano trend list found; winter/classical seasonal pieces remain the safe bet.
 
 Briefs 66-69: Moonlight Sonata, octave-bass chord trick, Clair de Lune, "20 seconds" hook (experiment).
+
+## 2026-12-19 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only. No paid calls.
+
+Posting on time: 84 posted 12-19 00:12 UTC (permalink in posted.csv); no metrics.
+
+Best/worst (last known, 12-10): Für Elise 3 steps 2,348 views (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst: Für Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Types: chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588. Not enough data (<4 per slot).
+
+Schedule change: no.
+
+Queue: 38 PASS postable, 46 unreviewed. 92/93 (New Year) check: see ops_log.
+
+Research: no new Reels ranking change found (only generic algorithm explainers) https://keywordseverywhere.com/news/instagram-algorithm-updates/ . No current piano trend list; New Year / winter / classical seasonal remains the safe bet.
+
+Briefs 70-73 (January, non-Christmas): Pachelbel loop, Für Elise middle part, Gymnopedie, winter loop with save cue (experiment).
