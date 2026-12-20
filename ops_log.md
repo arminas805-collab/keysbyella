@@ -39,3 +39,4 @@
 2026-12-19 COACH-DAILY lessons: Producer (distinct NY hooks), Reviewer (20+/run, caption==hook), Watcher (obsolete reminder removed). All agents ran; postable 52, no repairs needed.
 2026-12-19 17:14 UTC PUBLISHER posted 88_xmas_tut_christmas-jazz-in-a.mp4 https://www.instagram.com/reel/DhI1mn3BGjX/; queue remaining 51 PASS / 34 unreviewed
 2026-12-19 19:46 UTC WATCHER all good: 00:07, 10:07, 17:07 slots posted (84, 129, 88; permalinks present, fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 00:10; postable 51, unposted 85, no fires; credits 0 (already logged today)
+2026-12-20 00:14 UTC PUBLISHER posted 130_xmas_tut_we-three-kings.mp4 https://www.instagram.com/reel/DhJleKZBFGT/; queue remaining 50 PASS / 34 unreviewed
