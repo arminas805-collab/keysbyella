@@ -442,3 +442,17 @@ Queue: 38 PASS postable, 46 unreviewed. 92/93 (New Year) check: see ops_log.
 Research: no new Reels ranking change found (only generic algorithm explainers) https://keywordseverywhere.com/news/instagram-algorithm-updates/ . No current piano trend list; New Year / winter / classical seasonal remains the safe bet.
 
 Briefs 70-73 (January, non-Christmas): Pachelbel loop, Für Elise middle part, Gymnopedie, winter loop with save cue (experiment).
+
+## 2026-12-20 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only. No paid calls.
+
+Posting on time: 130 posted 12-20 00:14 UTC (permalink in posted.csv); no metrics.
+
+Best/worst (last known, 12-10): Fur Elise 3 steps 2,348 views (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst: Fur Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Types: chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588. Not enough data (<4 per slot).
+
+Schedule change: no.
+
+Research: one search, nothing new on Reels ranking (generic explainers) https://www.socialpilot.co/blog/instagram-reels-algorithm . No named piano trend.
+
+Briefs 74-77 (January, non-Christmas): Canon loop with melody, Ode to Joy left hand, jazz 3-chord shells, loop-back end card (experiment).

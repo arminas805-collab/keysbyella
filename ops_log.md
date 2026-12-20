@@ -40,3 +40,4 @@
 2026-12-19 17:14 UTC PUBLISHER posted 88_xmas_tut_christmas-jazz-in-a.mp4 https://www.instagram.com/reel/DhI1mn3BGjX/; queue remaining 51 PASS / 34 unreviewed
 2026-12-19 19:46 UTC WATCHER all good: 00:07, 10:07, 17:07 slots posted (84, 129, 88; permalinks present, fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 00:10; postable 51, unposted 85, no fires; credits 0 (already logged today)
 2026-12-20 00:14 UTC PUBLISHER posted 130_xmas_tut_we-three-kings.mp4 https://www.instagram.com/reel/DhJleKZBFGT/; queue remaining 50 PASS / 34 unreviewed
+2026-12-20 ANALYST: blind (credits 0, Windsor TikTok only). Briefs 74-77 added (January, non-Christmas; numbers 149+). No schedule change.

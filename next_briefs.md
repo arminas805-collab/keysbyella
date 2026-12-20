@@ -563,3 +563,31 @@ Basis: blind again (vidIQ 0 credits, Windsor TikTok only). Keeps last known winn
 - Hook: "4 chords for a snowy evening"
 - Caption: "pause and copy. save this and try it tonight ❄️"
 - Hashtags: #pianochords #winterpiano #learnpiano #pianotutorial #pianotok
+
+## 2026-12-20 (daily run)
+Basis: blind again (vidIQ 0 credits, Windsor TikTok only). Winners first (classical "steps", chord loops, 19-28 s). Numbers 149+ post in January, non-Christmas, plain theme. Hooks plain yellow lowercase, frame 0. Own sound only. Verify notes by ear; if unsure render only the certain part.
+
+### Brief 74 (priority 1): Canon-style loop, right-hand melody over the chords (generic I-V-vi-iii-IV-I-IV-V)
+- Format: steps: chords, then top-note melody, then both; C major (white keys); 22-26 s
+- Hook: "same 8 chords, now with a melody"
+- Caption: "chords first, melody second. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 75 (priority 2): Ode to Joy, left-hand bass walk (PD, Beethoven)
+- Format: right hand melody, then simple root-note left hand, then both; C major; 20-24 s
+- Hook: "add a left hand to ode to joy"
+- Caption: "one note per bar is enough. save this and try it tonight 🎹"
+- Hashtags: #odetojoy #beethoven #pianotutorial #learnpiano #pianotok
+
+### Brief 76 (priority 3): Jazz ii-V-I as a 3-step "sounds expensive" build (generic)
+- Format: Dm7 G7 Cmaj7 shells, then add 9ths, then loop; C major; 20-24 s (jazz was ~1,050 median, below chords; keep short)
+- Hook: "3 chords that sound like a hotel lobby"
+- Caption: "pause and copy. save this and try it tonight 🎹"
+- Hashtags: #jazzpiano #pianochords #learnpiano #pianotutorial #pianotok
+
+### Brief 77 (priority 4, today's experiment): hook with a number of seconds on screen only for the final 3 s ("countdown end card")
+- Hypothesis: a closing text "again from the top" (loop-back cue) raises watched % (rewatches) vs no cue. Compare with 74 (no cue) after 5 Jan.
+- Format: Em C G D loop, blocks only, very short, exactly 2 loops; E minor; ~19 s; last 2 s text yellow lowercase
+- Hook: "2 loops. that's the whole song"
+- Caption: "play it twice. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
