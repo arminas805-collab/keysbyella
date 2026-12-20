@@ -6,9 +6,10 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Timing of a briefed or dated reel: `python3 tools/queue_count.py --project <numbers>` instead of counting by hand.
 - Blind runs (until 2027-01-05 or top-up): balance + Windsor connector check only, no other data hunting.
 
+- Blind runs: no web search at all (12-18..12-20 searches were generic); reuse the analytics.md last-known block, change only posting/queue lines.
+
 ## Run notes (dated, short)
 - 2026-12-20: blind run ~4 min, 1 search again generic. Next run: skip search entirely unless a named trend is known; reuse last-known block.
-- 2026-12-19: blind run ~4 min; both searches generic again. Next run: skip web search unless a named trend is known, use 1 search max.
 - 2026-12-18: blind run took ~5 min; web trend searches return generic pages (no piano trend), cap at 2 searches. Next run: reuse analytics.md last-known block as is, only change posting/queue lines.
 - 2026-12-17: new briefs get numbers 139+ and post in January, so brief for January, not the current week. Next run: check `queue_count.py --project 92 93` stays after 12-26.
 - 2026-12-16 experiment (week of 12-16): scene hook beats "3 steps" hook / brief 61 vs 55 and 60 / saves+shares per view after 5 Jan / result: pending.

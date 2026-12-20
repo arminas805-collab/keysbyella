@@ -15,6 +15,7 @@ python3 tools/add_schedule.py           # append rendered files to schedule.csv 
 - `piano.py` physical-model piano: inharmonic partials, 1-3 detuned strings, two decay stages, hammer thump, soundboard impulse response, sympathetic resonance under the sustain pedal, small room. 5 velocity layers, pedal events.
 - `reel.py` the look: night sky, snow, fairy-light garland, candy-colour falling notes with note letters, key glow and sparks, snowman and gift mascots, yellow pop-in hook text, "save for later" end card.
 - `library.py` song definitions. `variants.py` transposed chord-loop variants. `songs.py` the notation parser.
+- `hook_lint.py` (Reviewer/Producer): shared on-screen hooks + New Year/Christmas hook vs caption mismatches for unposted month.py reels.
 - `sf2.py` unused SF2 reader (the installed GM soundfont has only 8 short 22 kHz piano samples, so it was not used).
 
 ## Notation

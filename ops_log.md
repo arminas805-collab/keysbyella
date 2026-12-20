@@ -45,3 +45,4 @@
 2026-12-20 REVIEWER checked 15: 15 pass, 0 fail, 0 hold; PASS reels ready in queue: 64 (6 captions 108,109,112,113,116,117 fixed to match hooks; 24 unreviewed left: 120-128,138-152)
 2026-12-20 10:15 UTC PUBLISHER posted 135_xmas_tut_carol-of-the-bells.mp4 https://www.instagram.com/reel/DhKqJH3MWY4/; queue remaining 63 PASS / 24 unreviewed
 2026-12-20 11:50 UTC WATCHER all good: 00:07 and 10:07 slots posted (130, 135; 17:07 on 12-19 = 88); permalinks present, fetch skipped per lessons; Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 17:10; postable 63, unposted 87, no fires; credits 0, analytics blind until 2027-01-05 or top-up
+2026-12-20 COACH-DAILY added tools/hook_lint.py (shared hooks + NY/xmas caption mismatches: 122,124,125,127 open for Reviewer); lessons tuned for all 5 roles (promoted publisher wait path, analyst no-search, watcher list_triggers). All agents ran; postable 63, no repairs.

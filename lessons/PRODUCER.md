@@ -5,6 +5,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 ## Standing improvements (the COACH promotes proven items here)
 - FIRST fix every open Reviewer FAIL (12-16: 56, hook in tools/library.py line ~232), then render new reels. Read each hook string aloud for typos before rendering.
 - tools/briefs.py: add a @song with make()/steps() (sections = caption, RH, LH, bpm), add a row to ENTRIES, run `python3 tools/briefs.py` then `python3 tools/briefs.py schedule`. ~25 s per 20-28 s reel with 2 cores, loudnorm gives -13..-16 LUFS.
+- 12-20 COACH: `python3 tools/hook_lint.py` shows 4+ unposted reels sharing each NY hook (99,105,108,117 / 101,113,116,122,125 / 103,112,124,127): when adding new year reels, write a fresh hook string per reel and make the caption name it.
 - 12-19 COACH: month.py NY hooks make 93/99/105 share one on-screen hook; give each New Year reel a distinct hook (use all 3 NY variants once) and re-render only the two later ones (99, 105) when you have spare time; check next briefs' hooks against `grep -h hook tools/*.py` before render.
 
 ## Run notes (dated, short)
