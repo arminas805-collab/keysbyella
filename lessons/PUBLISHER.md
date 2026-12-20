@@ -9,6 +9,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Check the raw file with: curl -sI <url> | grep -iE "^HTTP|content-length" (first line is the proxy's 200; read the HTTP/2 line).
 
 ## Run notes (dated, short)
+- 2026-12-20 run 17:10: 49 posted (no xmas PASS left, 5 xmas reels were all used); sleep 100 + one status check completed (attempts 1). vidIQ draft tool says wait for approval; task-prompt authorization covers publish.
 - 2026-12-20 run 10:10: 135 posted; completed on first status check after sleep 100 (attempts 1). Keep sleep 100 + one check (4th time, promote to standing).
 - 2026-12-20 run 00:10: 130 posted; completed within ~2 min of publish (attempts 1). sleep 100 + one status check worked (3rd time, keep).
 - 2026-12-19 run 00:10: 84 posted; completed within ~1 min of publish (attempts 1). One 60s sleep + one status check was enough.
