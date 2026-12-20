@@ -8,6 +8,9 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Wait path (4 runs in a row worked): after social_post_publish `sleep 100`, then ONE social_post_status; only poll again if still 'submitted'. Never redraft.
 - Check the raw file with: curl -sI <url> | grep -iE "^HTTP|content-length" (first line is the proxy's 200; read the HTTP/2 line).
 
+- 12-20 COACH: 18 of 18 expected posts since 12-18 went out (12-17 lost slot 10:07 to the usage limit). After 12-25 xmas files are skipped automatically: the next candidates are 50-54 then NY reels; 92/93 should post ~12-30 (queue_count.py). No change needed.
+- 12-20 COACH experiment (week 12-21..12-27): hypothesis: starting the status check after sleep 100 is already optimal; change: none, only record 'minutes start->PUBLISHED' in kpis notes; measure: minutes (now 5-7).
+
 ## Run notes (dated, short)
 - 2026-12-20 run 17:10: 49 posted (no xmas PASS left, 5 xmas reels were all used); sleep 100 + one status check completed (attempts 1). vidIQ draft tool says wait for approval; task-prompt authorization covers publish.
 - 2026-12-20 run 10:10: 135 posted; completed on first status check after sleep 100 (attempts 1). Keep sleep 100 + one check (4th time, promote to standing).

@@ -456,3 +456,11 @@ Schedule change: no.
 Research: one search, nothing new on Reels ranking (generic explainers) https://www.socialpilot.co/blog/instagram-reels-algorithm . No named piano trend.
 
 Briefs 74-77 (January, non-Christmas): Canon loop with melody, Ode to Joy left hand, jazz 3-chord shells, loop-back end card (experiment).
+
+## 2026-12-20 Weekly coach
+Scorecard (12-15..12-20, first week of kpis): 52 runs. Posts: 16 of 18 expected (3/day except 12-17 = 2; 10:07 lost to usage limit, no double posts). Producer 6 runs/25 reels/79 min (3.2 min/reel, 2 retries: tool timeout, FAIL re-render). Reviewer 5 runs/80 reels/52 min (0.65 min/reel). Publisher 16 runs/119 min (~7 min/post), 2 retries. Watcher 9 runs, 1 repair. Analyst 6 runs, blind. QA: 80 PASS, 0 FAIL, 0 HOLD (FAIL causes: only 56 typo hook earlier, caption/hook mismatch 14 fixes).
+Calibration: impossible, credits 0 and every score 3-5/5/4-5; PASS carries no signal. Briefs vs median: unknown.
+Improvements: (1) Reviewer scoring rule so scores can differ (defect thresholds, no copied notes); (2) hook duplicates still 4 groups (hook_lint.py) -> Producer re-renders 3 newest; (3) Analyst capped at 2 briefs/run while blind (>=10 briefs ahead).
+Research: loop/end-card + payoff in first 3 s (socialk.it retention guide) -> Producer experiment using 152 vs 149.
+Experiments: Analyst brief cap, Producer loop end text, Reviewer 24-in-one, Publisher timing log, Watcher timestamp-first check.
+Blocked: analytics blind (credits 0 until 2027-01-05 renewal); calibration and briefs-vs-median wait for that.

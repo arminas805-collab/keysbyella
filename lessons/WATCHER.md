@@ -7,6 +7,9 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 
 - list_triggers always returns 2 pages (Publisher/Analyst on page 2): pass limit=100 and follow next_cursor; no need to note it again in run notes.
 
+- 12-20 COACH experiment (week 12-21..12-27): hypothesis: a missing slot is detected fastest by comparing posted.csv timestamps (3/day, within 2 h of 00:07/10:07/17:07) with `queue_count.py`, no vidIQ list needed unless a gap appears; change: do this first, call vidiq_social_post_list only on a gap; measure: minutes/run (now 4-6).
+- 12-26: 'Christmas first until 12-25' ends: confirm the Publisher then picks non-xmas reels and that no xmas file posts after 12-25.
+
 ## Run notes (dated, short)
 - 2026-12-15 run 11:41: no repairs needed. Permalink WebFetch via subagent was blocked (permission timeout) and cost 5 min: skip it unless a post looks missing. Try next run: single python queue counter (postable/unposted) saved as tools/queue_count.py.
 - 2026-12-15 COACH: use 'python3 tools/queue_count.py' for postable/unposted/unreviewed counts and last-post age. Flag to Reviewer in ops_log if postable < 9.

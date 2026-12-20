@@ -8,6 +8,8 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 
 - Blind runs: no web search at all (12-18..12-20 searches were generic); reuse the analytics.md last-known block, change only posting/queue lines.
 
+- 12-20 COACH experiment (week 12-21..12-27): hypothesis: while blind, the briefs add no learning; change: write max 2 briefs/run (keep >=10 unrendered briefs ahead of Producer) and spend saved time on one named-source check; measure: minutes/run (target <=3). Research source (socialk.it retention guide): end-card/loop endings and a visible payoff in first 3 s lift completion; keep 152 'again from the top' as the loop test.
+
 ## Run notes (dated, short)
 - 2026-12-20: blind run ~4 min, 1 search again generic. Next run: skip search entirely unless a named trend is known; reuse last-known block.
 - 2026-12-18: blind run took ~5 min; web trend searches return generic pages (no piano trend), cap at 2 searches. Next run: reuse analytics.md last-known block as is, only change posting/queue lines.

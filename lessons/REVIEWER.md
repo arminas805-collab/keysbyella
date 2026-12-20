@@ -8,6 +8,9 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-19 COACH: 34 unreviewed (106-128,138-148); do 20+ per run starting at 106, and after each caption fix verify caption==hook text again before writing PASS.
 - Review files without a qa row first, lowest number first. 12-18: 46 unreviewed (87,89,91,94-128,138-145) after the 12-17 run was lost to the usage limit: do 20+ per run until under 20 left; 143 (moonlight, bars 1-2 only) check the notes.
 
+- 12-20 COACH calibration: 80 of 80 QA rows are PASS, graphics always 5, sound always 4-5, viral 3-5: scores carry no information and cannot be calibrated (no views since credits 0). Rule: viral score 5 only if the hook is a clear promise AND a new variant (not the 3rd+ same progression); graphics/sound below 5/4 whenever a measurable defect exists (LUFS outside -16..-13, TP > -1.0, start > 0.3 s, hb > 0.05%). Write one specific note per reel, not a copied string.
+- 12-20 COACH experiment (week 12-21..12-27): hypothesis: reviewing the 24 unreviewed in one run (not 15) saves a run; change: do 24 in one go, hook_lint first; measure: minutes/reel (now ~0.55). Thresholds unchanged (LUFS -16..-13, TP <= -1.0) because no FAIL has occurred; a gate that never fails is fine while the Producer lints, but revisit once views exist.
+
 ## Run notes (dated, short)
 - 2026-12-20 run: 15 reels ~8 min, zero rework. 6 of 14 new-year/resolution reels had captions not matching the hook (hook rewrites again). hook_lint.py now exists (tools/); start at 120.
 - 2026-12-19 run: 15 reels ~9 min (measure 21 s). Captions drifted from on-screen hooks after hook rewrites (99,101,103,105): lint caption vs hook next run. Try next run: review 106-128 in one go (20+).
