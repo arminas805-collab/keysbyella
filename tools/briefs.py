@@ -217,6 +217,39 @@ def gymnopedie_2chords():
                       [("1. just 2 chords", '', lh2 + " " + lh2, 84), ("2. add the melody", rh, lh2 + " " + lh2, 84)], 3))
 
 
+@song
+def canon_melody_c():
+    chs = ["C3+G3+E4", "G2+D3+B3", "A2+E3+C4", "E2+B2+G3", "F2+C3+A3", "C3+G3+E4", "F2+C3+A3", "G2+D3+B3"]
+    ch = " ".join(c + ":2" for c in chs)
+    mel = "E5:2 D5:2 C5:2 B4:2 A4:2 G4:2 A4:2 B4:2"
+    return plain(make("Canon in C", "same 8 chords,\nnow with a melody", "3 steps \u00b7 pachelbel \u00b7 c major",
+                      [("1. chords", '', ch, 124), ("2. melody", mel, '', 124), ("3. both hands", mel, ch, 124)], 4))
+
+
+@song
+def ode_left_hand():
+    rh = "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2"
+    lh = "C3:4 G2:4 C3:4 G2:4"
+    return plain(steps("Ode to Joy", "add a left hand\nto ode to joy", "3 steps \u00b7 beethoven \u00b7 c major", rh, lh, 128, 4))
+
+
+@song
+def jazz_lobby():
+    shells = "D3+F3+C4:4 G2+F3+B3:4 C3+E3+B3:4"
+    nines = "D3+F3+C4+E4:4 G2+F3+A3+B3:4 C3+E3+B3+D4:4"
+    loop = "D3+F3+C4+E4:4 G2+F3+A3+B3:4 C3+E3+B3+D4:8"
+    return plain(make("Jazz ii-V-I", "3 chords that sound\nlike a hotel lobby", "3 steps \u00b7 dm7 \u00b7 g7 \u00b7 cmaj7",
+                      [("1. the 3 chords", shells, '', 96), ("2. add the 9ths", nines, '', 96), ("3. now loop it", loop, '', 96)], 4))
+
+
+@song
+def two_loops_em():
+    ch = "G3+B3+E4:4 G3+C4+E4:4 G3+B3+D4:4 F#3+A3+D4:4"
+    bass = "E2:4 C3:4 G2:4 D3:4"
+    return plain(make("2 Loops", "2 loops.\nthat's the whole song", "em \u00b7 c \u00b7 g \u00b7 d",
+                      [("Em  C  G  D", ch, bass, 112), ("again", ch, bass, 112), ("again from the top", "G3+B3+E4:4", "E2:4", 112)], 4, tail=0.8))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -266,6 +299,18 @@ ENTRIES += [
      "#pianochords #winterpiano #learnpiano #pianotutorial #pianotok"),
     (148, 'gymnopedie_2chords', '148_tut_gymnopedie-2-chords.mp4', "slow, soft, easy. save this and try it tonight \U0001F319 ",
      "#satie #gymnopedie #pianotutorial #easypiano #pianotok"),
+]
+
+
+ENTRIES += [
+    (149, 'canon_melody_c', '149_tut_canon-melody-in-c.mp4', "chords first, melody second. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (150, 'ode_left_hand', '150_tut_ode-to-joy-left-hand.mp4', "one note per bar is enough. save this and try it tonight \U0001F3B9 ",
+     "#odetojoy #beethoven #pianotutorial #learnpiano #pianotok"),
+    (151, 'jazz_lobby', '151_tut_jazz-hotel-lobby-chords.mp4', "pause and copy. save this and try it tonight \U0001F3B9 ",
+     "#jazzpiano #pianochords #learnpiano #pianotutorial #pianotok"),
+    (152, 'two_loops_em', '152_tut_2-loops-in-em.mp4', "play it twice. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
 ]
 
 
