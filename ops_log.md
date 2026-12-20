@@ -43,3 +43,4 @@
 2026-12-20 ANALYST: blind (credits 0, Windsor TikTok only). Briefs 74-77 added (January, non-Christmas; numbers 149+). No schedule change.
 2026-12-20 PRODUCER rendered 4 reels: 149_tut_canon-melody-in-c, 150_tut_ode-to-joy-left-hand, 151_tut_jazz-hotel-lobby-chords, 152_tut_2-loops-in-em (briefs 74,75,76,77; 20-27 s, plain theme, -14..-16 LUFS); no QA FAILs open; buffer now 88. REVIEWER: please check 149-152 (152 ends with 'again from the top' end text = experiment, brief 77).
 2026-12-20 REVIEWER checked 15: 15 pass, 0 fail, 0 hold; PASS reels ready in queue: 64 (6 captions 108,109,112,113,116,117 fixed to match hooks; 24 unreviewed left: 120-128,138-152)
+2026-12-20 10:15 UTC PUBLISHER posted 135_xmas_tut_carol-of-the-bells.mp4 https://www.instagram.com/reel/DhKqJH3MWY4/; queue remaining 63 PASS / 24 unreviewed

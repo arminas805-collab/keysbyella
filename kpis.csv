@@ -43,3 +43,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-20,ANALYST,05:25,4,4,0,"blind run; 1 search (generic); briefs 74-77; no schedule change"
 2026-12-20,PRODUCER,06:10,4,9,1,"briefs 74-77 rendered ~25 s each; first batch hit 2-min tool timeout (run briefs.py with timeout/background, 152 re-rendered); buffer 88"
 2026-12-20,REVIEWER,08:32,15,8,0,"15 PASS 0 FAIL; 6 captions fixed to hooks; 24 unreviewed left; measure 20 s xargs -P4; no Producer fire (64 PASS)"
+2026-12-20,PUBLISHER,10:07,1,5,0,posted 135; sleep 100 + one status check enough (completed first check)

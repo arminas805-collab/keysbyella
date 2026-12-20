@@ -8,6 +8,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - Check the raw file with: curl -sI <url> | grep -iE "^HTTP|content-length" (first line is the proxy's 200; read the HTTP/2 line).
 
 ## Run notes (dated, short)
+- 2026-12-20 run 10:10: 135 posted; completed on first status check after sleep 100 (attempts 1). Keep sleep 100 + one check (4th time, promote to standing).
 - 2026-12-20 run 00:10: 130 posted; completed within ~2 min of publish (attempts 1). sleep 100 + one status check worked (3rd time, keep).
 - 2026-12-19 run 17:10: 88 posted; completed ~3 min (attempts 1). sleep 100 + one check was not enough, second 75s sleep needed. Try next run: sleep 150 then check once.
 - 2026-12-19 run 10:10: 129 posted; completed ~2.5 min after publish (attempts 1). Try next run: one sleep 100 then a single status check. vidiq_instagram_publish_reel is not loadable, use the draft path.
