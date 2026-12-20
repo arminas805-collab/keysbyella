@@ -48,3 +48,4 @@
 2026-12-20 COACH-DAILY added tools/hook_lint.py (shared hooks + NY/xmas caption mismatches: 122,124,125,127 open for Reviewer); lessons tuned for all 5 roles (promoted publisher wait path, analyst no-search, watcher list_triggers). All agents ran; postable 63, no repairs.
 2026-12-20 17:13 UTC PUBLISHER posted 49_tut_canon-in-g.mp4 https://www.instagram.com/reel/DhLaMnbvUb1/; queue remaining 62 PASS / 24 unreviewed (no xmas PASS left)
 2026-12-20 COACH-WEEKLY scorecard 12-15..12-20: 16/18 posts, 0 doubles, 80 PASS/0 FAIL, scores uninformative (rule added); 5 experiments set; hook duplicates still 4 groups; analytics blind until 2027-01-05
+2026-12-20 19:46 UTC WATCHER all good: 00:07, 10:07, 17:07 slots posted (130, 135, 49; permalinks present, fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 00:10; postable 62, unposted 86, no fires; credits 0 (already logged today)
