@@ -25,3 +25,6 @@
 103_tut_50s-loop-in-f.mp4
 104_tut_ode-to-joy-in-g.mp4
 105_tut_royal-road-in-a.mp4
+106_tut_andalusian-in-gm.mp4
+107_tut_canon-chords-in-e.mp4
+108_tut_3-chords-in-e.mp4
