@@ -51,3 +51,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-20,WATCHER,19:41,1,4,0,"all slots posted; no repairs; no fires; queue_count.py + list_triggers 2 pages"
 2026-12-21,PUBLISHER,00:07,1,6,0,"posted 50; draft+publish; minutes start->PUBLISHED ~4, two 100 s waits (attempts 1)"
 2026-12-21,ANALYST,05:25,2,3,0,"blind run; 1 named-source search (nothing new); briefs 78-79; no schedule change"
+2026-12-21,PRODUCER,06:10,60,110,57,"briefs 78-79 = 153-154; 57 queued reels (75-138) re-rendered plain + unique hooks; first 55 min batch wasted (temp filename skipped plain theme, not checked)"

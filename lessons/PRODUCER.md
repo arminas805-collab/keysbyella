@@ -6,12 +6,11 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - FIRST fix every open Reviewer FAIL (12-16: 56, hook in tools/library.py line ~232), then render new reels. Read each hook string aloud for typos before rendering.
 - tools/briefs.py: add a @song with make()/steps() (sections = caption, RH, LH, bpm), add a row to ENTRIES, run `python3 tools/briefs.py` then `python3 tools/briefs.py schedule`. ~25 s per 20-28 s reel with 2 cores, loudnorm gives -13..-16 LUFS.
 - 12-20 COACH: `python3 tools/hook_lint.py` shows 4+ unposted reels sharing each NY hook (99,105,108,117 / 101,113,116,122,125 / 103,112,124,127): when adding new year reels, write a fresh hook string per reel and make the caption name it.
-- 12-19 COACH: month.py NY hooks make 93/99/105 share one on-screen hook; give each New Year reel a distinct hook (use all 3 NY variants once) and re-render only the two later ones (99, 105) when you have spare time; check next briefs' hooks against `grep -h hook tools/*.py` before render.
-
-- 12-20 COACH: run `python3 tools/hook_lint.py` after rendering. Still 4 duplicated New Year hooks (99,105,108,117 / 101,113,116,122,125 / 103,112,124,127): next run re-render at most 3 of them with unique hook strings (latest numbers first: 127,125,124) and update caption to name the hook.
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: end text 'again from the top' (152) + a 1-line payoff in first 3 s raises completion vs 149; change: add loop end text to every 3rd new reel; measure: retention/saves per view after 2027-01-05 (analytics blind until then; also note it in the schedule caption notes). Source: socialk.it Reels retention strategy.
 
 ## Run notes (dated, short)
+- 2026-12-21: wasted 55 min: a temp name (re_<file>) skipped the plain theme and nothing was checked. ALWAYS view a frame of the first output before a batch. make.py now picks theme/hooks from the output file name.
+- 2026-12-21: re-renders of 75-138 done plain (video only, `tools/replain.py`, ~30 s each). 51-74 still have Christmas decor: they should post by 25 Dec. On 25 Dec, any of 51-74 still unposted must be re-rendered (widen the range in replain.todo, delete them from replain_done.txt).
 - 2026-12-16: 4 short reels, ~26-34 s render each, no retries. Check all with tools/qa_measure.py + one frame sheet before commit.
 - 2026-12-16: all numbers 1-138 are used: for a dated reel, rename an unreviewed later file (no QA row) to the next free number and reuse its number (93 -> 138).
 - 2026-12-16: static hook fix works. Theme flag worked (next line).

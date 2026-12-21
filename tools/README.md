@@ -26,3 +26,4 @@ Write a function in `library.py` decorated with `@song` that returns `build(titl
 
 ## Month supply (files 57-128)
 `tools/chords.py` renders any progression in any key (`PROGS`, `register`, `blues`); `tools/tunes.py` holds the short public-domain melodies and transposed carols; `tools/month.py` lists the 72 entries in queue order, builds file names and captions, and `python3 tools/month.py schedule` appends the rows to `schedule.csv`. `python3 tools/batch.py` renders whatever is missing (about 75 s per reel).
+- `make.py` renders any queue file without `_xmas_` in its name in the plain theme and applies `hooks.py` (unique hooks). `replain.py [minutes]` re-renders video only (audio copied), commits every 3.
