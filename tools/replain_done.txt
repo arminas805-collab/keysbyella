@@ -51,3 +51,6 @@
 131_tut_mountain-king.mp4
 132_tut_gymnopedie-3-steps.mp4
 133_tut_minuet-in-g-3-steps.mp4
+134_tut_london-bridge.mp4
+136_tut_entertainer-3-steps.mp4
+137_tut_morning-mood.mp4
