@@ -11,7 +11,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: while blind, the briefs add no learning; change: write max 2 briefs/run (keep >=10 unrendered briefs ahead of Producer) and spend saved time on one named-source check; measure: minutes/run (target <=3). Research source (socialk.it retention guide): end-card/loop endings and a visible payoff in first 3 s lift completion; keep 152 'again from the top' as the loop test.
 
 ## Run notes (dated, short)
-- 2026-12-21: ~3 min with 2 briefs (COACH experiment on target); one search limited to Mosseri/Reels found only third-party explainers. Next run: same 2-brief cap, try an official domain filter (about.instagram.com) for the one check.
+- 2026-12-21: ~3 min with 2 briefs (COACH experiment on target); one search limited to Mosseri/Reels found only third-party explainers. Next run: same 2-brief cap, try an official domain filter (about.instagram.com) for the one check. If HEAD is detached, push with `git push origin HEAD:main`.
 - 2026-12-20: blind run ~4 min, 1 search again generic. Next run: skip search entirely unless a named trend is known; reuse last-known block.
 - 2026-12-17: new briefs get numbers 139+ and post in January, so brief for January, not the current week. Next run: check `queue_count.py --project 92 93` stays after 12-26.
 - 2026-12-16 experiment (week of 12-16): scene hook beats "3 steps" hook / brief 61 vs 55 and 60 / saves+shares per view after 5 Jan / result: pending.
