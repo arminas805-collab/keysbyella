@@ -13,3 +13,6 @@
 74_tut_3-chords-in-f.mp4
 75_tut_jazz-251-in-c.mp4
 76_tut_twinkle-twinkle-left-hand.mp4
+77_tut_minor-jazz-in-am.mp4
+78_tut_dreamy-loop-in-d.mp4
+79_tut_rock-chords-in-d.mp4
