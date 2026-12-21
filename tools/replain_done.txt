@@ -31,3 +31,6 @@
 96_tut_minor-jazz-in-dm.mp4
 97_tut_dreamy-loop-in-f.mp4
 98_tut_frere-jacques.mp4
+99_tut_rock-chords-in-a.mp4
+100_tut_12-bar-blues-in-g.mp4
+101_tut_pop-loop-in-a.mp4
