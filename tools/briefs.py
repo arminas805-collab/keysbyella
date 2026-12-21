@@ -250,6 +250,24 @@ def two_loops_em():
                       [("Em  C  G  D", ch, bass, 112), ("again", ch, bass, 112), ("again from the top", "G3+B3+E4:4", "E2:4", 112)], 4, tail=0.8))
 
 
+@song
+def flowing_four():
+    blk = "C4+E4+G4:4 B3+D4+G4:4 C4+E4+A4:4 C4+F4+A4:4"
+    brk = "C4 E4 G4 E4 B3 D4 G4 D4 C4 E4 A4 E4 C4 F4 A4 F4"
+    bass = "C3:4 G2:4 A2:4 F2:4"
+    return plain(make("Flowing Chords", "same 4 chords,\nbut they flow now", "3 steps \u00b7 c \u00b7 g \u00b7 am \u00b7 f",
+                      [("1. block chords", blk, '', 120), ("2. one note at a time", brk, '', 120), ("3. both hands", brk, bass, 120)], 4))
+
+
+@song
+def listen_first():
+    ch = "A3+C4+E4:4 A3+D4+F4:4 B3+D4+G4:4 C4+E4+G4:4"
+    bass = "A2:4 D3:4 G2:4 C3:4"
+    return plain(make("A Minor Loop", "you'll play this in 20\nseconds. listen first", "am \u00b7 dm \u00b7 g \u00b7 c",
+                      [("listen", "A3+C4+E4:2 A3+D4+F4:2 B3+D4+G4:2 C4+E4+G4:2", "A2:2 D3:2 G2:2 C3:2", 150),
+                       ("1. right hand", ch, '', 132), ("2. left hand", '', bass, 132), ("3. together", ch, bass, 132)], 4))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -311,6 +329,14 @@ ENTRIES += [
      "#jazzpiano #pianochords #learnpiano #pianotutorial #pianotok"),
     (152, 'two_loops_em', '152_tut_2-loops-in-em.mp4', "play it twice. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+]
+
+
+ENTRIES += [
+    (153, 'flowing_four', '153_tut_4-chords-broken.mp4', "blocks first, then one note at a time. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (154, 'listen_first', '154_tut_am-loop-listen-first.mp4', "listen once, then copy. save this for tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #minorchords #pianotok"),
 ]
 
 
