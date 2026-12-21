@@ -43,3 +43,6 @@
 121_tut_minor-jazz-in-em.mp4
 122_tut_rock-chords-in-e.mp4
 123_tut_12-bar-blues-in-a.mp4
+124_tut_pop-loop-in-e.mp4
+125_tut_50s-loop-in-bb.mp4
+126_tut_jazz-251-in-g.mp4
