@@ -16,3 +16,6 @@
 77_tut_minor-jazz-in-am.mp4
 78_tut_dreamy-loop-in-d.mp4
 79_tut_rock-chords-in-d.mp4
+80_tut_12-bar-blues-in-c.mp4
+81_tut_mary-had-a-little-lamb.mp4
+82_tut_pop-loop-in-d.mp4
