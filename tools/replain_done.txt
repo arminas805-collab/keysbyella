@@ -40,3 +40,6 @@
 118_tut_canon-chords-in-d.mp4
 119_tut_jazz-251-in-eb.mp4
 120_tut_toccata-in-d-minor.mp4
+121_tut_minor-jazz-in-em.mp4
+122_tut_rock-chords-in-e.mp4
+123_tut_12-bar-blues-in-a.mp4
