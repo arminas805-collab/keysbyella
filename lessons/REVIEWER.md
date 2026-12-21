@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-21 COACH: on reels posting after 12-25, look at the TOP of a frame too: no string lights, trees or snow (the lights slipped through 12-21).
 - 12-20 COACH: run `python3 tools/hook_lint.py` (10 s) BEFORE viewing frames: lists shared on-screen hooks and NY/Christmas hooks whose caption lacks the theme (12-20: 122,124,125,127 mismatch). Fix the caption in schedule.csv (binary edit) to name the hook, then re-run.
 - Dated reels (92, 93, 135): run `python3 tools/queue_count.py --project 92 93 135` to see when they will post; keep reviewing 71-91 so 92/93 land near New Year.
 - 12-19 COACH: 34 unreviewed (106-128,138-148); do 20+ per run starting at 106, and after each caption fix verify caption==hook text again before writing PASS.

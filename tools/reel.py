@@ -272,22 +272,23 @@ class Scene:
             a = 0.55 + 0.45 * math.sin(t * sp + ph)
             c = int(120 + 135 * a)
             cv2.circle(f, (int(x), int(y)), max(1, int(r * (0.6 + 0.5 * a))), (c, c, min(255, c + 20)), -1, cv2.LINE_AA)
-        # garland
-        pts = np.array(self.wire + [], np.int32)
-        cv2.polylines(f, [pts], False, (40, 90, 60), 5, cv2.LINE_AA)
-        flash = {}
-        for n in self.events:
-            dt = t - n['t']
-            if 0 <= dt < 0.5:
-                idx = int(np.clip((n['m'] - self.start) / max(1, (self.end - self.start)) * (len(self.wire) - 1), 0, len(self.wire) - 1))
-                flash[idx] = max(flash.get(idx, 0), 1 - dt / 0.5)
-        for i, (x, y) in enumerate(self.wire):
-            base = 0.55 + 0.25 * math.sin(t * 2.2 + i * 1.3)
-            lit = min(1.0, base + flash.get(i, 0) * 0.9)
-            b = self.bulb[i % 5]
-            gl = self.bglow[i % 5]
-            blit(f, gl, x - 26, y + 14 - 26 + 8, alpha=0.55 * lit)
-            blit(f, b, x - 16, y, alpha=0.6 + 0.4 * lit)
+        # garland (Christmas lights): off for plain reels
+        if not self.plain:
+            pts = np.array(self.wire + [], np.int32)
+            cv2.polylines(f, [pts], False, (40, 90, 60), 5, cv2.LINE_AA)
+            flash = {}
+            for n in self.events:
+                dt = t - n['t']
+                if 0 <= dt < 0.5:
+                    idx = int(np.clip((n['m'] - self.start) / max(1, (self.end - self.start)) * (len(self.wire) - 1), 0, len(self.wire) - 1))
+                    flash[idx] = max(flash.get(idx, 0), 1 - dt / 0.5)
+            for i, (x, y) in enumerate(self.wire):
+                base = 0.55 + 0.25 * math.sin(t * 2.2 + i * 1.3)
+                lit = min(1.0, base + flash.get(i, 0) * 0.9)
+                b = self.bulb[i % 5]
+                gl = self.bglow[i % 5]
+                blit(f, gl, x - 26, y + 14 - 26 + 8, alpha=0.55 * lit)
+                blit(f, b, x - 16, y, alpha=0.6 + 0.4 * lit)
         # snow
         for x, y, r, v, ph, fr in ([] if self.plain else self.flakes):
             yy_ = (y + v * t) % (H + 20) - 10

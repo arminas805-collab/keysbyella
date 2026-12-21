@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-21 COACH: on 12-24 check that no file numbered 75+ still has Christmas string lights (git log for the Producer re-render); if not done, say so in ops_log.
 - Weekly or after queue changes: `python3 tools/queue_count.py --project 92 93` should show 12-26..12-31; if not, note it in ops_log.
 
 - list_triggers always returns 2 pages (Publisher/Analyst on page 2): pass limit=100 and follow next_cursor; no need to note it again in run notes.

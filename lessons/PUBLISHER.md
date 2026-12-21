@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-21 COACH: qa.csv has FAIL rows now and the latest row per file wins (an older PASS does not count); take the candidate from `python3 tools/queue_count.py`.
 - Publish path: video_upload -> social_post_draft_create -> social_post_publish -> social_post_status (vidiq_instagram_publish_reel is gone). Never publish a second draft before checking the first one's status and posted.csv.
 
 - Wait path (4 runs in a row worked): after social_post_publish `sleep 100`, then ONE social_post_status; only poll again if still 'submitted'. Never redraft.
@@ -20,5 +21,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 2026-12-19 run 00:10: 84 posted; completed within ~1 min of publish (attempts 1). One 60s sleep + one status check was enough.
 - 2026-12-18 run 17:10: 90 posted; submitted ~5 min then completed (attempts 1). Poll with sleep 60-110 x3. Skipped jazz 84/88 for sub-format rule.
 - 2026-12-18 run 10:10: 66 posted; submitted->completed in ~5 min (attempts 2), normal. Poll status with sleep 60 x N (sleep 120 hits the tool timeout); 3 runs in a row took 5-9 min to complete, do not redraft.
-- 2026-12-17 run 17:10: 65 stuck 'submitted' 17+ min (attempts 0). Recorded UNCONFIRMED in posted.csv to block a repost. Next run: check post d7d7fc04 status first.
 - 2026-12-15 COACH: replace the inline snippet with 'python3 tools/queue_count.py' (next 5 candidates by the xmas rule + hours since last post). Still check the sub-format rule (christmas-jazz never twice in a row) by eye.

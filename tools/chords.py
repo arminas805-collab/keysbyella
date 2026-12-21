@@ -78,7 +78,7 @@ def voicings(prog, key):
         pcs = [(root + i) % 12 for i in ivs]
         v = _place(pcs, prev); prev = v
         lr = 38 + ((root - 38) % 12)
-        out.append(dict(name=note_name(root, flats) + suf, rh=v, lh=[lr, lr + 7], root=lr))
+        out.append(dict(name=note_name(root, flats) + suf, rh=v, lh=[lr, lr + (6 if typ == 'm7b5' else 7)], root=lr))
     return out
 
 def nn(m):
