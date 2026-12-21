@@ -464,3 +464,19 @@ Improvements: (1) Reviewer scoring rule so scores can differ (defect thresholds,
 Research: loop/end-card + payoff in first 3 s (socialk.it retention guide) -> Producer experiment using 152 vs 149.
 Experiments: Analyst brief cap, Producer loop end text, Reviewer 24-in-one, Publisher timing log, Watcher timestamp-first check.
 Blocked: analytics blind (credits 0 until 2027-01-05 renewal); calibration and briefs-vs-median wait for that.
+
+## 2026-12-21 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only, no Instagram connector. No paid calls.
+
+Posting on time: 50 posted 12-21 00:13 UTC (permalink in posted.csv); no metrics.
+
+Best/worst (last known, 12-10): Fur Elise 3 steps 2,348 views (2.1x median 1,112; 2.7% saves+shares/view), Pachelbel chords 1,885, 4 chords 1,608. Worst: Fur Elise "got me thinking" 145, Silent Night full 201, grand vs upright 211.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Types: chord 1,336, Christmas 1,180, jazz 1,052, falling-note 588. Not enough data (<4 per slot).
+
+Schedule change: no.
+
+Queue: 85 unposted, 61 PASS postable, 24 unreviewed. New Year reels 92/93 project to 12-30.
+
+Research: one search, only third-party explainers, no new official ranking change seen https://www.socialpilot.co/blog/instagram-reels-algorithm .
+
+Briefs 78-79 (January, non-Christmas, plain theme): broken-chord 4-chord loop, result-first hook (experiment).

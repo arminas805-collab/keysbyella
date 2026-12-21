@@ -591,3 +591,19 @@ Basis: blind again (vidIQ 0 credits, Windsor TikTok only). Winners first (classi
 - Hook: "2 loops. that's the whole song"
 - Caption: "play it twice. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+## 2026-12-21 (daily run)
+Basis: blind (vidIQ 0 credits, no Windsor Instagram connector). Capped at 2 briefs (COACH experiment). January, non-Christmas, plain theme (no seasonal decorations). Chord loops = winning type.
+
+### Brief 78 (priority 1): 4 chords turned into broken chords (generic I-V-vi-IV)
+- Format: block chords, then the same chords broken one note at a time, then both hands; C major (C G Am F); 22-26 s
+- Hook: "same 4 chords, but they flow now"
+- Caption: "blocks first, then one note at a time. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 79 (priority 2, today's experiment): finished result first, then the breakdown
+- Hypothesis: playing the full two-hand result in the first 3 s, then teaching it, raises watched % vs a steps-first reel. Compare with 78 (steps first) after 5 Jan.
+- Format: 3 s full preview, then right hand, left hand, both; A minor (Am Dm G C, generic loop); 22-26 s
+- Hook: "you'll play this in 20 seconds. listen first"
+- Caption: "listen once, then copy. save this for tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #minorchords #pianotok
