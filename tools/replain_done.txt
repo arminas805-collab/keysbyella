@@ -43,3 +43,6 @@
 108_tut_3-chords-in-e.mp4
 109_tut_twinkle-twinkle-in-f.mp4
 110_tut_jazz-251-in-bb.mp4
+111_tut_minor-jazz-in-gm.mp4
+112_tut_dreamy-loop-in-a.mp4
+113_tut_rock-chords-in-g.mp4
