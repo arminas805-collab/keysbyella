@@ -12,6 +12,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: starting the status check after sleep 100 is already optimal; change: none, only record 'minutes start->PUBLISHED' in kpis notes; measure: minutes (now 5-7).
 
 ## Run notes (dated, short)
+- 2026-12-21 run 10:10: 51 posted; still processing at the first check, completed at the second (2nd run in a row; normal).
 - 2026-12-21 run 00:10: 50 posted, completed ~3.5 min after publish (one sleep 100 was not enough, second check done). Non-xmas reels with xmas decor noted in ops_log.
 - 2026-12-20 run 17:10: 49 posted (no xmas PASS left, 5 xmas reels were all used); sleep 100 + one status check completed (attempts 1). vidIQ draft tool says wait for approval; task-prompt authorization covers publish.
 - 2026-12-20 run 10:10: 135 posted; completed on first status check after sleep 100 (attempts 1). Keep sleep 100 + one check (4th time, promote to standing).
