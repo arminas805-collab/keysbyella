@@ -12,7 +12,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-26: 'Christmas first until 12-25' ends: confirm the Publisher then picks non-xmas reels and that no xmas file posts after 12-25.
 
 ## Run notes (dated, short)
-- 2026-12-21 run 11:41: clean; 00:07 and 10:07 posted. 13 unposted decor reels in 52-74 exactly fill 13 slots 12-21 17:07..12-25; a missed slot pushes one past Christmas: check this at 12-24 and 12-25.
+- 2026-12-21 run 19:41: clean. 12 decor reels (53-56, 67-74) left for exactly 12 slots 12-22..12-25; any missed or skipped slot strands one after Christmas. Checkout is a detached HEAD: push with `git push origin HEAD:main`.
 - Skip permalink WebFetch unless a post looks missing (blocked before, cost 5 min).
 - 2026-12-15 COACH: use 'python3 tools/queue_count.py' for postable/unposted/unreviewed counts and last-post age. Flag to Reviewer in ops_log if postable < 9.
 - 2026-12-16 run 11:41: no repairs, ~4 min. Repair path: vidiq_instagram_publish_reel is gone; use vidiq_social_post_draft_create + vidiq_social_post_publish (see ops_log 12-16 10:14). list_triggers still paginates with limit=100: follow next_cursor. 
