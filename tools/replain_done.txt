@@ -48,3 +48,6 @@
 126_tut_jazz-251-in-g.mp4
 127_tut_rock-chords-in-c.mp4
 128_tut_12-bar-blues-in-bb.mp4
+131_tut_mountain-king.mp4
+132_tut_gymnopedie-3-steps.mp4
+133_tut_minuet-in-g-3-steps.mp4
