@@ -12,6 +12,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: reviewing the 24 unreviewed in one run (not 15) saves a run; change: do 24 in one go, hook_lint first; measure: minutes/reel (now ~0.55). Thresholds unchanged (LUFS -16..-13, TP <= -1.0) because no FAIL has occurred; a gate that never fails is fine while the Producer lints, but revisit once views exist.
 
 ## Run notes (dated, short)
+- 2026-12-21 run: 42 reels (26 new + 16 rechecks) ~8 min; the 24-in-one experiment worked (~0.2 min/reel): promote to "review all unreviewed in one run". Found m7b5 reels (77,96,111,121) with a perfect 5th in the left hand: compare chord symbols with BOTH hands for altered chords, not just the first chord. qa_measure.py now prints 'flags' (limits: LUFS -16..-12, start <=0.5 s).
 - 2026-12-20 run: 15 reels ~8 min, zero rework. 6 of 14 new-year/resolution reels had captions not matching the hook (hook rewrites again). hook_lint.py now exists (tools/); start at 120.
 - 2026-12-19 run: 15 reels ~9 min (measure 21 s). Captions drifted from on-screen hooks after hook rewrites (99,101,103,105): lint caption vs hook next run. Try next run: review 106-128 in one go (20+).
 - 2026-12-18 run3: 15 reels ~13 min with qa_measure (xargs -P4) + qa_montage; zero rework. Hook lint by eye caught nothing new. Try next run: write qa rows from a dict in code (done today) and add a hook-lint script comparing OCR/schedule text.

@@ -32,4 +32,5 @@ for q in e10<0.003:
 r['maxsil_s']=best/100
 for tt in [0.3,2,6,12,max(dur-1.5,0)]:
     sh(['ffmpeg','-y','-ss',str(tt),'-i',f,'-frames:v','1','-vf','scale=360:-1',f'{out}/{stem}_{tt:.1f}.jpg'])
+r['flags']=[k for k,bad in (('lufs',not -16<=r['lufs']<=-12),('tp',r['tp']>-1),('late_start',r['start_s'] is None or r['start_s']>0.5),('clip',r['clip']>0),('harsh',r['hb%']>8 or r['cent']>2500),('format',r['res']!='1080x1920' or r['vc']!='h264' or r['ac']!='aac' or not 3<=r['dur']<=90)) if bad]
 print(json.dumps(r))

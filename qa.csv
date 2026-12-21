@@ -80,3 +80,45 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 118_tut_canon-chords-in-d.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.0 LUFS, TP -4.0, hb 0.0%, cent 219Hz, 43.7s, start 0.17s; same progression as queued other key, ok"
 119_tut_jazz-251-in-eb.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.2 LUFS, TP -1.9, hb 0.01%, cent 416Hz, 38.3s, start 0.17s"
 135_xmas_tut_carol-of-the-bells.mp4,2026-12-20T08:33Z,PASS,4,5,5,"-13.6 LUFS, TP -1.5, hb 0.01%, cent 385Hz, 21.3s, start 0.05s; recheck before post, ok"
+120_tut_toccata-in-d-minor.mp4,2026-12-21T08:37Z,PASS,4,5,4,-14.5LUFS TP-1.5 hb0.0% c265Hz 23.3s st0.18s; Toccata notes/title ok; strong hook
+122_tut_rock-chords-in-e.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.4LUFS TP-4.4 hb0.0% c310Hz 32.9s st0.17s; E first ok; NY hook matches caption; rock loop
+123_tut_12-bar-blues-in-a.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.7LUFS TP-4.8 hb0.0% c403Hz 29.6s st0.17s; A7 first ok; blues 4th key in queue
+124_tut_pop-loop-in-e.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.5LUFS TP-4.0 hb0.0% c338Hz 35.4s st0.17s; E first ok; NY pop hook
+125_tut_50s-loop-in-bb.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.1LUFS TP-3.8 hb0.0% c354Hz 36.8s st0.17s; Bb first ok; resolution hook
+126_tut_jazz-251-in-g.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.9LUFS TP-3.8 hb0.0% c270Hz 38.3s st0.17s; Am7 first ok; jargon 'ii-V-I' hook
+127_tut_rock-chords-in-c.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.4LUFS TP-3.4 hb0.01% c530Hz 32.9s st0.17s; C first ok; january hook
+128_tut_12-bar-blues-in-bb.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.1LUFS TP-5.3 hb0.0% c453Hz 29.6s st0.17s; Bb7 ok; 12-bar repeat of 123
+138_tut_canon-chords-in-bb.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.7LUFS TP-3.1 hb0.0% c304Hz 43.7s st0.17s; Bb first ok; canon again
+139_tut_fur-elise-next-part.mp4,2026-12-21T08:37Z,PASS,4,5,4,"-13.1LUFS TP-2.0 hb0.0% c341Hz 24.3s st0.05s; Fur Elise part 2, 3 steps, key A ok"
+140_tut_movie-chords.mp4,2026-12-21T08:37Z,PASS,4,5,4,-14.9LUFS TP-2.3 hb0.0% c311Hz 22.2s st0.05s; Am F C G matches; movie hook
+141_tut_chopin-prelude-e-minor.mp4,2026-12-21T08:37Z,PASS,4,5,4,-14.9LUFS TP-5.7 hb0.0% c481Hz 24.3s st0.04s; Em ok; clear 2-note promise
+142_tut_swan-lake-theme.mp4,2026-12-21T08:37Z,PASS,4,5,4,-13.4LUFS TP-2.7 hb0.0% c300Hz 23.1s st0.05s; melody E first; guess-the-song hook
+143_tut_moonlight-sonata-pattern.mp4,2026-12-21T08:37Z,PASS,5,5,4,"-14.7LUFS TP-2.9 hb0.0% c382Hz 27.2s st0.05s; C#m ok; famous piece, new in queue"
+145_tut_em-loop-in-20-seconds.mp4,2026-12-21T08:37Z,PASS,4,5,4,-15.5LUFS TP-3.6 hb0.0% c390Hz 19.4s st0.05s; Em C G D ok; same loop as 152
+146_tut_canon-in-d-3-steps.mp4,2026-12-21T08:37Z,PASS,4,5,4,-14.8LUFS TP-3.2 hb0.0% c261Hz 27.5s st0.05s; D first ok; canon repeat of 138
+147_tut_winter-loop-in-dm.mp4,2026-12-21T08:37Z,PASS,4,5,4,-14.9LUFS TP-4.0 hb0.0% c271Hz 23.3s st0.05s; Dm Bb F C ok; winter save hook
+148_tut_gymnopedie-2-chords.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.8LUFS TP-5.7 hb0.0% c253Hz 18.9s st0.05s; G/D chords ok; 2nd Gymnopedie (132)
+149_tut_canon-melody-in-c.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.9LUFS TP-3.9 hb0.0% c359Hz 25.0s st0.04s; C ok; canon 3rd time near 138/146
+150_tut_ode-to-joy-left-hand.mp4,2026-12-21T08:37Z,PASS,4,5,4,-14.0LUFS TP-1.8 hb0.01% c487Hz 24.3s st0.05s; Ode melody E ok; left-hand promise
+151_tut_jazz-hotel-lobby-chords.mp4,2026-12-21T08:37Z,PASS,4,5,4,-15.7LUFS TP-2.6 hb0.0% c335Hz 26.7s st0.05s; Dm7 G7 Cmaj7 ok; good hook
+152_tut_2-loops-in-em.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.5LUFS TP-3.2 hb0.0% c373Hz 20.1s st0.05s; same em-c-g-d as 145; vague 'whole song' hook
+153_tut_4-chords-broken.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.5LUFS TP-1.8 hb0.01% c514Hz 25.8s st0.05s; C G Am F ok; same chords as 144
+154_tut_am-loop-listen-first.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.6LUFS TP-2.1 hb0.0% c355Hz 26.8s st0.05s; Am first ok; hook says 20s, reel 27s"
+121_tut_minor-jazz-in-em.mp4,2026-12-21T08:37Z,FAIL,4,5,2,"-15.6LUFS TP-3.6 hb0.0% c497Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (C# vs C); fix lh=root+6 in chords.py, re-render"
+77_tut_minor-jazz-in-am.mp4,2026-12-21T08:37Z,FAIL,3,5,2,"-15.6LUFS TP-4.6 hb0.0% c393Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (F# vs F); fix lh=root+6 in chords.py, re-render"
+96_tut_minor-jazz-in-dm.mp4,2026-12-21T08:37Z,FAIL,4,5,2,"-15.6LUFS TP-4.7 hb0.0% c282Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (B vs Bb); fix lh=root+6 in chords.py, re-render"
+111_tut_minor-jazz-in-gm.mp4,2026-12-21T08:37Z,FAIL,4,5,2,"-15.3LUFS TP-3.8 hb0.0% c258Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (E vs Eb); fix lh=root+6 in chords.py, re-render"
+144_tut_octave-bass-chord-loop.mp4,2026-12-21T08:37Z,FAIL,4,5,3,"-16.9LUFS TP-3.7 hb0.0% c201Hz 21.0s st0.05s; too quiet (min -16): gain +2 dB, re-mux"
+115_tut_beethoven-5th.mp4,2026-12-21T08:37Z,FAIL,4,5,3,-12.9LUFS TP-1.5 hb0.01% c406Hz 28.8s st0.54s; sound starts after 0.5s limit: trim 0.2s+ of opening rest
+51_tut_royal-road-in-g.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.3LUFS TP-1.7 hb0.01% c505Hz 35.4s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+52_tut_campfire-3-chords-in-g.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.9LUFS TP-3.2 hb0.01% c614Hz 33.9s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+53_tut_saddest-4-chords-e-minor.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.6LUFS TP-1.5 hb0.02% c596Hz 38.9s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+54_tut_canon-in-f.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-15.0LUFS TP-3.3 hb0.01% c460Hz 43.7s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+55_tut_folk-3-chords-in-d.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.9LUFS TP-3.1 hb0.0% c340Hz 33.9s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+56_tut_bach-prelude-in-c.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-15.0LUFS TP-2.4 hb0.01% c573Hz 32.3s st0.18s; due-soon recheck ok, xmas decor, post by 25 Dec"
+67_tut_pop-loop-in-g.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-16.2LUFS TP-5.3 hb0.0% c319Hz 35.4s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec; LUFS 0.2 under -16, inaudible"
+68_tut_saddest-4-chords-in-bm.mp4,2026-12-21T08:37Z,PASS,4,5,4,"-15.6LUFS TP-4.3 hb0.0% c281Hz 41.9s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+69_tut_50s-loop-in-c.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.6LUFS TP-2.3 hb0.0% c370Hz 36.8s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+70_tut_ode-to-joy.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-12.9LUFS TP-1.4 hb0.01% c485Hz 37.2s st0.19s; due-soon recheck ok, xmas decor, post by 25 Dec"
+71_tut_royal-road-in-d.mp4,2026-12-21T08:37Z,PASS,4,5,4,"-15.4LUFS TP-4.4 hb0.0% c323Hz 35.4s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
+72_tut_andalusian-in-em.mp4,2026-12-21T08:37Z,PASS,4,5,4,"-15.8LUFS TP-4.5 hb0.0% c345Hz 36.8s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
