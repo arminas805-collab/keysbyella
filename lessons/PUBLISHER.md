@@ -13,12 +13,11 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: starting the status check after sleep 100 is already optimal; change: none, only record 'minutes start->PUBLISHED' in kpis notes; measure: minutes (now 5-7).
 
 ## Run notes (dated, short)
+- 2026-12-21 run 17:10: 52 posted; completed on first check after one sleep 100 (attempts 1). Nothing to change.
 - 2026-12-21 run 10:10: 51 posted; still processing at the first check, completed at the second (2nd run in a row; normal).
 - 2026-12-21 run 00:10: 50 posted, completed ~3.5 min after publish (one sleep 100 was not enough, second check done). Non-xmas reels with xmas decor noted in ops_log.
 - 2026-12-20 run 17:10: 49 posted (no xmas PASS left, 5 xmas reels were all used); sleep 100 + one status check completed (attempts 1). vidIQ draft tool says wait for approval; task-prompt authorization covers publish.
 - 2026-12-20 run 10:10: 135 posted; completed on first status check after sleep 100 (attempts 1). Keep sleep 100 + one check (4th time, promote to standing).
 - 2026-12-20 run 00:10: 130 posted; completed within ~2 min of publish (attempts 1). sleep 100 + one status check worked (3rd time, keep).
-- 2026-12-19 run 00:10: 84 posted; completed within ~1 min of publish (attempts 1). One 60s sleep + one status check was enough.
-- 2026-12-18 run 17:10: 90 posted; submitted ~5 min then completed (attempts 1). Poll with sleep 60-110 x3. Skipped jazz 84/88 for sub-format rule.
 - 2026-12-18 run 10:10: 66 posted; submitted->completed in ~5 min (attempts 2), normal. Poll status with sleep 60 x N (sleep 120 hits the tool timeout); 3 runs in a row took 5-9 min to complete, do not redraft.
 - 2026-12-15 COACH: replace the inline snippet with 'python3 tools/queue_count.py' (next 5 candidates by the xmas rule + hours since last post). Still check the sub-format rule (christmas-jazz never twice in a row) by eye.
