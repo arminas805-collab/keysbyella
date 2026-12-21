@@ -37,3 +37,6 @@
 115_tut_beethoven-5th.mp4
 116_tut_pop-loop-in-f.mp4
 117_tut_50s-loop-in-d.mp4
+118_tut_canon-chords-in-d.mp4
+119_tut_jazz-251-in-eb.mp4
+120_tut_toccata-in-d-minor.mp4
