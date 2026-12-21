@@ -34,3 +34,6 @@
 112_tut_dreamy-loop-in-a.mp4
 113_tut_rock-chords-in-g.mp4
 114_tut_12-bar-blues-in-f.mp4
+115_tut_beethoven-5th.mp4
+116_tut_pop-loop-in-f.mp4
+117_tut_50s-loop-in-d.mp4
