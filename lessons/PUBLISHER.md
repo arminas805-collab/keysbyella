@@ -13,6 +13,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: starting the status check after sleep 100 is already optimal; change: none, only record 'minutes start->PUBLISHED' in kpis notes; measure: minutes (now 5-7).
 
 ## Run notes (dated, short)
+- 2026-12-22 run 00:10: 53 posted; sleep 100 + one status check completed first time (attempts 1). Nothing to change.
 - 2026-12-21 run 17:10: 52 posted; completed on first check after one sleep 100 (attempts 1). Nothing to change.
 - 2026-12-21 run 10:10: 51 posted; still processing at the first check, completed at the second (2nd run in a row; normal).
 - 2026-12-21 run 00:10: 50 posted, completed ~3.5 min after publish (one sleep 100 was not enough, second check done). Non-xmas reels with xmas decor noted in ops_log.
