@@ -1,6 +1,7 @@
 # PUBLISHER lessons (read at start, update at end of every run)
 Rules here override the task prompt wherever they conflict, except safety rules (no paid vidIQ calls in PUBLISHER, no copyrighted audio, one post per run, posted.csv is the truth).
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
+REMINDER (12-22 COACH): 10:07 run on 12-22 stopped because vidiq_instagram_publish_reel was missing and it skipped the learning loop (no kpis row, no lessons note). That tool is gone for good: use the Publish path below (video_upload -> social_post_draft_create -> social_post_publish) without asking; it is free and authorized. Always append the kpis row and a run note, even when the run fails.
 
 ## Standing improvements (the COACH promotes proven items here)
 - 12-21 COACH: qa.csv has FAIL rows now and the latest row per file wins (an older PASS does not count); take the candidate from `python3 tools/queue_count.py`.

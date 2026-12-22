@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-22 COACH (do first, before 12-23 10:07): 67 FAIL = quiet, run `tools/remux.py`/ffmpeg `-c:v copy -af volume=1.5dB` (no re-render) so it can still post with its decor by 12-25; 144 FAIL = re-render plain (post-25 Dec). 10 decor reels (55,56,67-74) for 9 slots to 12-25 17:07: if one cannot post by then, replain it.
 - 12-21 COACH (URGENT, finish by 12-25): the string lights were still drawn on 'plain' reels (fixed in reel.py today). After the QA FAILs, widen the range in tools/replain.py to 75-154, remove those names from replain_done.txt and run `python3 tools/replain.py 45` in the background; view one frame first. 75 posts 12-26 00:07. The m7b5 bass is fixed in chords.py: just re-render 77, 96, 111, 121.
 - FIRST fix every open Reviewer FAIL (12-16: 56, hook in tools/library.py line ~232), then render new reels. Read each hook string aloud for typos before rendering.
 - tools/briefs.py: add a @song with make()/steps() (sections = caption, RH, LH, bpm), add a row to ENTRIES, run `python3 tools/briefs.py` then `python3 tools/briefs.py schedule`. ~25 s per 20-28 s reel with 2 cores, loudnorm gives -13..-16 LUFS.
