@@ -268,6 +268,24 @@ def listen_first():
                        ("1. right hand", ch, '', 132), ("2. left hand", '', bass, 132), ("3. together", ch, bass, 132)], 4))
 
 
+@song
+def royal_left_first():
+    ch = "C4+F4+A4:4 B3+D4+G4:4 B3+E4+G4:4 C4+E4+A4:4"
+    bass = "F2+F3:4 G2+G3:4 E2+E3:4 A1+A2:4"
+    return plain(make("Royal Road Loop", "start with the left hand.\nthen it's easy", "3 steps \u00b7 c major \u00b7 f g em am",
+                      [("1. left hand octaves", '', bass, 120), ("2. chords on top", ch, '', 120), ("3. both hands", ch, bass, 120)], 4))
+
+
+@song
+def one_chord_swap():
+    a = "C4+E4+G4:4 B3+D4+G4:4 C4+E4+A4:4 C4+F4+A4:4"
+    b = "C4+E4+G4:4 B3+D4+G4:4 C4+E4+A4:4 C4+F4+Ab4:4"
+    bass = "C3:4 G2:4 A2:4 F2:4"
+    bass2 = "C3:4 G2:4 A2:4 F2:4"
+    return plain(make("1 Chord Swap", "change 1 chord.\nthat's all", "c \u00b7 g \u00b7 am \u00b7 f",
+                      [("the usual loop", a, bass, 120), ("f becomes fm", b, bass2, 120), ("now it sounds like a movie", "C4+F4+Ab4:4", "F2:4", 120)], 4, tail=0.8))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -337,6 +355,14 @@ ENTRIES += [
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
     (154, 'listen_first', '154_tut_am-loop-listen-first.mp4', "listen once, then copy. save this for tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #minorchords #pianotok"),
+]
+
+
+ENTRIES += [
+    (155, 'royal_left_first', '155_tut_royal-road-left-hand-first.mp4', "bass first, chords second. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (156, 'one_chord_swap', '156_tut_1-chord-swap-movie-sound.mp4', "one note moves, everything changes. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #musictheory #pianotok"),
 ]
 
 

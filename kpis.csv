@@ -60,3 +60,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-21,WATCHER,19:41,1,3,0,"all slots posted; no repairs; no fires; 12 decor reels = 12 slots to 12-25"
 2026-12-22,PUBLISHER,00:07,1,6,0,"posted 53; draft+publish; sleep 100 + one check, attempts 1"
 2026-12-22,ANALYST,05:25,2,2,0,"blind run; no search; briefs 80-81; no schedule change"
+2026-12-22,PRODUCER,06:10,8,14,0,"6 QA FAILs fixed (77,96,111,121 m7b5 re-render; 144 +2 dB; 115 opening rest trimmed) + briefs 80-81 = 155-156 (plain, 19-26 s); buffer 86; 156 gain +1.8 dB"

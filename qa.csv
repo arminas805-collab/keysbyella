@@ -55,7 +55,6 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 91_tut_andalusian-in-bm.mp4,2026-12-19T08:40Z,PASS,4,5,4,-15.6LUFS TP-4.0 hb0.0% c340Hz 36.8s st0.17s; drama loop proven
 94_tut_3-chords-in-a.mp4,2026-12-19T08:40Z,PASS,3,5,4,"-15.2LUFS TP-4.6 hb0.0% c249Hz 34.1s st0.17s; folk 3 chords, modest hook"
 95_tut_jazz-251-in-f.mp4,2026-12-19T08:40Z,PASS,4,5,4,-15.4LUFS TP-4.0 hb0.0% c257Hz 38.3s st0.17s; jazz 251
-96_tut_minor-jazz-in-dm.mp4,2026-12-19T08:40Z,PASS,4,5,4,-15.6LUFS TP-4.7 hb0.0% c282Hz 40.0s st0.17s; autumn leaves chords
 97_tut_dreamy-loop-in-f.mp4,2026-12-19T08:40Z,PASS,4,5,4,-15.5LUFS TP-2.3 hb0.01% c384Hz 41.9s st0.17s; lofi chill loop
 98_tut_frere-jacques.mp4,2026-12-19T08:40Z,PASS,3,5,4,"-14.0LUFS TP-2.1 hb0.01% c669Hz 38.5s st0.18s; kids song, modest virality"
 99_tut_rock-chords-in-a.mp4,2026-12-19T08:40Z,PASS,4,5,4,-14.7LUFS TP-3.7 hb0.0% c238Hz 32.9s st0.17s; caption fixed to match hook; same hook text as 105/93
@@ -70,11 +69,9 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 108_tut_3-chords-in-e.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.1 LUFS, TP -4.0, hb 0.0%, cent 353Hz, 34.1s, start 0.17s; caption fixed to match on-screen hook; same progression as queued other key, ok"
 109_tut_twinkle-twinkle-in-f.mp4,2026-12-20T08:33Z,PASS,3,5,4,"-13.3 LUFS, TP -1.4, hb 0.01%, cent 515Hz, 28.6s, start 0.19s; caption fixed to match on-screen hook"
 110_tut_jazz-251-in-bb.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-14.9 LUFS, TP -1.6, hb 0.01%, cent 456Hz, 38.3s, start 0.17s"
-111_tut_minor-jazz-in-gm.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.3 LUFS, TP -3.8, hb 0.0%, cent 258Hz, 40.0s, start 0.17s"
 112_tut_dreamy-loop-in-a.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-14.8 LUFS, TP -4.1, hb 0.0%, cent 280Hz, 41.9s, start 0.17s; caption fixed to match on-screen hook"
 113_tut_rock-chords-in-g.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-16.0 LUFS, TP -4.1, hb 0.0%, cent 395Hz, 32.9s, start 0.17s; caption fixed to match on-screen hook"
 114_tut_12-bar-blues-in-f.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-14.5 LUFS, TP -4.8, hb 0.0%, cent 420Hz, 29.6s, start 0.17s"
-115_tut_beethoven-5th.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-12.9 LUFS, TP -1.5, hb 0.01%, cent 406Hz, 28.8s, start 0.54s; sound starts 0.54s (opening rest), ok"
 116_tut_pop-loop-in-f.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.1 LUFS, TP -4.1, hb 0.0%, cent 345Hz, 35.4s, start 0.17s; caption fixed to match on-screen hook"
 117_tut_50s-loop-in-d.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.2 LUFS, TP -5.3, hb 0.0%, cent 240Hz, 36.8s, start 0.17s; caption fixed to match on-screen hook"
 118_tut_canon-chords-in-d.mp4,2026-12-20T08:33Z,PASS,4,5,4,"-15.0 LUFS, TP -4.0, hb 0.0%, cent 219Hz, 43.7s, start 0.17s; same progression as queued other key, ok"
@@ -104,12 +101,6 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 152_tut_2-loops-in-em.mp4,2026-12-21T08:37Z,PASS,3,5,4,-15.5LUFS TP-3.2 hb0.0% c373Hz 20.1s st0.05s; same em-c-g-d as 145; vague 'whole song' hook
 153_tut_4-chords-broken.mp4,2026-12-21T08:37Z,PASS,3,5,4,-14.5LUFS TP-1.8 hb0.01% c514Hz 25.8s st0.05s; C G Am F ok; same chords as 144
 154_tut_am-loop-listen-first.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.6LUFS TP-2.1 hb0.0% c355Hz 26.8s st0.05s; Am first ok; hook says 20s, reel 27s"
-121_tut_minor-jazz-in-em.mp4,2026-12-21T08:37Z,FAIL,4,5,2,"-15.6LUFS TP-3.6 hb0.0% c497Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (C# vs C); fix lh=root+6 in chords.py, re-render"
-77_tut_minor-jazz-in-am.mp4,2026-12-21T08:37Z,FAIL,3,5,2,"-15.6LUFS TP-4.6 hb0.0% c393Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (F# vs F); fix lh=root+6 in chords.py, re-render"
-96_tut_minor-jazz-in-dm.mp4,2026-12-21T08:37Z,FAIL,4,5,2,"-15.6LUFS TP-4.7 hb0.0% c282Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (B vs Bb); fix lh=root+6 in chords.py, re-render"
-111_tut_minor-jazz-in-gm.mp4,2026-12-21T08:37Z,FAIL,4,5,2,"-15.3LUFS TP-3.8 hb0.0% c258Hz 40.0s st0.17s; WRONG NOTE: LH plays perfect 5th under m7b5 chord (E vs Eb); fix lh=root+6 in chords.py, re-render"
-144_tut_octave-bass-chord-loop.mp4,2026-12-21T08:37Z,FAIL,4,5,3,"-16.9LUFS TP-3.7 hb0.0% c201Hz 21.0s st0.05s; too quiet (min -16): gain +2 dB, re-mux"
-115_tut_beethoven-5th.mp4,2026-12-21T08:37Z,FAIL,4,5,3,-12.9LUFS TP-1.5 hb0.01% c406Hz 28.8s st0.54s; sound starts after 0.5s limit: trim 0.2s+ of opening rest
 51_tut_royal-road-in-g.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.3LUFS TP-1.7 hb0.01% c505Hz 35.4s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
 52_tut_campfire-3-chords-in-g.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.9LUFS TP-3.2 hb0.01% c614Hz 33.9s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"
 53_tut_saddest-4-chords-e-minor.mp4,2026-12-21T08:37Z,PASS,3,5,4,"-14.6LUFS TP-1.5 hb0.02% c596Hz 38.9s st0.17s; due-soon recheck ok, xmas decor, post by 25 Dec"

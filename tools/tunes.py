@@ -69,13 +69,13 @@ def frere_jacques():
 
 @song
 def beethoven5():
-    a = "R:.5 G4:.5 G4:.5 G4:.5 Eb4:4 R:.5 F4:.5 F4:.5 F4:.5 D4:4"
+    a = "R:.1 G4:.5 G4:.5 G4:.5 Eb4:4 R:.5 F4:.5 F4:.5 F4:.5 D4:4"
     b = "R:.5 G3+G4:.5 G3+G4:.5 G3+G4:.5 Eb3+Eb4:4 R:.5 F3+F4:.5 F3+F4:.5 F3+F4:.5 D3+D4:4"
     s = build("Beethoven's 5th", "the 4 most famous notes\nin classical music", "beethoven · c minor",
-              [(a + " " + b + " " + b, 'R', 0.7), ("R:24 C2+G2+C3:6 G1+D2+G2:6", 'L', 0.55)], bpm=84, tail=3.0)
+              [(a + " " + b + " " + b, 'R', 0.7), ("R:23.6 C2+G2+C3:6 G1+D2+G2:6", 'L', 0.55)], bpm=84, tail=3.0)
     spb = 60 / 84; lead = s['lead']
-    s['caps'] = [(lead, lead + 12 * spb, "the 4 notes"), (lead + 12 * spb, lead + 36 * spb, "doubled in octaves")]
-    s['pedal'] = [(lead + 12 * spb, lead + 36 * spb)]
+    s['caps'] = [(lead, lead + 11.6 * spb, "the 4 notes"), (lead + 11.6 * spb, lead + 35.6 * spb, "doubled in octaves")]
+    s['pedal'] = [(lead + 11.6 * spb, lead + 35.6 * spb)]
     return s
 
 
