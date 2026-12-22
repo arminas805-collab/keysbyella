@@ -480,3 +480,17 @@ Queue: 85 unposted, 61 PASS postable, 24 unreviewed. New Year reels 92/93 projec
 Research: one search, only third-party explainers, no new official ranking change seen https://www.socialpilot.co/blog/instagram-reels-algorithm .
 
 Briefs 78-79 (January, non-Christmas, plain theme): broken-chord 4-chord loop, result-first hook (experiment).
+
+## 2026-12-22 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only (no Instagram connector). No paid calls, no search (lessons).
+
+Posting on time: 53 posted 12-22 00:14 UTC (permalink in posted.csv); no metrics.
+
+Best/worst (last known, 12-10): Fur Elise 3 steps 2,348 views (2.1x median 1,112), Pachelbel chords 1,885, 4 chords 1,608. Worst: Fur Elise "got me thinking" 145, Silent Night full 201.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Not enough data (<4 per slot).
+
+Schedule change: no.
+
+Queue: 84 unposted, 78 PASS postable, 0 unreviewed.
+
+Briefs 80-81 (January, non-Christmas): royal road with left hand first, one-chord-swap payoff (experiment).

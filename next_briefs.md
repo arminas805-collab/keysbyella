@@ -607,3 +607,19 @@ Basis: blind (vidIQ 0 credits, no Windsor Instagram connector). Capped at 2 brie
 - Hook: "you'll play this in 20 seconds. listen first"
 - Caption: "listen once, then copy. save this for tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #minorchords #pianotok
+
+## 2026-12-22 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only). Capped at 2 briefs. January, non-Christmas, plain theme. Chord loops and "steps" = winning types.
+
+### Brief 80 (priority 1): Royal road loop as 3 steps, left hand octave first (generic IV-V-iii-vi)
+- Format: steps: left-hand octaves only, then right-hand chords, then both; C major (F G Em Am); 22-26 s
+- Hook: "start with the left hand. then it's easy"
+- Caption: "bass first, chords second. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 81 (priority 2, today's experiment): one wrong-then-right chord swap
+- Hypothesis: showing the "boring" version (I-V-vi-IV plain) then swapping one chord (IV to iv, borrowed minor) in the same loop gives a visible payoff in 3 s and lifts watched % vs a plain loop. Compare with 78 after 5 Jan.
+- Format: loop plain once (C G Am F), then swap F to Fm, loop again; C major; 19-22 s; end text yellow lowercase "now it sounds like a movie"
+- Hook: "change 1 chord. that's all"
+- Caption: "one note moves, everything changes. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #musictheory #pianotok
