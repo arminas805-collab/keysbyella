@@ -64,3 +64,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-22,REVIEWER,08:40,15,7,0,"13 PASS 2 FAIL (67 LUFS -16.2; 144 garland after 25 Dec); 84 PASS ready; no Producer fire"
 2026-12-22,WATCHER,11:41,1,11,0,"repair: 10:07 slot missed, posted 54 via draft+publish; no fires"
 2026-12-22,COACH-DAILY,13:20,2,4,0,"Publisher 10:07 skipped (no publish tool) and no kpis row/lessons note; 54 repaired by Watcher; 2 QA FAIL (67 quiet, 144 decor); 2 lesson edits (Publisher reminder, Producer 67/144)"
+2026-12-22,PUBLISHER,17:07,1,5,0,"posted 55; draft+publish; sleep 100 + one check, attempts 1"
