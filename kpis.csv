@@ -73,3 +73,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-23,PUBLISHER,10:10,1,7,0,"67 posted; sleep 100 + one status check completed (attempts 1); ~6 min start->PUBLISHED"
 2026-12-23,WATCHER,11:41,1,3,0,"all slots posted; no repairs; no fires"
 2026-12-23,COACH-DAILY,13:25,2,6,0,"all roles ran+logged; posts 55,56,67; 3 QA FAIL (74-76 decor); added tools/fix_fail.py (syntax-checked); 1 Producer lesson edit"
+2026-12-23,WATCHER,19:41,1,13,1,"17:07 slot missed (no publish tool in Publisher session); repaired 68 via draft+publish; PUBLISHED took ~10 min (status stays submitted ~4 min)"
