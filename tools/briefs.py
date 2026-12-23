@@ -286,6 +286,29 @@ def one_chord_swap():
                       [("the usual loop", a, bass, 120), ("f becomes fm", b, bass2, 120), ("now it sounds like a movie", "C4+F4+Ab4:4", "F2:4", 120)], 4, tail=0.8))
 
 
+@song
+def pop_rhythm_steps():
+    ch = ["A3+C4+E4", "A3+C4+F4", "G3+C4+E4", "G3+B3+D4"]
+    lo = ["A2+A3", "F2+F3", "C3+C4", "G2+G3"]
+    blk = " ".join(c + ":4" for c in ch)
+    rh2 = " ".join((c + ":2 ") * 2 for c in ch)
+    lh2 = " ".join((c + ":2 ") * 2 for c in lo)
+    rh3 = " ".join((c + ":.5 ") * 8 for c in ch)
+    return plain(make("Pop Loop Rhythm", "same chords.\nnow it sounds like a song", "3 steps \u00b7 am \u00b7 f \u00b7 c \u00b7 g",
+                      [("1. block chords", blk, '', 120), ("2. octave + chord on 1 and 3", rh2, lh2, 120), ("3. add the pulse", rh3, lh2, 120)], 4, tail=0.8))
+
+
+@song
+def last_bar_fill():
+    ch = ["A3+D4+F4", "Bb3+D4+F4", "A3+C4+F4", "G3+C4+E4"]
+    bs = ["D3", "Bb2", "F2", "C3"]
+    loop = " ".join(c + ":4" for c in ch)
+    bass = " ".join(b + ":4" for b in bs)
+    fill = " ".join(c + ":4" for c in ch[:3]) + " C4:.5 D4:.5 E4:.5 F4:.5 G4:.5 A4:.5 G4:.5 E4:.5"
+    return plain(make("Last Bar Fill", "the last bar is\nwhere it gets good", "dm \u00b7 bb \u00b7 f \u00b7 c",
+                      [("the loop", loop, bass, 120), ("same loop, new last bar", fill, bass, 120), ("now fill the last bar", "A3+D4+F4:4", "D3:4", 120)], 4, tail=0.8))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -363,6 +386,14 @@ ENTRIES += [
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
     (156, 'one_chord_swap', '156_tut_1-chord-swap-movie-sound.mp4', "one note moves, everything changes. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #musictheory #pianotok"),
+]
+
+
+ENTRIES += [
+    (157, 'pop_rhythm_steps', '157_tut_pop-loop-rhythm-3-steps.mp4', "block chords first, rhythm second. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (158, 'last_bar_fill', '158_tut_last-bar-fill.mp4', "2 loops, then a fill. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianofill #pianotok"),
 ]
 
 

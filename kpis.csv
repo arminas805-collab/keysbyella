@@ -68,3 +68,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-22,WATCHER,19:41,1,3,0,"all slots posted; no repairs; no fires"
 2026-12-23,PUBLISHER,00:07,1,10,0,"posted 56; draft+publish; sleep 100 + one check, attempts 1"
 2026-12-23,ANALYST,05:25,2,2,0,"blind run; no search; briefs 82-83; no schedule change"
+2026-12-23,PRODUCER,06:10,4,9,0,"67 gain+replain, 144 replain, briefs 82-83 = 157-158 (plain, 19-25 s); buffer 85; frames checked before batch; one background script, ~3 min total"
