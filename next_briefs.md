@@ -623,3 +623,19 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only). Capped at 2 briefs. January
 - Hook: "change 1 chord. that's all"
 - Caption: "one note moves, everything changes. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #musictheory #pianotok
+
+## 2026-12-23 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 briefs. January, non-Christmas, plain theme. Chord loops and "steps" = winning types.
+
+### Brief 82 (priority 1): Pop loop with a rhythm upgrade, 3 steps (generic vi-IV-I-V)
+- Format: steps: block chords once, then left-hand octave + right-hand chord on beats 1 and 3, then add an eighth-note pulse; A minor (Am F C G); 22-26 s
+- Hook: "same chords. now it sounds like a song"
+- Caption: "block chords first, rhythm second. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 83 (priority 2, today's experiment): fill the last beat (turnaround) payoff
+- Hypothesis: ending on a 1-bar walk-up fill (visible new thing in the last 3 s) raises watched % vs a plain loop ending. Compare with 82 (no fill) after 5 Jan.
+- Format: Dm Bb F C loop (generic vi-IV-I-V in F), 2 loops, last bar a stepwise scale fill in the right hand back to Dm; D minor; ~20 s; end text yellow lowercase "now fill the last bar"
+- Hook: "the last bar is where it gets good"
+- Caption: "2 loops, then a fill. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianofill #pianotok
