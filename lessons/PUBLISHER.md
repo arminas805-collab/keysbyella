@@ -14,6 +14,7 @@ REMINDER (12-22 COACH): 10:07 run on 12-22 stopped because vidiq_instagram_publi
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: starting the status check after sleep 100 is already optimal; change: none, only record 'minutes start->PUBLISHED' in kpis notes; measure: minutes (now 5-7).
 
 ## Run notes (dated, short)
+- 2026-12-23 run 10:10: 67 posted; sleep 100 + one status check completed (attempts 1). No xmas candidates left; queue_count.py candidate was correct. Nothing to change.
 - 2026-12-23 run 00:10: 56 posted; sleep 100 + one status check completed (attempts 1). Nothing to change.
 - 2026-12-22 run 17:10: 55 posted; sleep 100 + one status check completed (attempts 1). Publish tools must be loaded via ToolSearch (draft_create/publish/status); nothing else to change.
 - 2026-12-22 run 00:10: 53 posted; sleep 100 + one status check completed first time (attempts 1). Nothing to change.
