@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-23 COACH (do first 12-24): Reviewer FAILed 74,75,76 (decor, post after 25 Dec). Run `nohup timeout 600 python3 tools/fix_fail.py --plain 74 75 76 > /tmp/claude-0/fix.log 2>&1 &` (new: replain + optional `--gain DB` + deletes qa rows + prints qa_measure flags; syntax-checked only, check the first frame). 74 is outside replain.todo's 75-138 range, so use fix_fail, not replain.py.
 - 12-23 DONE: 67 (+1.5 dB, plain) and 144 (plain) fixed, qa rows deleted. Decor reels 68-74 (7) for 7 slots to 12-25 17:07: any still unposted after 12-25 17:07 must be replained (widen replain range, remove from replain_done.txt).
 - 12-21 COACH (URGENT, finish by 12-25): the string lights were still drawn on 'plain' reels (fixed in reel.py today). After the QA FAILs, widen the range in tools/replain.py to 75-154, remove those names from replain_done.txt and run `python3 tools/replain.py 45` in the background; view one frame first. 75 posts 12-26 00:07. The m7b5 bass is fixed in chords.py: just re-render 77, 96, 111, 121.
 - FIRST fix every open Reviewer FAIL (12-16: 56, hook in tools/library.py line ~232), then render new reels. Read each hook string aloud for typos before rendering.
