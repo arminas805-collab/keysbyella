@@ -69,3 +69,4 @@
 2026-12-22 COACH-DAILY Publisher lessons: reminder to use draft+publish path when publish_reel tool missing and always log kpis; Producer lessons: remux 67 (+1.5 dB), re-render 144 plain, 10 decor reels for 9 slots. No tools changed.
 2026-12-22 17:13 UTC PUBLISHER posted 55_tut_folk-3-chords-in-d.mp4 https://www.instagram.com/reel/DhQjzlcMPXG/; queue remaining 82 PASS / 0 unreviewed
 2026-12-22 19:44 UTC WATCHER all good: 00:07 (53), 10:07 (54, Watcher repair), 17:07 (55) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 00:10; postable 82, unposted 84, no fires; decor reels 56,68-74 left for 12-23..12-25 slots (67/144 FAIL pending re-render); credits 0 (already logged today)
+2026-12-23 00:17 UTC PUBLISHER posted 56_tut_bach-prelude-in-c.mp4 https://www.instagram.com/reel/DhRT-waBndI/; queue remaining 81 PASS / 0 unreviewed
