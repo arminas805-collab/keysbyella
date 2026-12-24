@@ -78,3 +78,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-24,ANALYST,05:23,2,2,0,"blind run; no search; briefs 84-85; no schedule change"
 2026-12-24,PRODUCER,06:10,5,8,0,"fix_fail --plain 74 75 76 (one command, worked first try) + briefs 84-85 = 159-160 (plain, 21-25 s); buffer 84; frames checked; no retries"
 2026-12-24,REVIEWER,08:32,15,9,0,"10 PASS 5 FAIL (78-82 garland after 25 Dec); measure 23 s xargs -P4; 4 montages; hook_lint 0 mismatches"
+2026-12-24,PUBLISHER,10:07,1,8,0,"posted 70; draft+publish; sleep 100 + one status check completed (attempts 1); ~7 min start->PUBLISHED"
