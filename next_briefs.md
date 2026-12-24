@@ -639,3 +639,19 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 brie
 - Hook: "the last bar is where it gets good"
 - Caption: "2 loops, then a fill. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianofill #pianotok
+
+## 2026-12-24 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 briefs. January, non-Christmas, plain theme (New Year loops fine until 31 Dec). Chord loops and "steps" = winning types.
+
+### Brief 84 (priority 1): Minor loop with the left hand split into bass + fifth, 3 steps (generic i-VI-III-VII)
+- Format: steps: bass note only, then bass + fifth, then add right-hand triads; E minor (Em C G D); 22-26 s
+- Hook: "give your left hand 2 notes. not 1"
+- Caption: "bass first, then the fifth. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 85 (priority 2, today's experiment): slow-then-fast tempo payoff
+- Hypothesis: showing the same 4-chord loop slow (first pass) then at full speed with a visible "now at tempo" text lifts watched % vs a single-tempo loop. Compare with 84 after 5 Jan.
+- Format: C F G Am loop (generic I-IV-V-vi), pass 1 half speed with note highlights, pass 2 full speed; C major; ~20 s; end text yellow lowercase "now at full speed"
+- Hook: "slow first. then like this"
+- Caption: "slow, then fast. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianopractice #pianotok

@@ -11,6 +11,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: while blind, the briefs add no learning; change: write max 2 briefs/run (keep >=10 unrendered briefs ahead of Producer) and spend saved time on one named-source check; measure: minutes/run (target <=3). Research source (socialk.it retention guide): end-card/loop endings and a visible payoff in first 3 s lift completion; keep 152 'again from the top' as the loop test.
 
 ## Run notes (dated, short)
+- 2026-12-24: ~2 min, no search, briefs 84-85 (cap held). Next run: same; if credits >=10 (after 5 Jan) do the two paid calls first and compare 78-85 experiments.
 - 2026-12-23: ~2 min, no search, briefs 82-83 (cap held). Next run: same; briefs now 82+ so check Producer has rendered 155-156 equivalents before adding more (>=10 unrendered stays).
 - 2026-12-22: ~2 min, no search, 2 briefs (cap held; ~10 unrendered briefs stay ahead). Next run: same; if credits return (>=10) do the two paid calls first.
 - 2026-12-21: ~3 min with 2 briefs (COACH experiment on target); one search limited to Mosseri/Reels found only third-party explainers. Next run: same 2-brief cap, try an official domain filter (about.instagram.com) for the one check. If HEAD is detached, push with `git push origin HEAD:main`.

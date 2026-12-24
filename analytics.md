@@ -508,3 +508,17 @@ Schedule change: no.
 Queue: 83 unposted, 81 PASS postable, 0 unreviewed.
 
 Briefs 82-83 (January, non-Christmas): pop loop with rhythm upgrade in 3 steps; last-bar fill payoff (experiment).
+
+## 2026-12-24 (daily run)
+**Analytics blind: credits 0 until 2027-01-05 (renewal) or top-up.** Windsor has TikTok only (no Instagram connector). No paid calls, no search (lessons).
+
+Posting on time: 69 posted 12-24 00:17 UTC (permalink in posted.csv); no metrics.
+
+Best/worst (last known, 12-10): Fur Elise 3 steps 2,348 views (2.1x median 1,112), Pachelbel chords 1,885, 4 chords 1,608. Worst: Fur Elise "got me thinking" 145, Silent Night full 201.
+Slots, median (n=9): C 1,353, B 1,323, A 426. Not enough data (<4 per slot).
+
+Schedule change: no.
+
+Queue: 82 unposted, 79 PASS postable, 0 unreviewed.
+
+Briefs 84-85 (January, non-Christmas, plain theme): left-hand bass+fifth minor loop in 3 steps, slow-then-fast tempo payoff (experiment).
