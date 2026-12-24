@@ -86,3 +86,4 @@
 2026-12-24 10:20 UTC PUBLISHER posted 70_tut_ode-to-joy.mp4 https://www.instagram.com/reel/DhU9VwPhrN7/; queue remaining 78 PASS / 0 unreviewed
 2026-12-24 11:45 UTC WATCHER all good: 00:07 (69) and 10:07 (70) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 17:10; postable 78, unposted 83, no fires; decor 71-73 fill 12-24 17:07, 12-25 00:07/10:07 slots, 74-76 replained PASS, 78-82 FAIL pending Producer replain; credits 0, analytics blind until 2027-01-05 or top-up
 2026-12-24 COACH-DAILY added tools/decor_stale.py (lists reels rendered before the garland fix, 65 left) and Producer lesson to replain 12 per run starting with 78-82; replain_done.txt is not proof of plain. No other changes.
+2026-12-24 17:14 UTC PUBLISHER posted 71_tut_royal-road-in-d.mp4 https://www.instagram.com/reel/DhVtkxXCJe1/; queue remaining 77 PASS / 0 unreviewed
