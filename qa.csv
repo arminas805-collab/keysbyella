@@ -133,3 +133,18 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 144_tut_octave-bass-chord-loop.mp4,2026-12-23T08:45Z,PASS,4,4,4,"-14.9LUFS TP-1.7 hb0.0% c200Hz 21.0s st0.05s; plain, hook ""one trick makes any chord loop sound pro"" clear; C bass octaves first, matches c-g-am-f; start 0.05s"
 157_tut_pop-loop-rhythm-3-steps.mp4,2026-12-23T08:45Z,PASS,4,4,4,-13.3LUFS TP-1.4 hb0.01% c412Hz 24.8s st0.05s; plain; 3-step rhythm on c-g-am-f is new variant; first chord C block ok; TP -1.4 near limit
 158_tut_last-bar-fill.mp4,2026-12-23T08:45Z,PASS,4,4,4,"-15.5LUFS TP-3.8 hb0.0% c420Hz 18.8s st0.05s; plain; ""last bar fill"" new payoff, dm bb f c first notes D A D F ok"
+70_tut_ode-to-joy.mp4,2026-12-24T08:45Z,PASS,4,4,4,-12.9LUFS TP-1.4 hb0.01% c485Hz 37.2s st0.19s; decor ok only if posted by 12-25 17:07 (slot 1 today); C6 peak=melody top ok; evergreen beginner
+71_tut_royal-road-in-d.mp4,2026-12-24T08:45Z,PASS,4,4,4,"-15.4LUFS TP-4.4 hb0.0% c323Hz 35.4s st0.17s; decor, posts 12-24 17:07; G first chord ok IV-V-iii-vi in D; anime hook"
+72_tut_andalusian-in-em.mp4,2026-12-24T08:45Z,PASS,4,4,4,"-15.8LUFS TP-4.5 hb0.0% c345Hz 36.8s st0.17s; decor, posts 12-25 00:07 ok; Em first chord ok; dramatic hook"
+73_tut_canon-chords-in-a.mp4,2026-12-24T08:45Z,PASS,3,4,4,"-15.1LUFS TP-4.4 hb0.0% c234Hz 43.7s st0.17s; decor, posts 12-25 10:07 ok (last decor safe slot; slip=replain); A first chord ok; 4th canon variant"
+74_tut_3-chords-in-f.mp4,2026-12-24T08:45Z,PASS,4,5,4,-15.3LUFS TP-4.7 hb0.01% c531Hz 34.1s st0.17s; replained ok no decor; F first chord ok; hook I IV V + play along with anything clear
+75_tut_jazz-251-in-c.mp4,2026-12-24T08:45Z,PASS,4,5,4,-15.7LUFS TP-5.2 hb0.0% c227Hz 38.3s st0.17s; replained ok no decor; Dm7 first ok; jazz trick promise
+76_tut_twinkle-twinkle-left-hand.mp4,2026-12-24T08:45Z,PASS,4,5,4,-12.9LUFS TP-1.4 hb0.01% c450Hz 28.6s st0.18s; replained ok no decor; right hand C G A first ok; TP-1.4 near limit; easy beginner
+77_tut_minor-jazz-in-am.mp4,2026-12-24T08:45Z,PASS,3,5,4,"-15.6LUFS TP-4.3 hb0.0% c394Hz 40.0s st0.17s; plain; Bm7b5 B D F A both hands ok; niche jazz, less beginner"
+78_tut_dreamy-loop-in-d.mp4,2026-12-24T08:45Z,FAIL,4,2,4,"-15.7LUFS TP-5.0 hb0.0% c215Hz 41.9s st0.17s; garland on top strip, posts ~12-27 after 25 Dec. Fix: tools/fix_fail.py --plain 78 (no decor, keep audio)"
+79_tut_rock-chords-in-d.mp4,2026-12-24T08:45Z,FAIL,4,2,4,"-15.0LUFS TP-4.8 hb0.0% c227Hz 32.9s st0.17s; garland on top strip, posts after 25 Dec. Fix: fix_fail --plain 79"
+80_tut_12-bar-blues-in-c.mp4,2026-12-24T08:45Z,FAIL,4,2,4,"-15.6LUFS TP-5.8 hb0.0% c361Hz 29.6s st0.17s; garland on top strip, posts after 25 Dec. Fix: fix_fail --plain 80"
+81_tut_mary-had-a-little-lamb.mp4,2026-12-24T08:45Z,FAIL,4,2,4,"-13.4LUFS TP-1.4 hb0.01% c503Hz 38.5s st0.19s; garland on top strip, posts after 25 Dec. Fix: fix_fail --plain 81"
+82_tut_pop-loop-in-d.mp4,2026-12-24T08:45Z,FAIL,4,2,4,"-15.0LUFS TP-4.3 hb0.0% c246Hz 35.4s st0.17s; garland on top strip, posts after 25 Dec. Fix: fix_fail --plain 82"
+159_tut_bass-plus-fifth-3-steps.mp4,2026-12-24T08:45Z,PASS,4,5,4,-15.1LUFS TP-2.2 hb0.0% c342Hz 24.8s st0.05s; plain; E bass first = em ok; 3 labelled steps new payoff; caption matches
+160_tut_slow-then-fast-loop.mp4,2026-12-24T08:45Z,PASS,4,5,4,-14.6LUFS TP-1.4 hb0.01% c389Hz 21.4s st0.05s; plain; C chord first ok c f g am; TP-1.4 near limit; end label now at full speed; experiment
