@@ -309,6 +309,28 @@ def last_bar_fill():
                       [("the loop", loop, bass, 120), ("same loop, new last bar", fill, bass, 120), ("now fill the last bar", "A3+D4+F4:4", "D3:4", 120)], 4, tail=0.8))
 
 
+@song
+def bass_fifth_steps():
+    ch = ["B3+E4+G4", "C4+E4+G4", "B3+D4+G4", "A3+D4+F#4"]
+    bs = ["E2", "C3", "G2", "D3"]
+    fi = ["E2+B2", "C3+G3", "G2+D3", "D3+A3"]
+    one = " ".join(b + ":4" for b in bs)
+    two = " ".join(b + ":4" for b in fi)
+    tri = " ".join(c + ":4" for c in ch)
+    return plain(make("Bass + Fifth", "give your left hand 2 notes.\nnot 1", "3 steps \u00b7 em \u00b7 c \u00b7 g \u00b7 d",
+                      [("1. bass note only", '', one, 120), ("2. bass + fifth", '', two, 120), ("3. add the chords", tri, two, 120)], 4, tail=0.8))
+
+
+@song
+def slow_then_fast():
+    ch = ["C4+E4+G4", "C4+F4+A4", "B3+D4+G4", "C4+E4+A4"]
+    bs = ["C3", "F2", "G2", "A2"]
+    rh = " ".join(c + ":4" for c in ch)
+    lh = " ".join(b + ":4" for b in bs)
+    return plain(make("Slow Then Fast", "slow first.\nthen like this", "c \u00b7 f \u00b7 g \u00b7 am",
+                      [("slow", rh, lh, 70), ("now at full speed", rh, lh, 140)], 4, tail=0.8))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -394,6 +416,14 @@ ENTRIES += [
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
     (158, 'last_bar_fill', '158_tut_last-bar-fill.mp4', "2 loops, then a fill. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #pianofill #pianotok"),
+]
+
+
+ENTRIES += [
+    (159, 'bass_fifth_steps', '159_tut_bass-plus-fifth-3-steps.mp4', "bass first, then the fifth. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (160, 'slow_then_fast', '160_tut_slow-then-fast-loop.mp4', "slow, then fast. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianopractice #pianotok"),
 ]
 
 

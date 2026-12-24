@@ -37,9 +37,6 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 71_tut_royal-road-in-d.mp4,2026-12-18T08:45Z,PASS,4,5,4,"-15.4LUFS TP-4.4 hb0.0% c323Hz 35.4s st0.17s; key ok (G first); anime chord loop, popular"
 72_tut_andalusian-in-em.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.8LUFS TP-4.5 hb0.0% c345Hz 36.8s st0.17s; key ok (Em first); drama loop evergreen
 73_tut_canon-chords-in-a.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.1LUFS TP-4.4 hb0.0% c234Hz 43.7s st0.17s; key ok (A first); Pachelbel top performer
-74_tut_3-chords-in-f.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.3LUFS TP-4.7 hb0.01% c531Hz 34.1s st0.17s; key ok (F first); hook ""I IV V."" roman numerals less beginner-friendly"
-75_tut_jazz-251-in-c.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.7LUFS TP-5.2 hb0.0% c227Hz 38.3s st0.17s; key ok (Dm7 first); jazz median ok; jazz sub-format, avoid back-to-back"
-76_tut_twinkle-twinkle-left-hand.mp4,2026-12-18T08:45Z,PASS,4,5,4,"-12.9LUFS TP-1.4 hb0.01% c450Hz 28.6s st0.18s; right hand then left, 3 chords; loud -12.9 but TP ok; familiar tune"
 77_tut_minor-jazz-in-am.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.6LUFS TP-4.6 hb0.0% c393Hz 40.0s st0.17s; key ok (Bm7b5 first); jazz sub-format, avoid back-to-back"
 78_tut_dreamy-loop-in-d.mp4,2026-12-18T08:45Z,PASS,3,5,4,"-15.7LUFS TP-5.0 hb0.0% c215Hz 41.9s st0.17s; key ok (Dmaj7 first); dreamy lofi loop, 2 dreamy xmas posted recently"
 79_tut_rock-chords-in-d.mp4,2026-12-18T08:45Z,PASS,4,5,4,-15.0LUFS TP-4.8 hb0.0% c227Hz 32.9s st0.17s; key ok (D first); rock loop clear promise
@@ -132,9 +129,6 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 71_tut_royal-road-in-d.mp4,2026-12-23T08:45Z,PASS,3,4,4,-15.4LUFS TP-4.4 hb0.0% c323Hz 35.4s st0.17s; decor ok until 25 Dec; G first chord ok; royal road repeat
 72_tut_andalusian-in-em.mp4,2026-12-23T08:45Z,PASS,3,4,4,-15.8LUFS TP-4.5 hb0.0% c345Hz 36.8s st0.17s; decor ok until 25 Dec (queue slot 12-24/25); Em first chord ok
 73_tut_canon-chords-in-a.mp4,2026-12-23T08:45Z,PASS,3,4,4,-15.1LUFS TP-4.4 hb0.0% c234Hz 43.7s st0.17s; decor ok ONLY if posted by 25 Dec 17:07; A first chord ok; canon loop is a common one
-74_tut_3-chords-in-f.mp4,2026-12-23T08:45Z,FAIL,3,2,4,"-15.3LUFS TP-4.7 hb0.01% c531Hz 34.1s st0.17s; garland+snow+snowman; queue slot after 25 Dec. Producer: python3 tools/replain.py 74 (no decor), re-run QA"
-75_tut_jazz-251-in-c.mp4,2026-12-23T08:45Z,FAIL,3,2,4,"-15.7LUFS TP-5.2 hb0.0% c227Hz 38.3s st0.17s; garland on top strip, posts after 25 Dec. Producer: replain 75 (no decor), keep audio"
-76_tut_twinkle-twinkle-left-hand.mp4,2026-12-23T08:45Z,FAIL,3,2,4,"-12.9LUFS TP-1.4 hb0.01% c450Hz 28.6s st0.18s; garland on top strip, posts after 25 Dec. Producer: replain 76 (no decor), keep audio"
 77_tut_minor-jazz-in-am.mp4,2026-12-23T08:45Z,PASS,3,4,4,"-15.6LUFS TP-4.3 hb0.0% c394Hz 40.0s st0.17s; plain, no decor; Bm7b5 first chord matches title; m7b5 fixed after re-render"
 144_tut_octave-bass-chord-loop.mp4,2026-12-23T08:45Z,PASS,4,4,4,"-14.9LUFS TP-1.7 hb0.0% c200Hz 21.0s st0.05s; plain, hook ""one trick makes any chord loop sound pro"" clear; C bass octaves first, matches c-g-am-f; start 0.05s"
 157_tut_pop-loop-rhythm-3-steps.mp4,2026-12-23T08:45Z,PASS,4,4,4,-13.3LUFS TP-1.4 hb0.01% c412Hz 24.8s st0.05s; plain; 3-step rhythm on c-g-am-f is new variant; first chord C block ok; TP -1.4 near limit
