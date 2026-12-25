@@ -23,3 +23,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 2026-12-23 run 19:41: second Publisher miss in 2 days (no publish_reel tool). Repair ~13 min: draft_create -> publish -> poll status every 60-90 s (IG processing takes 4-10 min, attempts may show 2). Try next: skip 20 s polling, sleep 90 between checks. 12-24 check: 74-76 replained?
 - 2026-12-24 run 11:41: clean, ~4 min. 74-76 replained PASS confirmed. Decor 71-73 must fill 12-24 17:07, 12-25 00:07/10:07; if any slot slips, tell Reviewer/Producer to replain leftovers. 78-82 FAIL (garland) still need Producer replain (12-25 06:10).
 - 2026-12-25 run 11:41: clean, ~4 min. 73 (last xmas decor) posted 12-25 10:07 in time; from 17:07 expect plain non-xmas 74+. Try next: verify no xmas file posts after today.
+- 2026-12-25 run 19:41: clean, ~3 min. No xmas posted after 12-25 (74 plain). 92/93 -> 12-30 slots OK. Try next: 12-26 11:41 check 00:07 and 10:07 posts are 75/76 (plain).
