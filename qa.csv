@@ -131,3 +131,18 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 77_tut_minor-jazz-in-am.mp4,2026-12-24T08:45Z,PASS,3,5,4,"-15.6LUFS TP-4.3 hb0.0% c394Hz 40.0s st0.17s; plain; Bm7b5 B D F A both hands ok; niche jazz, less beginner"
 159_tut_bass-plus-fifth-3-steps.mp4,2026-12-24T08:45Z,PASS,4,5,4,-15.1LUFS TP-2.2 hb0.0% c342Hz 24.8s st0.05s; plain; E bass first = em ok; 3 labelled steps new payoff; caption matches
 160_tut_slow-then-fast-loop.mp4,2026-12-24T08:45Z,PASS,4,5,4,-14.6LUFS TP-1.4 hb0.01% c389Hz 21.4s st0.05s; plain; C chord first ok c f g am; TP-1.4 near limit; end label now at full speed; experiment
+73_tut_canon-chords-in-a.mp4,2026-12-25T08:45Z,PASS,3,4,4,-15.1LUFS TP-4.4 hb0.0% c234Hz 43.7s st0.17s; XMAS decor (garland/snowman) so must post 25 Dec else FAIL; A chord first ok; canon evergreen
+78_tut_dreamy-loop-in-d.mp4,2026-12-25T08:45Z,PASS,3,5,4,"-15.7LUFS TP-5.0 hb0.0% c215Hz 41.9s st0.17s; plain; Dmaj7 D A first = D ok; lofi dreamy, niche jmaj7 voicings; garland gone"
+79_tut_rock-chords-in-d.mp4,2026-12-25T08:45Z,PASS,3,5,4,"-15.0LUFS TP-4.8 hb0.0% c227Hz 32.9s st0.17s; plain; D first ok; D C G D rock loop; 3rd rock variant, fine"
+80_tut_12-bar-blues-in-c.mp4,2026-12-25T08:45Z,PASS,3,5,4,"-15.6LUFS TP-5.8 hb0.0% c361Hz 29.6s st0.17s; plain; C7 first ok; blues evergreen, less beginner"
+81_tut_mary-had-a-little-lamb.mp4,2026-12-25T08:45Z,PASS,3,5,4,"-13.4LUFS TP-1.4 hb0.01% c503Hz 38.5s st0.19s; plain; E D C melody ok; TP-1.4 near limit; classic beginner, hook now with left hand; low hand-fit viral"
+82_tut_pop-loop-in-d.mp4,2026-12-25T08:45Z,PASS,4,5,4,"-15.0LUFS TP-4.3 hb0.0% c246Hz 35.4s st0.17s; plain; D A first ok; pop loop in D, strong promise; 3rd+ pop loop variant"
+83_tut_saddest-4-chords-in-gm.mp4,2026-12-25T08:45Z,PASS,4,5,4,-14.7LUFS TP-2.2 hb0.0% c367Hz 41.9s st0.17s; plain; Gm G2 D first ok; saddest chords is a proven format; gain fixed
+85_tut_50s-loop-in-g.mp4,2026-12-25T08:45Z,PASS,3,5,4,"-15.4LUFS TP-5.3 hb0.0% c271Hz 36.8s st0.17s; plain; G first ok; doo-wop loop variant, 3rd+ 50s loop"
+87_tut_happy-birthday.mp4,2026-12-25T08:45Z,PASS,4,5,4,"-13.7LUFS TP-1.4 hb0.01% c466Hz 32.9s st0.19s; plain; G G A G melody ok; TP-1.4 near limit; hook play for someone tonight, shareable"
+89_tut_royal-road-in-f.mp4,2026-12-25T08:45Z,PASS,3,5,4,-14.9LUFS TP-3.2 hb0.0% c252Hz 35.4s st0.17s; plain; Bb F first ok; royal road variant #4+
+91_tut_andalusian-in-bm.mp4,2026-12-25T08:45Z,PASS,3,5,4,-15.6LUFS TP-4.0 hb0.0% c340Hz 36.8s st0.17s; plain; Bm first ok; andalusian drama loop variant
+92_tut_auld-lang-syne-3-steps.mp4,2026-12-25T08:45Z,PASS,4,5,4,"-13.9LUFS TP-1.5 hb0.01% c446Hz 28.5s st0.05s; plain; C G first ok; NYE hook, time-sensitive: post by 31 Dec; TP-1.5 near limit"
+93_tut_4-chords-for-2027.mp4,2026-12-25T08:45Z,PASS,4,5,4,"-14.7LUFS TP-2.2 hb0.01% c412Hz 21.8s st0.05s; plain; C first ok; new year hook, post before 5 Jan"
+161_tut_new-year-loop-3-steps.mp4,2026-12-25T08:45Z,PASS,4,5,4,"-15.7LUFS TP-4.8 hb0.0% c239Hz 24.8s st0.05s; plain; dm D A first ok; 3 labelled steps new payoff, caption matches"
+162_tut_swap-hands-halfway.mp4,2026-12-25T08:45Z,PASS,4,5,4,"-14.6LUFS TP-3.0 hb0.0% c320Hz 20.0s st0.04s; plain; G D first ok; swap hands experiment, caption matches hook"

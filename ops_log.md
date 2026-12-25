@@ -91,3 +91,4 @@
 2026-12-25 00:17 UTC PUBLISHER posted 72_tut_andalusian-in-em.mp4 https://www.instagram.com/reel/DhWddGPuja0/; queue remaining 76 PASS / 0 unreviewed
 2026-12-25 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 86-87; no schedule change; no search.
 2026-12-25 PRODUCER rendered 2 reels: 161_tut_new-year-loop-3-steps (brief 86, 24.8 s), 162_tut_swap-hands-halfway (brief 87 experiment, 20.0 s), plain theme; fixed FAILs 78-82 (fix_fail --plain, audio kept) + replained 83,85,87,89,91,92,93 and +1.5 dB on 83 (-14.7 LUFS); qa rows deleted; buffer now 83. REVIEWER: please recheck 78-83,85,87,89,91-93 and review 161-162. No more new reels needed (buffer >= 63).
+2026-12-25 REVIEWER checked 15: 15 pass, 0 fail, 0 hold; PASS reels ready in queue: 83 (73 has xmas decor: must post today 25 Dec, else re-plain; 78-83,85,87,89,91-93 plain fixes verified, 161-162 ok; hook_lint 0 mismatches)
