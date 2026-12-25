@@ -90,3 +90,4 @@
 2026-12-24 19:50 UTC WATCHER all good: 00:07 (69), 10:07 (70), 17:07 (71) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 00:10; postable 77, unposted 82, no fires; credits 0 (already logged today)
 2026-12-25 00:17 UTC PUBLISHER posted 72_tut_andalusian-in-em.mp4 https://www.instagram.com/reel/DhWddGPuja0/; queue remaining 76 PASS / 0 unreviewed
 2026-12-25 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 86-87; no schedule change; no search.
+2026-12-25 PRODUCER rendered 2 reels: 161_tut_new-year-loop-3-steps (brief 86, 24.8 s), 162_tut_swap-hands-halfway (brief 87 experiment, 20.0 s), plain theme; fixed FAILs 78-82 (fix_fail --plain, audio kept) + replained 83,85,87,89,91,92,93 and +1.5 dB on 83 (-14.7 LUFS); qa rows deleted; buffer now 83. REVIEWER: please recheck 78-83,85,87,89,91-93 and review 161-162. No more new reels needed (buffer >= 63).
