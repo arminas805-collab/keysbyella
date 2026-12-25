@@ -331,6 +331,26 @@ def slow_then_fast():
                       [("slow", rh, lh, 70), ("now at full speed", rh, lh, 140)], 4, tail=0.8))
 
 
+@song
+def new_year_loop_steps():
+    one = "A4:4 Bb4:4 G4:4 A4:4"
+    two = "F4+A4:4 G4+Bb4:4 E4+G4:4 F4+A4:4"
+    tri = "D4+F4+A4:4 D4+G4+Bb4:4 C4+E4+G4:4 C4+F4+A4:4"
+    lh = "D2+A2:4 G2+D3:4 C3+G3:4 F2+C3:4"
+    return plain(make("New Year Loop", "a new year loop\nin 3 steps", "3 steps \u00b7 dm \u00b7 gm \u00b7 c \u00b7 f",
+                      [("1. one note", one, lh, 120), ("2. add the third", two, lh, 120), ("3. full chords", tri, lh, 120)], 4, tail=0.8))
+
+
+@song
+def swap_hands():
+    mel = "B4:2 D5:2 A4:2 F#4:2 G4:2 B4:2 E4:2 G4:2"
+    mel_lo = "B2:2 D3:2 A2:2 F#2:2 G2:2 B2:2 E2:2 G2:2"
+    ch_lo = "G2+D3+G3:4 D2+A2+D3:4 E2+B2+E3:4 C3+G3+C4:4"
+    ch_hi = "B3+D4+G4:4 A3+D4+F#4:4 G3+B3+E4:4 G3+C4+E4:4"
+    return plain(make("Swap Hands", "swap your hands\nhalfway", "g \u00b7 d \u00b7 em \u00b7 c",
+                      [("chords left, melody right", mel, ch_lo, 100), ("now swap hands", ch_hi, mel_lo, 100)], 4, tail=0.8))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -423,6 +443,14 @@ ENTRIES += [
     (159, 'bass_fifth_steps', '159_tut_bass-plus-fifth-3-steps.mp4', "bass first, then the fifth. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
     (160, 'slow_then_fast', '160_tut_slow-then-fast-loop.mp4', "slow, then fast. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianopractice #pianotok"),
+]
+
+
+ENTRIES += [
+    (161, 'new_year_loop_steps', '161_tut_new-year-loop-3-steps.mp4', "one note, then two, then chords. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (162, 'swap_hands', '162_tut_swap-hands-halfway.mp4', "same loop, hands swapped. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #pianopractice #pianotok"),
 ]
 
