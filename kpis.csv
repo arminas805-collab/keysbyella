@@ -86,3 +86,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-25,ANALYST,05:23,2,2,0,"blind run; no search; briefs 86-87; no schedule change"
 2026-12-25,PRODUCER,06:10,14,38,1,"5 FAIL fixes + 7 replain (12 via fix_fail --plain, ~65 s each on 2 cores) + 83 gain fix + briefs 86-87 = 161-162 (plain, 20-25 s); buffer 83; frames checked; 1 retry: 83 -16.2 LUFS after replain -> +1.5 dB"
 2026-12-25,REVIEWER,08:45,15,8,0,"15 PASS; measure 17 s xargs -P2; 4 montages; hook_lint 0 mismatches; 73 decor must post 25 Dec"
+2026-12-25,PUBLISHER,10:10,1,7,0,"73 posted; upload->draft->publish->sleep100->1 status check completed (attempts 1)"
