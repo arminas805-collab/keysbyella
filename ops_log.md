@@ -89,3 +89,4 @@
 2026-12-24 17:14 UTC PUBLISHER posted 71_tut_royal-road-in-d.mp4 https://www.instagram.com/reel/DhVtkxXCJe1/; queue remaining 77 PASS / 0 unreviewed
 2026-12-24 19:50 UTC WATCHER all good: 00:07 (69), 10:07 (70), 17:07 (71) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 00:10; postable 77, unposted 82, no fires; credits 0 (already logged today)
 2026-12-25 00:17 UTC PUBLISHER posted 72_tut_andalusian-in-em.mp4 https://www.instagram.com/reel/DhWddGPuja0/; queue remaining 76 PASS / 0 unreviewed
+2026-12-25 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 86-87; no schedule change; no search.

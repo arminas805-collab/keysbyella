@@ -655,3 +655,19 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 brie
 - Hook: "slow first. then like this"
 - Caption: "slow, then fast. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianopractice #pianotok
+
+## 2026-12-25 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 briefs. Christmas is over: non-Christmas only; New Year / winter loops fine until ~5 Jan, then evergreen. Plain theme, no decor. Chord loops and "steps" = winning types.
+
+### Brief 86 (priority 1): Winter/New Year minor loop, right hand 3 steps (generic i-iv-VII-III)
+- Format: steps: single-note melody over the loop, then add the third, then full triads; D minor (Dm Gm C F); 22-26 s
+- Hook: "a new year loop in 3 steps"
+- Caption: "one note, then two, then chords. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 87 (priority 2, today's experiment): hands-swap payoff (left hand plays the melody)
+- Hypothesis: a visible role swap in the last 3 s (melody moves to the left hand over the same loop) lifts watched % vs a plain loop. Compare with 86 after 5 Jan.
+- Format: G D Em C loop (generic I-V-vi-IV), pass 1 chords left / melody right, pass 2 swapped; G major; ~20 s; end text yellow lowercase "now swap hands"
+- Hook: "swap your hands halfway"
+- Caption: "same loop, hands swapped. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianopractice #pianotok
