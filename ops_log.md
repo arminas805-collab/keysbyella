@@ -95,3 +95,4 @@
 2026-12-25 10:17 UTC PUBLISHER posted 73_tut_canon-chords-in-a.mp4 https://www.instagram.com/reel/DhXiH8lx7cF/; queue remaining 82 PASS / 0 unreviewed
 2026-12-25 11:50 UTC WATCHER all good: 00:07 (72) and 10:07 (73) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst enabled, last runs SUCCEEDED, Publisher next 17:10; postable 82, unposted 82, no fires; xmas decor 73 posted in time, non-xmas from now; credits 0, analytics blind until 2027-01-05 or top-up
 2026-12-25 COACH-DAILY Producer lesson: loudness re-gain check after replain + note on time-sensitive new-year reels 92/93/161 (161 queued ~position 81, would post after New Year; Watcher/Analyst may move it forward). No tool changes.
+2026-12-25 17:13 UTC PUBLISHER posted 74_tut_3-chords-in-f.mp4 https://www.instagram.com/reel/DhYSL37gQRA/; queue remaining 81 PASS / 0 unreviewed
