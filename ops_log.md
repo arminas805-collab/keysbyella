@@ -104,3 +104,4 @@
 2026-12-26 10:17 UTC PUBLISHER posted 76_tut_twinkle-twinkle-left-hand.mp4 https://www.instagram.com/reel/DhaG6uVAe1R/; queue remaining 78 PASS / 0 unreviewed
 2026-12-26 11:50 UTC WATCHER all good: 00:07 (75) and 10:07 (76) posted with permalinks (fetch skipped per lessons), plain non-xmas as expected; Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 17:10; postable 78, unposted 79, no fires; 105 FAIL pending Producer fix; credits 0, analytics blind until 2027-01-05 or top-up
 2026-12-26 COACH-DAILY decor_stale.py takes a count arg; Producer lesson: fix 105 hook key (hooks.py line 8 + caption); Reviewer lesson: qa.csv CRLF append + hook key check. All roles ran; posts 75,76.
+2026-12-26 17:17 UTC PUBLISHER posted 77_tut_minor-jazz-in-am.mp4 https://www.instagram.com/reel/Dha3BS9MUj8/; queue remaining 77 PASS / 0 unreviewed
