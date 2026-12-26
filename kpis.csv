@@ -94,3 +94,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-26,PUBLISHER,00:07,1,8,0,"75 posted; upload->draft->publish->sleep100->1 status check completed (attempts 1)"
 2026-12-26,ANALYST,05:23,2,2,0,"blind run; no search; briefs 88-89; no schedule change; 161/162 land 01-21"
 2026-12-26,PRODUCER,06:10,12,13,0,12 replain fixes via fix_fail no retries; 0 new reels (buffer 80)
+2026-12-26,REVIEWER,08:45,15,7,1,"14 PASS 1 FAIL (105 hook key mismatch); measure+4 montages; qa.csv CRLF gotcha"
