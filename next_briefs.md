@@ -671,3 +671,19 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 brie
 - Hook: "swap your hands halfway"
 - Caption: "same loop, hands swapped. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianopractice #pianotok
+
+## 2026-12-26 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 briefs. Evergreen only (post ~late Jan+; 161 "new year loop" already lands 01-21, so no more year-specific hooks). Plain theme, no decor. Chord loops and "steps" = winning types.
+
+### Brief 88 (priority 1): Minor loop, right-hand broken chords in 3 steps (generic i-VI-III-VII)
+- Format: steps: block chord, then low-high split, then broken (arpeggio) pattern; A minor (Am F C G); 22-26 s
+- Hook: "block chords to broken chords in 3 steps"
+- Caption: "block, split, broken. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #easypiano #pianotok
+
+### Brief 89 (priority 2, today's experiment): "name that chord" visible-label payoff
+- Hypothesis: showing a yellow chord-name label on each chord change (visible new info every 2 s) lifts watched % vs unlabeled loops. Compare with 88 after 5 Jan.
+- Format: Bb F Gm Eb loop (generic I-V-vi-IV in Bb), 2 loops, chord name text on each change; Bb major; ~20 s; end text yellow lowercase "now name them yourself"
+- Hook: "4 chords. can you name them"
+- Caption: "name the chords as you play. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok
