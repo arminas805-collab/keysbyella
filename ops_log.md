@@ -99,3 +99,4 @@
 2026-12-25 19:50 UTC WATCHER all good: 00:07 (72), 10:07 (73), 17:07 (74) posted with permalinks (fetch skipped per lessons); no xmas file posted after 12-25, next posts plain 75+; Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 00:10; postable 81, unposted 81, no fires; 92/93 land 12-30; credits 0 (already logged today)
 2026-12-26 00:17 UTC PUBLISHER posted 75_tut_jazz-251-in-c.mp4 https://www.instagram.com/reel/DhZCP4voq29/; queue remaining 80 PASS / 0 unreviewed
 2026-12-26 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 88-89; no schedule change; no search.
+2026-12-26 PRODUCER rendered 0 new reels (buffer 80 >= 63, no open FAILs); replained 12 stale decor reels (94,95,97-106) via fix_fail --plain, qa rows deleted; buffer now 80. REVIEWER: please recheck 94,95,97-106.
