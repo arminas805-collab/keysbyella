@@ -25,3 +25,4 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 2026-12-25 run 11:41: clean, ~4 min. 73 (last xmas decor) posted 12-25 10:07 in time; from 17:07 expect plain non-xmas 74+. Try next: verify no xmas file posts after today.
 - 2026-12-25 run 19:41: clean, ~3 min. No xmas posted after 12-25 (74 plain). 92/93 -> 12-30 slots OK. Try next: 12-26 11:41 check 00:07 and 10:07 posts are 75/76 (plain).
 - 2026-12-26 run 11:41: clean, ~3 min. 75/76 plain posted; no xmas after 12-25 confirmed. Try next: 12-26 19:41 check 77 posts at 17:07 and 105 FAIL got re-rendered.
+- 2026-12-26 run 19:41: clean, ~3 min. 77 posted 17:07 (plain). 105 still FAIL, Producer 12-27 06:10 to fix. Try next: 12-27 11:41 check 78 posts 00:07 slot and 105 re-rendered.
