@@ -12,6 +12,8 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-20 COACH calibration: 80 of 80 QA rows are PASS, graphics always 5, sound always 4-5, viral 3-5: scores carry no information and cannot be calibrated (no views since credits 0). Rule: viral score 5 only if the hook is a clear promise AND a new variant (not the 3rd+ same progression); graphics/sound below 5/4 whenever a measurable defect exists (LUFS outside -16..-13, TP > -1.0, start > 0.3 s, hb > 0.05%). Write one specific note per reel, not a copied string.
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: reviewing the 24 unreviewed in one run (not 15) saves a run; change: do 24 in one go, hook_lint first; measure: minutes/reel (now ~0.55). Thresholds unchanged (LUFS -16..-13, TP <= -1.0) because no FAIL has occurred; a gate that never fails is fine while the Producer lints, but revisit once views exist.
 
+- 12-26 COACH: qa.csv uses CRLF: append rows in binary (`open('qa.csv','ab')`, '\r\n' endings). On a new hook with a key word ('in d'), compare it with the first chord's key before PASS.
+
 ## Run notes (dated, short)
 - 2026-12-26 run: 15 reels ~7 min, 14 PASS 1 FAIL (105: hook key 'in d' vs chords key of A). Decor check clean. Writing qa.csv from python: keep CRLF line endings (open binary, replace \n with \r\n) or the diff rewrites the whole file. Try next run: add key-word-in-hook vs 'key of X' subtitle check to hook_lint.
 - 2026-12-25 run: 15 reels ~8 min, all PASS. Producer plain fixes worked (no garland on 78-93). 73 still has xmas decor but posts 25 Dec 10:07: valid only today; Publisher/Watcher must not post it after 00:00. Try next run: from 26 Dec, FAIL any reel with decor in the top strip (check m0 top row first).
