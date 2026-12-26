@@ -101,3 +101,4 @@
 2026-12-26 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 88-89; no schedule change; no search.
 2026-12-26 PRODUCER rendered 0 new reels (buffer 80 >= 63, no open FAILs); replained 12 stale decor reels (94,95,97-106) via fix_fail --plain, qa rows deleted; buffer now 80. REVIEWER: please recheck 94,95,97-106.
 2026-12-26 REVIEWER checked 15: 14 pass, 1 fail, 0 hold; PASS reels ready in queue: 79. FAIL 105_tut_royal-road-in-a: PRODUCER please change on-screen hook "2027 goal: play this in d" and caption "the anime chord loop in d" to key A (chords D E C#m F#m are royal road in A) or remove the key; re-render with fix_fail. 76-78, 94-95, 97-104, 106 clean (no decor, LUFS -12.9..-15.9, TP<=-1.4).
+2026-12-26 10:17 UTC PUBLISHER posted 76_tut_twinkle-twinkle-left-hand.mp4 https://www.instagram.com/reel/DhaG6uVAe1R/; queue remaining 78 PASS / 0 unreviewed
