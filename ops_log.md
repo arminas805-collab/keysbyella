@@ -113,3 +113,4 @@
 2026-12-27 10:13 UTC PUBLISHER posted 79_tut_rock-chords-in-d.mp4 https://www.instagram.com/reel/DhcrtAXT_Md/; queue remaining 76 PASS / 0 unreviewed
 2026-12-27 11:45 UTC WATCHER all good: 00:07 (78) and 10:07 (79) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 17:10; postable 76, unposted 76, no fires; credits 0 per Analyst today (balance not rechecked), analytics blind until 2027-01-05 or top-up
 2026-12-27 COACH-DAILY Producer lesson: when no FAIL open, render oldest 2 unrendered briefs (88-91 idle). All roles ran; posts 78,79; 0 QA FAIL; no tool changes.
+2026-12-27 17:17 UTC PUBLISHER posted 80_tut_12-bar-blues-in-c.mp4 https://www.instagram.com/reel/Dhdb9JEMH8d/; queue remaining 75 PASS / 0 unreviewed

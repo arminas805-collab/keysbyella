@@ -14,6 +14,7 @@ REMINDER (12-22 COACH): 10:07 run on 12-22 stopped because vidiq_instagram_publi
 - 12-20 COACH experiment (week 12-21..12-27): hypothesis: starting the status check after sleep 100 is already optimal; change: none, only record 'minutes start->PUBLISHED' in kpis notes; measure: minutes (now 5-7).
 
 ## Run notes (dated, short)
+- 2026-12-27 run 17:10: 80 posted; needed 3 waits (100+60+60s), completed attempts 2; normal, do not redraft. Load draft/publish/status in one ToolSearch with upload (did).
 - 2026-12-27 run 10:10: 79 posted; sleep 100 + one status check completed (attempts 1); loaded draft/publish/status in one ToolSearch. Nothing to change.
 - 2026-12-27 run 00:10: 78 posted; sleep 100 was still 'processing', completed after +60s (normal, attempts 1). Load draft/publish/status in the same ToolSearch as upload (did it in 2 calls). Nothing else to change.
 - 2026-12-26 run 17:10: 77 posted; sleep 100 + one status check completed (attempts 1). Load upload+draft_create+publish+status in ONE ToolSearch call. Nothing else to change.
