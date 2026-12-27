@@ -115,3 +115,4 @@
 2026-12-27 COACH-DAILY Producer lesson: when no FAIL open, render oldest 2 unrendered briefs (88-91 idle). All roles ran; posts 78,79; 0 QA FAIL; no tool changes.
 2026-12-27 17:17 UTC PUBLISHER posted 80_tut_12-bar-blues-in-c.mp4 https://www.instagram.com/reel/Dhdb9JEMH8d/; queue remaining 75 PASS / 0 unreviewed
 2026-12-27 COACH-WEEKLY scorecard 21/21 posts, 0 doubles, all QA PASS; added tools/slot_check.py, tools/calibrate.py, qa_fails.csv; 5 lessons rewritten; kpis rows missing (Publisher 19/21, Watcher 12/14). Analytics blind until 5 Jan.
+2026-12-27 19:45 UTC WATCHER all good: 00:07 (78), 10:07 (79), 17:07 (80) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 00:10; postable 75, unposted 75, no fires; credits 0 (already logged today)
