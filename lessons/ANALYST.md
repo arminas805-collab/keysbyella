@@ -3,20 +3,19 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
-- Timing of a briefed or dated reel: `python3 tools/queue_count.py --project <numbers>` instead of counting by hand.
-- Blind runs (until 2027-01-05 or top-up): balance + Windsor connector check only, no other data hunting.
+- Blind runs (credits 0 until 2027-01-05 renewal): balance check + Windsor connector check only, no web search (12-18..12-27 searches were generic), reuse the last-known block. Cap 2 briefs/run, keep >=10 unrendered briefs ahead of Producer (held 7 runs, ~2 min each: proven).
+- Blind runs: append ONE line to analytics.md ("12-28 blind, posted X, briefs N-M"), not the full repeated block (analytics.md is 566 lines, mostly copies).
+- Timing of a briefed or dated reel: `python3 tools/queue_count.py --project <numbers>`.
+- Brief evergreen only: new briefs land late January; year-specific hooks are done (all 15 NY/2027 reels post by ~01-10).
+- Loop-ending test: keep 'again from the top' (152) as the one loop-end reel to compare after 5 Jan.
+- If HEAD is detached, push with `git push origin HEAD:main`.
 
-- Blind runs: no web search at all (12-18..12-20 searches were generic); reuse the analytics.md last-known block, change only posting/queue lines.
+## 5 Jan playbook (credits renew to 150)
+1. vidiq_balance. 2. ONE instagram_my_post_analytics (5 cr) on the first run with credits; save per-reel views to /tmp views.csv (file,views) and give it to the Coach. 3. Rank formats (progression/song/angle) by views vs median; judge pending experiments: 61 vs 55/60 (scene hook), 142 vs 140 (question hook), 152 vs 149 (loop end text), 156 (result-first hook).
 
-- 12-20 COACH experiment (week 12-21..12-27): hypothesis: while blind, the briefs add no learning; change: write max 2 briefs/run (keep >=10 unrendered briefs ahead of Producer) and spend saved time on one named-source check; measure: minutes/run (target <=3). Research source (socialk.it retention guide): end-card/loop endings and a visible payoff in first 3 s lift completion; keep 152 'again from the top' as the loop test.
+## Experiment (week 12-28..01-03)
+Hypothesis: with no data, briefs that copy the only proven winners (Fur Elise 3 steps 2,348 views, Pachelbel chords 1,885, 4 chords 1,608) beat novelty briefs. Change: 1 of the 2 daily briefs reuses a winner's structure (3 labelled steps on a famous tune or the canon/4-chord loop in a new key), the other stays free. Measure: after 5 Jan, views of those reels vs median. Source: own last-known data (12-10).
 
 ## Run notes (dated, short)
-- 2026-12-27: ~2 min, no search, briefs 90-91 (cap held). Next run: same; 5 Jan credits renew (150): do the two paid calls first.
-- 2026-12-26: ~2 min, no search, briefs 88-89 (cap held). Year-specific hooks now land late Jan (161 = 01-21): brief evergreen only. Next run: same; 5 Jan do the two paid calls first.
-- 2026-12-25: ~2 min, no search, briefs 86-87 (cap held). Christmas over, briefs non-Christmas. Next run: same; 5 Jan credits renew (150): do the two paid calls first.
-- 2026-12-24: ~2 min, no search, briefs 84-85 (cap held). Next run: same; if credits >=10 (after 5 Jan) do the two paid calls first and compare 78-85 experiments.
-- 2026-12-22: ~2 min, no search, 2 briefs (cap held; ~10 unrendered briefs stay ahead). Next run: same; if credits return (>=10) do the two paid calls first.
-- 2026-12-21: ~3 min with 2 briefs (COACH experiment on target); one search limited to Mosseri/Reels found only third-party explainers. Next run: same 2-brief cap, try an official domain filter (about.instagram.com) for the one check. If HEAD is detached, push with `git push origin HEAD:main`.
-- 2026-12-20: blind run ~4 min, 1 search again generic. Next run: skip search entirely unless a named trend is known; reuse last-known block.
-- 2026-12-17: new briefs get numbers 139+ and post in January, so brief for January, not the current week. Next run: check `queue_count.py --project 92 93` stays after 12-26.
-- 2026-12-16 experiment (week of 12-16): scene hook beats "3 steps" hook / brief 61 vs 55 and 60 / saves+shares per view after 5 Jan / result: pending.
+- 2026-12-27: ~2 min, briefs 90-91, cap held. Next run: same, one winner-structure brief.
+- 2026-12-26: ~2 min; year hooks land late Jan, brief evergreen only.

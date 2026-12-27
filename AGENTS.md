@@ -7,6 +7,7 @@ Source of truth lives in this repo (public). Always `git pull --rebase origin ma
 - schedule.csv: queue (#,date,time (UTC+2),file,caption,hashtags). Dates are targets only; the Publisher posts by order, not by date.
 - posted.csv: file,posted_utc,permalink,note. A file listed here is NEVER posted again. Only the Publisher appends.
 - qa.csv: file,qa_utc,verdict(PASS/FAIL/HOLD),score_viral,score_graphics,score_sound,notes. Only the Reviewer writes. A file with no PASS row is not postable.
+- qa_fails.csv: file,fail_utc,cause,fixed_by. Reviewer appends one row per FAIL (a fixed file's qa rows get deleted, so this keeps the FAIL history; backfilled by Coach 12-27). tools/slot_check.py = Watcher slot check, tools/calibrate.py = Coach score-vs-views check.
 - next_briefs.md: Analyst writes briefs (append-only). analytics.md: Analyst daily report. ops_log.md: every agent appends one dated line per run (what it did, problems).
 - tools/: render pipeline (see tools/README.md). tools/month.py lists queue entries.
 

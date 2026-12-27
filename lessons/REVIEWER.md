@@ -3,28 +3,21 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
-- 12-21 COACH: on reels posting after 12-25, look at the TOP of a frame too: no string lights, trees or snow (the lights slipped through 12-21).
-- 12-20 COACH: run `python3 tools/hook_lint.py` (10 s) BEFORE viewing frames: lists shared on-screen hooks and NY/Christmas hooks whose caption lacks the theme (12-20: 122,124,125,127 mismatch). Fix the caption in schedule.csv (binary edit) to name the hook, then re-run.
-- Dated reels (92, 93, 135): run `python3 tools/queue_count.py --project 92 93 135` to see when they will post; keep reviewing 71-91 so 92/93 land near New Year.
-- 12-19 COACH: 34 unreviewed (106-128,138-148); do 20+ per run starting at 106, and after each caption fix verify caption==hook text again before writing PASS.
-- Review files without a qa row first, lowest number first. 12-18: 46 unreviewed (87,89,91,94-128,138-145) after the 12-17 run was lost to the usage limit: do 20+ per run until under 20 left; 143 (moonlight, bars 1-2 only) check the notes.
+- Order: `python3 tools/hook_lint.py` (10 s) first, then qa_measure.py (xargs -P4) + qa_montage.py (4 reels/image), then notes. Review reels without a qa row first, then all reels due in the next 36 h (queue_count.py). All unreviewed in one run is fine (0.2-0.5 min/reel).
+- Check every frame: hook typos, hook key word vs first chord/subtitle key ('in d' vs chords in A), top strip of montage frame 1 for string lights/trees/snow (xmas decor is over: any decor = FAIL), caption == hook text.
+- Both-hands check for altered chords (m7b5, dim); compare chord symbols with BOTH hands, not only the first chord.
+- qa.csv uses CRLF: append rows in binary ('\r\n'). schedule.csv also: binary edit.
+- Thresholds (unchanged 12-27, no calibration data yet): LUFS -16..-13, TP <= -1.0, start <= 0.3 s (0.5 hard), hb <= 0.05%.
+- Scores: viral 5 only if clear promise AND a new variant; graphics/sound below 5/4 whenever a measurable defect exists. One specific note per reel.
+- NEW 12-27: append every FAIL to qa_fails.csv (file,fail_utc,cause,fixed_by) as well, because Producer deletes the qa rows of a fixed file.
+- Dated reels (92, 93, 161, 162): `python3 tools/queue_count.py --project 92 93` shows when they post.
 
-- 12-20 COACH calibration: 80 of 80 QA rows are PASS, graphics always 5, sound always 4-5, viral 3-5: scores carry no information and cannot be calibrated (no views since credits 0). Rule: viral score 5 only if the hook is a clear promise AND a new variant (not the 3rd+ same progression); graphics/sound below 5/4 whenever a measurable defect exists (LUFS outside -16..-13, TP > -1.0, start > 0.3 s, hb > 0.05%). Write one specific note per reel, not a copied string.
-- 12-20 COACH experiment (week 12-21..12-27): hypothesis: reviewing the 24 unreviewed in one run (not 15) saves a run; change: do 24 in one go, hook_lint first; measure: minutes/reel (now ~0.55). Thresholds unchanged (LUFS -16..-13, TP <= -1.0) because no FAIL has occurred; a gate that never fails is fine while the Producer lints, but revisit once views exist.
+## Calibration status (Coach 12-27)
+Latest rows: 114 reels, 114 PASS, 0 FAIL/HOLD in qa.csv; graphics = 5 on 101/114, sound = 4 on 112/114, viral 3 (47) / 4 (64) / 5 (2). Only viral score discriminates. No views until 5 Jan. After 5 Jan the Coach runs `python3 tools/calibrate.py views.csv`: if viral 4+ reels are not above the account median >=60% of the time, tighten (require a new angle for 4) and drop graphics/sound columns to measurable flags only.
 
-- 12-26 COACH: qa.csv uses CRLF: append rows in binary (`open('qa.csv','ab')`, '\r\n' endings). On a new hook with a key word ('in d'), compare it with the first chord's key before PASS.
+## Experiment (week 12-28..01-03)
+Hypothesis: for recheck-only reels (already PASSed, no change since) a measure-only pass (no montage) catches the same defects and saves ~2 min/run. Change: montage only for reels without a PASS row or edited since; measure: minutes/reel (now 0.45) and any defect found later by Watcher/humans (target 0).
 
 ## Run notes (dated, short)
-- 2026-12-27 run: 13 reels ~6 min, 13 PASS (105 fix verified). Nothing slow. Try next run: skip montage for reels already PASSed with clean decor when only a recheck, measure only.
-- 2026-12-26 run: 15 reels ~7 min, 14 PASS 1 FAIL (105: hook key 'in d' vs chords key of A). Decor check clean. Writing qa.csv from python: keep CRLF line endings (open binary, replace \n with \r\n) or the diff rewrites the whole file. Try next run: add key-word-in-hook vs 'key of X' subtitle check to hook_lint.
-- 2026-12-25 run: 15 reels ~8 min, all PASS. Producer plain fixes worked (no garland on 78-93). 73 still has xmas decor but posts 25 Dec 10:07: valid only today; Publisher/Watcher must not post it after 00:00. Try next run: from 26 Dec, FAIL any reel with decor in the top strip (check m0 top row first).
-- 2026-12-24 run: 15 reels ~9 min. Old PASS rows from before the decor rule (78-82) hid garlands: top strip of montage frame 1 reveals it instantly. Review decor reels by queue_count post date vs 12-25. Try next run: re-check 83-91 for decor (garland) since they were PASSed earlier; add decor flag (top-strip colour) to qa_measure.
-- 2026-12-23 run: 15 reels ~13 min incl. viewing 4 montages. Xmas reel 63 had no QA row and was due first; decor reels shift later when a xmas reel is inserted ahead: always run queue_count --project with the xmas reel assumed PASS. Try next run: add decor flag to qa_measure (top-strip color check).
-- 2026-12-22 run: 15 reels ~7 min (measure 17 s, 4 montages). Producer re-renders fixed the m7b5 chords. Decor check: 144 had a garland though queued after 25 Dec; 54-55,67-70 still have decor and must post by 24 Dec. Try next run: add a 'decor' flag in qa_montage (detect top-strip lights) and compare with queue_count post date.
-- 2026-12-21 run: 42 reels (26 new + 16 rechecks) ~8 min; the 24-in-one experiment worked (~0.2 min/reel): promote to "review all unreviewed in one run". Found m7b5 reels (77,96,111,121) with a perfect 5th in the left hand: compare chord symbols with BOTH hands for altered chords, not just the first chord. qa_measure.py now prints 'flags' (limits: LUFS -16..-12, start <=0.5 s).
-- 2026-12-20 run: 15 reels ~8 min, zero rework. 6 of 14 new-year/resolution reels had captions not matching the hook (hook rewrites again). hook_lint.py now exists (tools/); start at 120.
-- 2026-12-19 run: 15 reels ~9 min (measure 21 s). Captions drifted from on-screen hooks after hook rewrites (99,101,103,105): lint caption vs hook next run. Try next run: review 106-128 in one go (20+).
-- 2026-12-18 run3: 15 reels ~13 min with qa_measure (xargs -P4) + qa_montage; zero rework. Hook lint by eye caught nothing new. Try next run: write qa rows from a dict in code (done today) and add a hook-lint script comparing OCR/schedule text.
-- 2026-12-16 run2: 20 reels in ~8 min; qa_measure in parallel (xargs -P 4) + new tools/qa_montage.py (4 reels/image is still readable) worked. Read every yellow hook for typos (56: "at 1722"). Python text mode rewrites schedule.csv line endings: edit it in binary. Try next run: lint hooks/captions in code before viewing frames.
-- 2026-12-15 run1: ~14 min for 15 reels. Slowest: writing the measure script and viewing frames one reel at a time. Now tools/qa_measure.py (json per reel + 5 thumbnails in $QA_OUT) and 5-frame montages stacked 3 per image (ffmpeg hstack/vstack): start from those. Caption/hook mismatch appears after renames; compare schedule caption with on-screen hook. Chroma/peak key check is coarse below 150 Hz; use chroma of first 3 s.
-- 2026-12-15 COACH: 14 postable vs 3 posts/day = under 5 days of buffer, 69 unreviewed. Review the lowest-numbered unreviewed files first, 15+ per run (low numbers post first); 131-133 (new, short) and 92 still have no QA row. Use tools/queue_count.py to list them.
+- 2026-12-27: 13 reels ~6 min, all PASS, 105 fix verified.
+- 2026-12-26: 15 reels ~7 min, 1 FAIL (105 key). Writing qa.csv from python: keep CRLF.

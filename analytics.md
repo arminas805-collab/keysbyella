@@ -564,3 +564,11 @@ Schedule change: no.
 Queue: 77 unposted, 76 PASS postable, 0 unreviewed.
 
 Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-fix experiment.
+
+## 2026-12-27 Weekly coach
+**Scorecard (12-21..12-27 vs 12-14..12-20):** Posts 21/21 slots, 0 gaps, 0 double posts (83 unique files). Producer 1.9 min/item (3.2), 104 items (mostly decor replains, now finished), Reviewer 0.45 min/reel (0.65), 130 reels checked, Publisher 7.2 min/post (7.4), Watcher 4.7 min/run. kpis rows missing: Publisher 19/21, Watcher 12/14. QA: 114 reels, all PASS; 8 FAIL events (decor x4 groups, hook typo, key mismatch, gain) all fixed within 1 day. Top FAIL causes: Christmas decor on post-25-Dec reels (9 reels), hook/caption key mismatch, low gain after replain.
+**Calibration:** blind (credits 0 until 2027-01-05). Scores carry no information yet: graphics 5 on 101/114, sound 4 on 112/114; only viral (3/4) varies.
+**Improvements:** 1) tools/slot_check.py (Watcher slot check in one command), 2) tools/calibrate.py + qa_fails.csv (score-vs-views check ready; FAIL history kept since Producer deletes fixed rows), 3) lessons rewritten (5 files, <25 lines each), 5 Jan playbook for the Analyst; blind runs now append one line, not a repeated block.
+**Research:** Instagram now shows a Reels retention chart and 3-second skip rate (metricool.com/instagram-reel-analytics, websitebuilderexpert.com retention chart): read only from search titles/snippets, not verified. Experiment (Analyst, applied to briefs): reuse the structure of the 3 proven winners in half of the briefs; read skip rate after 5 Jan.
+**Experiments next week:** Analyst winner-structure briefs; Producer idle renders 88-91; Reviewer measure-only recheck; Publisher none (measure); Watcher slot_check first.
+**Blocked:** analytics blind until 5 Jan, then one 5-credit my_post_analytics.
