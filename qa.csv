@@ -141,3 +141,16 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 103_tut_50s-loop-in-f.mp4,2026-12-26T08:45Z,PASS,4,5,4,"-15.9LUFS TP-3.7 hb0.0% c351Hz 36.8s st0.17s; plain no decor; F C first ok; 2027 hook, caption matches"
 104_tut_ode-to-joy-in-g.mp4,2026-12-26T08:45Z,PASS,4,5,4,-13.4LUFS TP-1.7 hb0.01% c573Hz 37.2s st0.19s; plain no decor; G major melody B D A ok; caption matches
 106_tut_andalusian-in-gm.mp4,2026-12-26T08:45Z,PASS,4,5,4,-15.1LUFS TP-4.7 hb0.0% c244Hz 36.8s st0.17s; plain no decor; G D first ok; caption matches
+105_tut_royal-road-in-a.mp4,2026-12-27T08:45Z,PASS,4,5,4,"-15.4LUFS TP-5.1 hb0.0% c284Hz 35.4s st0.17s; hook+caption now key A, subtitle key of A, A peak ok; fixed by Producer; 2027 hook"
+79_tut_rock-chords-in-d.mp4,2026-12-27T08:45Z,PASS,3,5,4,"-15.0LUFS TP-4.8 hb0.0% c227Hz 32.9s st0.17s; D C G D first D ok; no decor; classic rock loop, 3rd D-key reel nearby"
+80_tut_12-bar-blues-in-c.mp4,2026-12-27T08:45Z,PASS,4,5,4,"-15.6LUFS TP-5.8 hb0.0% c361Hz 29.6s st0.17s; C7 first, I7 IV7 V7 matches caption; no decor; blues new angle"
+81_tut_mary-had-a-little-lamb.mp4,2026-12-27T08:45Z,PASS,3,5,4,"-13.4LUFS TP-1.4 hb0.01% c503Hz 38.5s st0.19s; E D C notes ok; right hand then both; very easy, evergreen"
+82_tut_pop-loop-in-d.mp4,2026-12-27T08:45Z,PASS,4,5,4,-15.0LUFS TP-4.3 hb0.0% c246Hz 35.4s st0.17s; D A Bm G first D ok; caption matches; no decor
+83_tut_saddest-4-chords-in-gm.mp4,2026-12-27T08:45Z,PASS,4,5,4,-14.7LUFS TP-2.2 hb0.0% c367Hz 41.9s st0.17s; Gm Eb Bb F first Gm ok; caption matches; no decor
+85_tut_50s-loop-in-g.mp4,2026-12-27T08:45Z,PASS,3,5,4,-15.4LUFS TP-5.3 hb0.0% c271Hz 36.8s st0.17s; G Em C D first G ok; doo-wop evergreen; no decor
+87_tut_happy-birthday.mp4,2026-12-27T08:45Z,PASS,3,5,4,-13.7LUFS TP-1.4 hb0.01% c466Hz 32.9s st0.19s; G4 A4 melody ok; birthday tune PD; no decor; caption matches
+89_tut_royal-road-in-f.mp4,2026-12-27T08:45Z,PASS,4,5,4,"-14.9LUFS TP-3.2 hb0.0% c252Hz 35.4s st0.17s; Bb C Am Dm shown, F key ok; caption matches; no decor"
+91_tut_andalusian-in-bm.mp4,2026-12-27T08:45Z,PASS,4,5,4,-15.6LUFS TP-4.0 hb0.0% c340Hz 36.8s st0.17s; Bm A G F# first Bm ok; drama loop; no decor
+92_tut_auld-lang-syne-3-steps.mp4,2026-12-27T08:45Z,PASS,4,5,4,"-13.9LUFS TP-1.5 hb0.01% c446Hz 28.5s st0.05s; C E G melody, 3 steps; NYE hook; post by 31 Dec"
+93_tut_4-chords-for-2027.mp4,2026-12-27T08:45Z,PASS,4,5,4,-14.7LUFS TP-2.2 hb0.01% c412Hz 21.8s st0.05s; C G Am F first C ok; 2027 hook; best posted before 1 Jan
+94_tut_3-chords-in-a.mp4,2026-12-27T08:45Z,PASS,3,5,4,-15.2LUFS TP-4.6 hb0.0% c249Hz 34.1s st0.17s; A D E A first A ok; folk 3 chords; no decor

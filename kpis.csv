@@ -103,3 +103,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-27,PUBLISHER,00:07,1,8,0,"78 posted; upload->draft->publish->sleep100 (still processing)->sleep60->completed (attempts 1)"
 2026-12-27,ANALYST,05:23,2,2,0,"blind run; no search; briefs 90-91; no schedule change"
 2026-12-27,PRODUCER,06:10,1,4,0,"fixed 105 hook+caption key (fix_fail --plain, frame checked); decor_stale now empty; 0 new reels (buffer 77)"
+2026-12-27,REVIEWER,08:45,13,6,0,"13 PASS; measure xargs -P4 + 4 montages; hook_lint 0 mismatches; 105 fix verified"

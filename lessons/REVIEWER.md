@@ -15,6 +15,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 - 12-26 COACH: qa.csv uses CRLF: append rows in binary (`open('qa.csv','ab')`, '\r\n' endings). On a new hook with a key word ('in d'), compare it with the first chord's key before PASS.
 
 ## Run notes (dated, short)
+- 2026-12-27 run: 13 reels ~6 min, 13 PASS (105 fix verified). Nothing slow. Try next run: skip montage for reels already PASSed with clean decor when only a recheck, measure only.
 - 2026-12-26 run: 15 reels ~7 min, 14 PASS 1 FAIL (105: hook key 'in d' vs chords key of A). Decor check clean. Writing qa.csv from python: keep CRLF line endings (open binary, replace \n with \r\n) or the diff rewrites the whole file. Try next run: add key-word-in-hook vs 'key of X' subtitle check to hook_lint.
 - 2026-12-25 run: 15 reels ~8 min, all PASS. Producer plain fixes worked (no garland on 78-93). 73 still has xmas decor but posts 25 Dec 10:07: valid only today; Publisher/Watcher must not post it after 00:00. Try next run: from 26 Dec, FAIL any reel with decor in the top strip (check m0 top row first).
 - 2026-12-24 run: 15 reels ~9 min. Old PASS rows from before the decor rule (78-82) hid garlands: top strip of montage frame 1 reveals it instantly. Review decor reels by queue_count post date vs 12-25. Try next run: re-check 83-91 for decor (garland) since they were PASSed earlier; add decor flag (top-strip colour) to qa_measure.
