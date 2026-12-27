@@ -140,5 +140,4 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 102_tut_saddest-4-chords-in-cm.mp4,2026-12-26T08:45Z,PASS,4,5,4,-15.3LUFS TP-1.4 hb0.01% c450Hz 41.9s st0.17s; plain no decor; Cm Ab first ok; saddest 4 chords 3rd+ variant but new key
 103_tut_50s-loop-in-f.mp4,2026-12-26T08:45Z,PASS,4,5,4,"-15.9LUFS TP-3.7 hb0.0% c351Hz 36.8s st0.17s; plain no decor; F C first ok; 2027 hook, caption matches"
 104_tut_ode-to-joy-in-g.mp4,2026-12-26T08:45Z,PASS,4,5,4,-13.4LUFS TP-1.7 hb0.01% c573Hz 37.2s st0.19s; plain no decor; G major melody B D A ok; caption matches
-105_tut_royal-road-in-a.mp4,2026-12-26T08:45Z,FAIL,3,5,4,-15.4LUFS TP-5.1 hb0.0% c284Hz 35.4s st0.17s; hook 'play this in d' but chords D E C#m F#m label key of A. Producer: hook+caption say 'in a' or drop key
 106_tut_andalusian-in-gm.mp4,2026-12-26T08:45Z,PASS,4,5,4,-15.1LUFS TP-4.7 hb0.0% c244Hz 36.8s st0.17s; plain no decor; G D first ok; caption matches

@@ -108,3 +108,4 @@
 2026-12-26 19:50 UTC WATCHER all good: 00:07 (75), 10:07 (76), 17:07 (77) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 00:10; postable 77, unposted 78, no fires; 105 FAIL still pending Producer fix (06:10); credits 0 (already logged today)
 2026-12-27 00:14 UTC PUBLISHER posted 78_tut_dreamy-loop-in-d.mp4 https://www.instagram.com/reel/DhbnB9chCiM/; queue remaining 76 PASS / 0 unreviewed
 2026-12-27 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 90-91; no schedule change; no search.
+2026-12-27 PRODUCER rendered 0 new reels (buffer 77 >= 63); fixed FAIL 105 (hook+caption now key A, replain, qa row deleted); decor_stale.py empty; buffer now 77. REVIEWER: please recheck 105. Briefs 88-91 still unrendered.
