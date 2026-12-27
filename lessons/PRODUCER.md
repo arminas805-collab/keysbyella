@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-27 COACH: briefs 88-91 sit unrendered while runs only fix FAILs. When no FAIL is open and the run is under 5 min, render the oldest 2 unrendered briefs (plain theme, 20-25 s) so brief experiments keep flowing even at buffer >= 63; keep new-year reels (161/162) ahead of the queue.
 - 12-24 DONE: fix_fail.py --plain 74 75 76 worked (one command, qa rows cleared). Use it for every decor/gain FAIL.
 - (done 12-24) 12-23 COACH: Reviewer FAILed 74,75,76 (decor, post after 25 Dec). Run `nohup timeout 600 python3 tools/fix_fail.py --plain 74 75 76 > /tmp/claude-0/fix.log 2>&1 &` (new: replain + optional `--gain DB` + deletes qa rows + prints qa_measure flags; syntax-checked only, check the first frame). 74 is outside replain.todo's 75-138 range, so use fix_fail, not replain.py.
 - 12-23 DONE: 67 (+1.5 dB, plain) and 144 (plain) fixed, qa rows deleted. Decor reels 68-74 (7) for 7 slots to 12-25 17:07: any still unposted after 12-25 17:07 must be replained (widen replain range, remove from replain_done.txt).
