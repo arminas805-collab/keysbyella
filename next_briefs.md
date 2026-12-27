@@ -687,3 +687,19 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 brie
 - Hook: "4 chords. can you name them"
 - Caption: "name the chords as you play. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok
+
+## 2026-12-27 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 briefs. Evergreen, plain theme, no decor. Chord loops and "steps" = winning types.
+
+### Brief 90 (priority 1): Jazz 2-5-1 in 3 steps (generic ii-V-I)
+- Format: steps: root-position chords, then shell voicings (7th + 3rd) in left hand, then smooth voice leading; Dm7 G7 Cmaj7 (C major); 22-26 s
+- Hook: "jazz 2-5-1 in 3 steps"
+- Caption: "root position, shells, smooth. save this and try it tonight 🎹"
+- Hashtags: #pianochords #jazzpiano #learnpiano #pianotutorial #pianotok
+
+### Brief 91 (priority 2, today's experiment): "wrong note first" payoff
+- Hypothesis: showing one deliberately wrong chord then the fix (visible correction at ~8 s) lifts watched % vs a plain loop. Compare with 89 and 87 after 5 Jan.
+- Format: C G Am F loop (generic I-V-vi-IV), first pass with Am replaced by A major, second pass corrected; C major; ~20 s; end text yellow lowercase "spot the wrong one"
+- Hook: "one chord here is wrong"
+- Caption: "find the wrong chord, then fix it. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok
