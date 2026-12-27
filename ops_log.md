@@ -110,3 +110,4 @@
 2026-12-27 05:25 UTC ANALYST blind run (credits 0, Windsor TikTok only); briefs 90-91; no schedule change; no search.
 2026-12-27 PRODUCER rendered 0 new reels (buffer 77 >= 63); fixed FAIL 105 (hook+caption now key A, replain, qa row deleted); decor_stale.py empty; buffer now 77. REVIEWER: please recheck 105. Briefs 88-91 still unrendered.
 2026-12-27 REVIEWER checked 13: 13 pass, 0 fail, 0 hold; PASS reels ready in queue: 77 (105 recheck PASS after Producer key fix; 12 earliest rechecked, no decor, captions match hooks)
+2026-12-27 10:13 UTC PUBLISHER posted 79_tut_rock-chords-in-d.mp4 https://www.instagram.com/reel/DhcrtAXT_Md/; queue remaining 76 PASS / 0 unreviewed
