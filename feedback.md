@@ -1,0 +1,5 @@
+# Audience feedback (comments, DMs, Arminas' notes). Append-only; newest at the bottom.
+Format: `date | reel | source | quote | lesson | owner | status`. Anyone may append a raw line; the ANALYST turns each into a lesson and a brief, the PRODUCER applies it, the REVIEWER checks it. Missing comments are not "no feedback": comments can only be read by Arminas (pasted here) or via vidiq_instagram_comment_list (5 credits/post, ANALYST only, credits renew 5 Jan).
+
+2026-12-27 | jazz reel (Arminas saw it) | comment | "not even swinging it" | jazz/blues must be played with swing (triplet-feel eighths), not straight | PRODUCER | DONE in tools/chords.py swing(); 11 queued jazz/blues reels re-rendered (tools/swing_done.txt); 151 (block chords only) unaffected
+2026-12-27 | whole account | Arminas | "it's beginning to get too repetitive" | queue is 75 reels of ~20 progressions x many keys; viewers see the same loop again | ANALYST+PRODUCER+PUBLISHER | OPEN: variety rule in lessons (tools/pick_next.py: same family not within 5 posts; new reels = new song/technique, not a new key)

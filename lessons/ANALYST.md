@@ -3,6 +3,8 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- FEEDBACK (12-27, Arminas): read feedback.md every run. Turn each new line into a lesson + brief. Comments: on the first credit day (5 Jan) and then weekly (Mon) call vidiq_instagram_comment_list (5 cr) on the 3 newest reels with most reach (15 cr/week; budget 150/month: 5 analytics + 60 comments + reserve); append quotes to feedback.md. Until then only Arminas' pasted comments exist: say so, don't invent.
+- REPETITION (12-27, Arminas): queue mix is pop-loop 5, canon 5, 50s 4, rock 4, blues 4 ... (`python3 tools/pick_next.py`). New briefs must be a NEW song or NEW technique (swing comping, walking bass, left-hand ostinato, rhythm patterns, famous melody in 3 steps), never a new key of an existing progression, until the queue family mix has no family above 3.
 - Blind runs (credits 0 until 2027-01-05 renewal): balance check + Windsor connector check only, no web search (12-18..12-27 searches were generic), reuse the last-known block. Cap 2 briefs/run, keep >=10 unrendered briefs ahead of Producer (held 7 runs, ~2 min each: proven).
 - Blind runs: append ONE line to analytics.md ("12-28 blind, posted X, briefs N-M"), not the full repeated block (analytics.md is 566 lines, mostly copies).
 - Timing of a briefed or dated reel: `python3 tools/queue_count.py --project <numbers>`.

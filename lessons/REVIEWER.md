@@ -3,6 +3,8 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- SWING (12-27): jazz/blues files (jazz-251, minor-jazz, 12-bar-blues, christmas-jazz) must be listed in tools/swing_done.txt (re-rendered with swing); if one is missing treat it as FAIL ('straight eighths, viewers noticed'). Listen via qa_measure only for defects; the swing itself is a code property.
+- Read feedback.md at start; a viewer comment that matches a reel in your batch is a FAIL cause to check.
 - Order: `python3 tools/hook_lint.py` (10 s) first, then qa_measure.py (xargs -P4) + qa_montage.py (4 reels/image), then notes. Review reels without a qa row first, then all reels due in the next 36 h (queue_count.py). All unreviewed in one run is fine (0.2-0.5 min/reel).
 - Check every frame: hook typos, hook key word vs first chord/subtitle key ('in d' vs chords in A), top strip of montage frame 1 for string lights/trees/snow (xmas decor is over: any decor = FAIL), caption == hook text.
 - Both-hands check for altered chords (m7b5, dim); compare chord symbols with BOTH hands, not only the first chord.

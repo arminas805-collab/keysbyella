@@ -5,6 +5,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 REMINDER: always append the kpis row and a run note, even when the run fails or the tool is missing (kpis shows 19 of 21 publisher rows last week: 2 runs skipped the loop).
 
 ## Standing improvements (the COACH promotes proven items here)
+- VARIETY (12-27, Arminas 'too repetitive'): choose with `python3 tools/pick_next.py` (same family not within the last 5 posts; falls back to the lowest number if no alternative). This extends the existing 'not the same sub-format twice' rule. Still lowest-number among the allowed ones, still PASS only.
 - Candidate: `python3 tools/queue_count.py` (xmas rule ended 12-25: non-xmas now); latest qa row per file wins; check posted.csv timestamps (>= 3 h apart) and the sub-format rule by eye (no same progression/song twice in a row).
 - Publish path (vidiq_instagram_publish_reel is gone, free and authorized): load upload + social_post_draft_create + social_post_publish + social_post_status in ONE ToolSearch call; video_upload -> draft_create -> publish -> `sleep 100` -> ONE status check; if 'submitted'/'processing' sleep 60 and check again (up to 3 waits, attempts 1-2 is normal). Never redraft or publish a second draft before the first one's status and posted.csv are checked. sleep > 110 s kills the Bash call.
 - Raw file check: `curl -sI <url> | grep -iE "^HTTP|content-length"` (read the HTTP/2 line).

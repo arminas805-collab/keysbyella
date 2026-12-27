@@ -8,6 +8,7 @@ Source of truth lives in this repo (public). Always `git pull --rebase origin ma
 - posted.csv: file,posted_utc,permalink,note. A file listed here is NEVER posted again. Only the Publisher appends.
 - qa.csv: file,qa_utc,verdict(PASS/FAIL/HOLD),score_viral,score_graphics,score_sound,notes. Only the Reviewer writes. A file with no PASS row is not postable.
 - qa_fails.csv: file,fail_utc,cause,fixed_by. Reviewer appends one row per FAIL (a fixed file's qa rows get deleted, so this keeps the FAIL history; backfilled by Coach 12-27). tools/slot_check.py = Watcher slot check, tools/calibrate.py = Coach score-vs-views check.
+- feedback.md: audience comments and Arminas' notes (append-only). Every agent reads it at START (after lessons) and acts on lines whose owner is its role; ANALYST turns new lines into briefs. Learn from it: a comment like "not even swinging it" is a rule, not noise. tools/pick_next.py = next candidates with the variety rule.
 - next_briefs.md: Analyst writes briefs (append-only). analytics.md: Analyst daily report. ops_log.md: every agent appends one dated line per run (what it did, problems).
 - tools/: render pipeline (see tools/README.md). tools/month.py lists queue entries.
 
@@ -29,6 +30,7 @@ Source of truth lives in this repo (public). Always `git pull --rebase origin ma
 2. WORK: note how long each step took, what failed, what you had to redo, what was unclear.
 3. END (before the final commit): (a) append ONE row to kpis.csv: date,role,run_utc,items_done,minutes,defects_or_retries,notes. Keep it honest and numeric. (b) update lessons/<ROLE>.md: add at most 3 dated run notes (what slowed you down, what broke, one concrete change to try next run), and delete or merge notes that are obsolete. If an earlier "try next run" worked, move it to Standing improvements; if it did not, delete it. (c) automate anything you did by hand twice: write a small script into tools/ (for example batch render, qa measurements, queue counters) and note it in the lessons file so the next run starts from it, not from scratch.
 4. One experiment per week per role, written as "hypothesis / change / how to measure / result". Results go in lessons.
+4b. FEEDBACK: after reading lessons, read the new lines of feedback.md; if a viewer comment or Arminas note touches your role, apply it this run and note the result in the status column or ops_log.md.
 5. COACH (weekly, Sunday) audits kpis.csv, qa.csv vs real performance, ops_log.md and rewrites the lessons files. Agents never edit each other's lessons file; they leave a note in ops_log.md.
 
 ## KPIs per role (what "better" means)

@@ -39,6 +39,21 @@ PROGS = {
                     hooks=["I - bVII - IV.\nthe classic rock chords", "the rock loop.\n3 chords, huge sound", "the sound of every\nstadium singalong"], sub="I - bVII - IV - I"),
 }
 
+SWING_PROGS = ('jazz251', 'jazz1625', 'jazzmin', 'blues')
+
+def swing(song, ratio=0.64):
+    """Triplet-feel swing (COACH 12-27, viewer comment 'not even swinging it'): offbeat eighths move from 0.50 to `ratio` of the
+    beat, the on-beat eighth before it is lengthened to match. Chord-level caps/pedal are unaffected."""
+    spb = 60.0 / song['bpm']; lead = song['lead']; sh = (ratio - 0.5) * spb
+    for n in song['notes']:
+        b = (n['t'] - lead) / spb; f = b - int(b + 1e-6)
+        if abs(f - 0.5) < 0.06:
+            n['t'] += sh; n['dur'] = max(0.05, n['dur'] - sh)
+        elif f < 0.06 and abs(n['dur'] - 0.5 * spb) < 0.1 * spb:
+            n['dur'] += sh
+    song['swing'] = ratio
+    return song
+
 def note_name(pc, flats):
     return (FLAT if flats else SHARP)[pc % 12]
 
@@ -109,7 +124,7 @@ def chord_loop(prog, key, variant=0, title=None, hook=None, sub=None, extra_tag=
     s['caps'] = [(lead + (j * 4 * n + i * 4) * spb, lead + (j * 4 * n + (i + 1) * 4) * spb, V[i]['name']) for j in range(npass) for i in range(n)] + [(lead + npass * 4 * n * spb, lead + (npass * 4 * n + 4) * spb, V[0]['name'])]
     s['pedal'] = [(a + 0.03, b - 0.02) for a, b, _ in s['caps']]
     s['chord_names'] = [c['name'] for c in V]
-    return s
+    return swing(s) if prog in SWING_PROGS else s
 
 def blues(key, variant=0):
     tonic = TONIC[key]; flats = key in FLAT_KEYS; bpm = 108
@@ -132,7 +147,7 @@ def blues(key, variant=0):
     s['caps'] = [(lead + i * 4 * spb, lead + (i + 1) * 4 * spb, c) for i, c in enumerate(caps)]
     s['pedal'] = []
     s['chord_names'] = [caps[0], caps[4], caps[8]]
-    return s
+    return swing(s)
 
 def register(prog, key, variant=0):
     name = f"{prog}_{key.replace('#', 's')}"

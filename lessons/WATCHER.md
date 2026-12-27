@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-27: read the tail of feedback.md; if Arminas pasted a new comment/note with owner unclear or a role did not act within 2 days, say so in ops_log. After 5 Jan check the Analyst really pulled comments (feedback.md grows weekly).
 - FIRST: `python3 tools/slot_check.py 2` (new 12-27: slots 00:07/10:07/17:07 +-2 h from posted.csv, double files, <3 h gaps) and `python3 tools/queue_count.py` (postable/unposted/unreviewed, last post age). Only if a slot says MISSING: vidiq_social_post_list and repair immediately (video_upload -> draft_create -> publish -> sleep 100 -> status; IG processing 4-10 min). Flag to Reviewer in ops_log if postable < 9.
 - list_triggers: limit=100 and follow next_cursor; check last_run for USAGE_LIMIT/FAILED.
 - Skip permalink WebFetch unless a post looks missing. Check each slot has its own posted.csv row.

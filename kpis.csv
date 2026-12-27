@@ -110,3 +110,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-27,PUBLISHER,17:07,1,9,0,"80 posted; upload->draft->publish->sleep100 processing->sleep60 submitted->sleep60 completed (attempts 2)"
 2026-12-27,COACH-WEEKLY,20:30,5,14,0,"scorecard + 5 lessons rewritten; slot_check.py, calibrate.py (tested), qa_fails.csv; blind (credits 0); 1 search (retention/skip-rate, snippets only)"
 2026-12-27,WATCHER,19:41,1,4,0,all good no repairs
+2026-12-27,COACH-WEEKLY,21:30,3,35,0,"user feedback: feedback.md loop, swing for jazz/blues (11 reels re-rendered ~50 s each, flags clean), pick_next.py variety rule"
