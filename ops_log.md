@@ -111,3 +111,4 @@
 2026-12-27 PRODUCER rendered 0 new reels (buffer 77 >= 63); fixed FAIL 105 (hook+caption now key A, replain, qa row deleted); decor_stale.py empty; buffer now 77. REVIEWER: please recheck 105. Briefs 88-91 still unrendered.
 2026-12-27 REVIEWER checked 13: 13 pass, 0 fail, 0 hold; PASS reels ready in queue: 77 (105 recheck PASS after Producer key fix; 12 earliest rechecked, no decor, captions match hooks)
 2026-12-27 10:13 UTC PUBLISHER posted 79_tut_rock-chords-in-d.mp4 https://www.instagram.com/reel/DhcrtAXT_Md/; queue remaining 76 PASS / 0 unreviewed
+2026-12-27 11:45 UTC WATCHER all good: 00:07 (78) and 10:07 (79) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 17:10; postable 76, unposted 76, no fires; credits 0 per Analyst today (balance not rechecked), analytics blind until 2027-01-05 or top-up
