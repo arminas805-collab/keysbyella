@@ -106,3 +106,4 @@
 2026-12-26 COACH-DAILY decor_stale.py takes a count arg; Producer lesson: fix 105 hook key (hooks.py line 8 + caption); Reviewer lesson: qa.csv CRLF append + hook key check. All roles ran; posts 75,76.
 2026-12-26 17:17 UTC PUBLISHER posted 77_tut_minor-jazz-in-am.mp4 https://www.instagram.com/reel/Dha3BS9MUj8/; queue remaining 77 PASS / 0 unreviewed
 2026-12-26 19:50 UTC WATCHER all good: 00:07 (75), 10:07 (76), 17:07 (77) posted with permalinks (fetch skipped per lessons); Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 00:10; postable 77, unposted 78, no fires; 105 FAIL still pending Producer fix (06:10); credits 0 (already logged today)
+2026-12-27 00:14 UTC PUBLISHER posted 78_tut_dreamy-loop-in-d.mp4 https://www.instagram.com/reel/DhbnB9chCiM/; queue remaining 76 PASS / 0 unreviewed
