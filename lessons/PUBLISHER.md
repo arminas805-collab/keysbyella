@@ -16,5 +16,6 @@ REMINDER: always append the kpis row and a run note, even when the run fails or 
 Hypothesis: nothing blocks 7 min/post except Instagram processing (100-220 s); the tool work itself is ~3 min. Change: none to the path; record 'minutes start->PUBLISHED' and 'waits' in kpis notes. Measure: median minutes (now 7.2). Result goes to Coach.
 
 ## Run notes (dated, short)
+- 2026-12-28 00:10: 81 posted, 1 status check after sleep 100 (attempts 1). Nothing to change.
 - 2026-12-27 17:10: 80 posted, 3 waits (100+60+60 s), attempts 2: normal.
 - 2026-12-27 10:10: 79 posted, one check completed. Nothing to change.
