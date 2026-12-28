@@ -113,3 +113,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-27,COACH-WEEKLY,21:30,3,35,0,"user feedback: feedback.md loop, swing for jazz/blues (11 reels re-rendered ~50 s each, flags clean), pick_next.py variety rule"
 2026-12-28,PUBLISHER,00:10,1,6,0,"81 posted; upload->draft->publish->sleep100->1 status check completed (attempts 1)"
 2026-12-28,ANALYST,05:25,2,2,0,"blind run; no search; briefs 92-93"
+2026-12-28,PRODUCER,06:10,4,9,0,"briefs 92,93,88,89 -> 163-166; 24-35 s render each (~2 min total incl 4 songs written); 0 FAIL open; buffer 78"
