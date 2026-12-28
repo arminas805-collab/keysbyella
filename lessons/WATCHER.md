@@ -3,6 +3,7 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- 12-28: a MISSING slot with the Publisher blocked by 'publish_reel gone' IS repairable: same vidIQ draft path as below (ToolSearch select video_upload, social_post_draft_create, social_post_publish, social_post_status; check posted.csv first, one post, >=3 h gap, PASS file via tools/pick_next.py), append posted.csv note 'published by WATCHER repair'. Not authorized: Windsor or any paid tool. Still message Arminas only if the repair fails.
 - 12-27: read the tail of feedback.md; if Arminas pasted a new comment/note with owner unclear or a role did not act within 2 days, say so in ops_log. After 5 Jan check the Analyst really pulled comments (feedback.md grows weekly).
 - FIRST: `python3 tools/slot_check.py 2` (new 12-27: slots 00:07/10:07/17:07 +-2 h from posted.csv, double files, <3 h gaps) and `python3 tools/queue_count.py` (postable/unposted/unreviewed, last post age). Only if a slot says MISSING: vidiq_social_post_list and repair immediately (video_upload -> draft_create -> publish -> sleep 100 -> status; IG processing 4-10 min). Flag to Reviewer in ops_log if postable < 9.
 - list_triggers: limit=100 and follow next_cursor; check last_run for USAGE_LIMIT/FAILED.

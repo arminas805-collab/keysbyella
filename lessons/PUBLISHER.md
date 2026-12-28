@@ -2,6 +2,8 @@
 Rules here override the task prompt wherever they conflict, except safety rules (no paid vidIQ calls in PUBLISHER, no copyrighted audio, one post per run, posted.csv is the truth).
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
+12-28 MISS (10:07): run stopped because vidiq_instagram_publish_reel is gone and ToolSearch for that name was empty. That is EXPECTED since 12-26 and is NOT a blocker: the vidIQ draft path below (video_upload, social_post_draft_create, social_post_publish, social_post_status) is the same free vidIQ connector and is the authorized way. Do NOT search for publish_reel; run ToolSearch 'select:mcp__vidIQ__vidiq_video_upload,mcp__vidIQ__vidiq_social_post_draft_create,mcp__vidIQ__vidiq_social_post_publish,mcp__vidIQ__vidiq_social_post_status' first. Never use Windsor. The 10:07 run also wrote no kpis row: always write it.
+
 REMINDER: always append the kpis row and a run note, even when the run fails or the tool is missing (kpis shows 19 of 21 publisher rows last week: 2 runs skipped the loop).
 
 ## Standing improvements (the COACH promotes proven items here)
