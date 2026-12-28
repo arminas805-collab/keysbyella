@@ -143,3 +143,18 @@ file,qa_utc,verdict,score_viral,score_graphics,score_sound,notes
 92_tut_auld-lang-syne-3-steps.mp4,2026-12-27T08:45Z,PASS,4,5,4,"-13.9LUFS TP-1.5 hb0.01% c446Hz 28.5s st0.05s; C E G melody, 3 steps; NYE hook; post by 31 Dec"
 93_tut_4-chords-for-2027.mp4,2026-12-27T08:45Z,PASS,4,5,4,-14.7LUFS TP-2.2 hb0.01% c412Hz 21.8s st0.05s; C G Am F first C ok; 2027 hook; best posted before 1 Jan
 94_tut_3-chords-in-a.mp4,2026-12-27T08:45Z,PASS,3,5,4,-15.2LUFS TP-4.6 hb0.0% c249Hz 34.1s st0.17s; A D E A first A ok; folk 3 chords; no decor
+95_tut_jazz-251-in-f.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.4LUFS TP-4.0 hb0.0% c256Hz 38.3s st0.17s; jazz 251 F; Gm7 first ok; swing file; 4th jazz-251 in queue, space apart"
+96_tut_minor-jazz-in-dm.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.2LUFS TP-4.4 hb0.0% c281Hz 40.0s st0.17s; minor jazz Dm; Em7b5 first ok; swing file; autumn leaves hook ok"
+100_tut_12-bar-blues-in-g.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-14.9LUFS TP-3.6 hb0.0% c363Hz 29.6s st0.17s; 12-bar blues G; G7 first ok; swing file; blues #1 of 4 queued, space apart"
+110_tut_jazz-251-in-bb.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-14.9LUFS TP-1.7 hb0.01% c457Hz 38.3s st0.17s; jazz 251 Bb; Cm7 first ok; swing file; space apart from other jazz"
+111_tut_minor-jazz-in-gm.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.4LUFS TP-3.9 hb0.0% c258Hz 40.0s st0.17s; minor jazz Gm; Am7b5 first ok; swing file; space apart"
+114_tut_12-bar-blues-in-f.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-14.5LUFS TP-4.3 hb0.0% c432Hz 29.6s st0.17s; blues F; F7 first ok; swing file; space apart from other blues"
+119_tut_jazz-251-in-eb.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.2LUFS TP-1.9 hb0.01% c417Hz 38.3s st0.17s; jazz 251 Eb; Fm7 first ok; swing file; space apart"
+121_tut_minor-jazz-in-em.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.5LUFS TP-2.9 hb0.0% c506Hz 40.0s st0.17s; minor jazz Em; F#m7b5 first ok; swing file; space apart"
+123_tut_12-bar-blues-in-a.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-14.7LUFS TP-4.8 hb0.0% c400Hz 29.6s st0.17s; blues A; A7 first ok; swing file; space apart"
+126_tut_jazz-251-in-g.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.1LUFS TP-3.8 hb0.0% c271Hz 38.3s st0.17s; jazz 251 G; Am7 first ok; swing file; space apart"
+128_tut_12-bar-blues-in-bb.mp4,2026-12-28T08:45Z,PASS,3,5,4,"-15.2LUFS TP-5.3 hb0.0% c460Hz 29.6s st0.17s; blues Bb; Bb7 first ok; swing hook ok; space apart"
+163_tut_amazing-grace-3-steps.mp4,2026-12-28T08:45Z,PASS,4,5,4,"-13.9LUFS TP-1.4 hb0.01% c504Hz 21.8s st0.05s; new song, 3-step format; G D B notes ok; no decor; loop ok"
+164_tut_walking-bass-left-hand.mp4,2026-12-28T08:45Z,PASS,4,5,4,"-14.4LUFS TP-5.4 hb0.0% c371Hz 17.8s st0.05s; new topic walking bass; C root ok; 17.8s; no decor"
+165_tut_block-to-broken-chords-3-steps.mp4,2026-12-28T08:45Z,PASS,4,5,4,"-14.8LUFS TP-2.6 hb0.0% c359Hz 24.8s st0.05s; 3-step block to broken, Am F C G; Am first ok; no decor"
+166_tut_name-the-chord-bb-loop.mp4,2026-12-28T08:45Z,PASS,4,5,4,"-15.2LUFS TP-3.4 hb0.0% c352Hz 20.3s st0.05s; interactive name-the-chord, Bb first ok; new angle; no decor"

@@ -114,3 +114,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-28,PUBLISHER,00:10,1,6,0,"81 posted; upload->draft->publish->sleep100->1 status check completed (attempts 1)"
 2026-12-28,ANALYST,05:25,2,2,0,"blind run; no search; briefs 92-93"
 2026-12-28,PRODUCER,06:10,4,9,0,"briefs 92,93,88,89 -> 163-166; 24-35 s render each (~2 min total incl 4 songs written); 0 FAIL open; buffer 78"
+2026-12-28,REVIEWER,08:50,15,6,1,"15 PASS; measure xargs -P4 + 4 montages; due-12 measure-only 0 flags; 1 own wrong HOLD row (90 already posted) removed; verify posted before holding"
