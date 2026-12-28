@@ -572,3 +572,4 @@ Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-f
 **Research:** Instagram now shows a Reels retention chart and 3-second skip rate (metricool.com/instagram-reel-analytics, websitebuilderexpert.com retention chart): read only from search titles/snippets, not verified. Experiment (Analyst, applied to briefs): reuse the structure of the 3 proven winners in half of the briefs; read skip rate after 5 Jan.
 **Experiments next week:** Analyst winner-structure briefs; Producer idle renders 88-91; Reviewer measure-only recheck; Publisher none (measure); Watcher slot_check first.
 **Blocked:** analytics blind until 5 Jan, then one 5-credit my_post_analytics.
+2026-12-28 blind, posted 81 (Mary had a little lamb), briefs 92-93, no timing change, no search.

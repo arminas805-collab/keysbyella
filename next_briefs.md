@@ -703,3 +703,19 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 brie
 - Hook: "one chord here is wrong"
 - Caption: "find the wrong chord, then fix it. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok
+
+## 2026-12-28 (daily run)
+Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 briefs. Evergreen, plain theme, no decor. NEW song/technique only (variety rule, Arminas 12-27).
+
+### Brief 92 (priority 1, winner structure: famous melody in 3 steps): Greensleeves-style waltz is done (32), so: "Amazing Grace" (public domain) right hand in 3 steps
+- Format: steps: first 4 notes of the melody (pentatonic), then the full first phrase, then left-hand root + fifth under it; G major, 3/4; 22-26 s; labelled "step 1/2/3" like the Fur Elise 3-steps winner
+- Hook: "amazing grace in 3 steps"
+- Caption: "one phrase, three steps. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #pianosongs
+
+### Brief 93 (priority 2, today's experiment): NEW technique, left-hand walking bass (not another progression)
+- Hypothesis: a new technique (walking bass under a static C chord, 4 notes per bar) gives audible novelty vs the loop-heavy queue and lifts watched % / saves. Compare with the median after 5 Jan; also answers the "too repetitive" note.
+- Format: pass 1 plain root bass, pass 2 walking bass (C E G A), swing eighths feel; C major, 12-bar-blues-free; ~20 s; end text yellow lowercase "now walk it"
+- Hook: "make your left hand walk"
+- Caption: "root note vs walking bass. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #jazzpiano #pianotok

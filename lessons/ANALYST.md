@@ -19,5 +19,6 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 Hypothesis: with no data, briefs that copy the only proven winners (Fur Elise 3 steps 2,348 views, Pachelbel chords 1,885, 4 chords 1,608) beat novelty briefs. Change: 1 of the 2 daily briefs reuses a winner's structure (3 labelled steps on a famous tune or the canon/4-chord loop in a new key), the other stays free. Measure: after 5 Jan, views of those reels vs median. Source: own last-known data (12-10).
 
 ## Run notes (dated, short)
+- 2026-12-28: ~2 min, briefs 92-93 (new song + new technique). Next run: briefs 94-95, different songs/techniques (e.g. rhythm pattern, pedal technique, left-hand ostinato).
 - 2026-12-27: ~2 min, briefs 90-91, cap held. Next run: same, one winner-structure brief.
 - 2026-12-26: ~2 min; year hooks land late Jan, brief evergreen only.
