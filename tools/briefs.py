@@ -351,6 +351,69 @@ def swap_hands():
                       [("chords left, melody right", mel, ch_lo, 100), ("now swap hands", ch_hi, mel_lo, 100)], 4, tail=0.8))
 
 
+
+# ---- 2026-12-28 PRODUCER: briefs 92, 93, 88, 89 (files 163-166) ----
+def _bar_pedal(s, pickup, bar):
+    """pedal changes on bar lines for sections that start with a pickup of `pickup` beats."""
+    ped = []
+    for (a, b, _c) in s['caps']:
+        spb = 60.0 / s['bpm']; t = a + pickup * spb
+        while t + 0.2 < b:
+            ped.append((t + 0.03, min(b, t + bar * spb) - 0.03)); t += bar * spb
+    s['pedal'] = ped
+    return s
+
+
+@song
+def amazing_grace_steps():
+    four = "D4:1 G4:2 B4:.5 G4:.5 B4:3"
+    ph = "D4:1 G4:2 B4:.5 G4:.5 B4:2 A4:1 G4:2 E4:1 D4:3"
+    lh = "R:1 G2+D3:3 G2+D3:3 C3+G3:3 G2+D3:3"
+    s = make("Amazing Grace", "amazing grace\nin 3 steps", "3 steps \u00b7 g major \u00b7 3/4",
+             [("1. the first 4 notes", four, '', 96), ("2. the full phrase", ph, '', 96), ("3. add the left hand", ph, lh, 96)], 3, tail=1.2, pedal=False)
+    return plain(_bar_pedal(s, 1, 3))
+
+
+@song
+def walking_bass():
+    import chords
+    comp = "E4+G4+C5:1.5 E4+G4+C5:.5 R:.5 E4+G4+C5:.5 E4+G4+C5:1"
+    root = "C2:1 C2:1 C2:1 C2:1"
+    walk = "C2:1 E2:1 G2:1 A2:1 G2:1 E2:1 D2:1 B1:1 C2:1 E2:1 G2:1 A2:1 G2:1 E2:1 D2:1 B1:1"
+    s = make("Walking Bass", "make your left hand\nwalk", "root note, then walking \u00b7 c major",
+             [("1. just the root", comp + " " + comp, root + " " + root, 100),
+              ("2. now walk it", " ".join([comp] * 4), walk, 100),
+              ("3. land on the root", "E4+G4+C5:4", "C2+C3:4", 100)], 4, tail=1.0, pedal=False)
+    s['pedal'] = []
+    return plain(chords.swing(s))
+
+
+@song
+def block_to_broken():
+    blk = "A3+C4+E4:4 A3+C4+F4:4 G3+C4+E4:4 G3+B3+D4:4"
+    spl = "A3:2 C4+E4:2 F3:2 A3+C4:2 C4:2 G3+E4:2 G3:2 B3+D4:2"
+    brk = "A3 C4 E4 A4 E4 C4 E4 C4 F3 A3 C4 F4 C4 A3 C4 A3 C4 E4 G4 C5 G4 E4 G4 E4 G3 B3 D4 G4 D4 B3 D4 B3"
+    bass = "A2:4 F2:4 C3:4 G2:4"
+    brk = " ".join(f"{n}:.5" for n in brk.split())
+    return plain(make("Block to Broken", "block chords to\nbroken chords in 3 steps", "3 steps \u00b7 am \u00b7 f \u00b7 c \u00b7 g",
+                      [("1. block chords", blk, bass, 120), ("2. low, then high", spl, bass, 120), ("3. broken chords", brk, bass, 120)], 4, tail=0.8))
+
+
+@song
+def name_that_chord():
+    blk = "Bb3+D4+F4:4 A3+C4+F4:4 G3+Bb3+D4:4 G3+Bb3+Eb4:4"
+    arp = " ".join(f"{n}:.5" for n in ("Bb3 D4 F4 Bb4 F4 D4 F4 D4 A3 C4 F4 A4 F4 C4 F4 C4 "
+                                      "G3 Bb3 D4 G4 D4 Bb3 D4 Bb3 G3 Bb3 Eb4 G4 Eb4 Bb3 Eb4 Bb3").split())
+    bass = "Bb1:4 F2:4 G2:4 Eb2:4"
+    s = make("Name That Chord", "4 chords.\ncan you name them", "2 loops \u00b7 bb major",
+             [("loop 1", blk, bass, 112), ("loop 2", arp, bass, 112), ("end", "Bb3+D4+F4+Bb4:4", "Bb1+Bb2:4", 112)], 4, tail=1.0)
+    t0 = s['caps'][0][0]; spb = 60.0 / 112; names = ["Bb", "F", "Gm", "Eb"]
+    caps = [(t0 + (k + 4 * l) * 4 * spb, t0 + (k + 1 + 4 * l) * 4 * spb, names[k] if l == 0 else "?") for l in range(2) for k in range(4)]
+    caps.append((t0 + 32 * spb, s['caps'][2][1], "now name them yourself"))
+    s['caps'] = caps
+    return plain(s)
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -452,6 +515,18 @@ ENTRIES += [
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
     (162, 'swap_hands', '162_tut_swap-hands-halfway.mp4', "same loop, hands swapped. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #pianopractice #pianotok"),
+]
+
+
+ENTRIES += [
+    (163, 'amazing_grace_steps', '163_tut_amazing-grace-3-steps.mp4', "one phrase, three steps. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #pianosongs"),
+    (164, 'walking_bass', '164_tut_walking-bass-left-hand.mp4', "root note vs walking bass. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #jazzpiano #pianotok"),
+    (165, 'block_to_broken', '165_tut_block-to-broken-chords-3-steps.mp4', "block, split, broken. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
+    (166, 'name_that_chord', '166_tut_name-the-chord-bb-loop.mp4', "name the chords as you play. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianotheory #pianotok"),
 ]
 
 
