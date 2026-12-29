@@ -18,6 +18,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 Hypothesis: rendering 2 briefs per idle run (88-91, 2 runs) costs <=6 min per run and gives the first reels with a one-line payoff in the first 3 s (briefs 88-91) so they can be compared after 5 Jan. Change: render briefs 88-91 in 2 idle runs. Measure: minutes per finished reel (target <=3, now 1.9 incl. replains), Reviewer FAIL rate (target 0).
 
 ## Run notes (dated, short)
+- 2026-12-29: 4 briefs (94-97) -> 167-170 in ~7 min. Length trap: make() sections play back to back, so 3 sections x 16 beats at 100 bpm gave 34 s; check `x['duration']` via library.LIB[name]() BEFORE rendering (cap 22 s; use bpm 120+ and 2 sections). Try: briefs now all rendered; next run render new Analyst briefs only.
 - 2026-12-28: 4 briefs (92,93,88,89) -> 163-166 in ~9 min total (writing songs ~6 min, render 2 min, 24-35 s each). New songs: add a @song in briefs.py before `ENTRIES = [`-marker and an ENTRIES block at the end; per-chord labels = overwrite s['caps'] after make(); pickup bars need custom pedal (briefs._bar_pedal). Try: briefs 90,91 next idle run, then check new briefs.
 - 2026-12-27: 105 fixed ~3 min; buffer 77, 0 new reels. Try: render briefs 88-89 next run.
 - 2026-12-25: 14 items in ~38 min (12 replains ~65 s each); 83 needed a 2nd gain pass. Done now; do not repeat.

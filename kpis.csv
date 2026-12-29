@@ -120,3 +120,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-28,PUBLISHER,17:14,1,9,1,publish_reel missing at first; used draft path after reading lessons late (read lessons FIRST)
 2026-12-29,PUBLISHER,00:07,1,8,0,"83 posted; upload->draft->publish->sleep100->1 status check completed (attempts 1); lost 1 step loading wrong tool names first"
 2026-12-29,ANALYST,05:25,2,9,0,"data run: daily claim +20 cr, 2 paid calls (10 cr); length finding; briefs 94-97; no timing change"
+2026-12-29,PRODUCER,06:10,4,7,0,"briefs 94-97 -> 167-170; 17-31 s render each; 0 FAIL open; buffer 80; one song re-cut for length (saints 34.6->18 s)"

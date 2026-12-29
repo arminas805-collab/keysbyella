@@ -414,6 +414,50 @@ def name_that_chord():
     return plain(s)
 
 
+
+# ---- 2026-12-29 PRODUCER: briefs 94-97 (files 167-170) ----
+@song
+def saints_4notes():
+    four = "C4:1 E4:1 F4:1 G4:3"
+    full = "C4:1 E4:1 F4:1 G4:3 C4:1 E4:1 F4:1 G4:3 C4:1 E4:1 F4:1 G4:1 E4:1 C4:1 E4:1 D4:3"
+    lh = "C3+G3:4 C3+G3:4 C3+G3:4 G2+D3:4"
+    return plain(make("Saints 4 Notes", "4 notes.\nthat's the whole song", "c major \u00b7 when the saints go marching in",
+                      [("the 4 notes", four + " " + four, '', 120), ("now the whole phrase", full, lh, 120)], 4, tail=1.0))
+
+
+@song
+def one_left_two_songs():
+    lh = "C2+G2:4 F2+C3:4 C2+G2:4 G2+D3:4"
+    tw = "C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2"
+    od = "E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2"
+    return plain(make("One Left Hand", "one left hand,\ntwo songs", "c \u00b7 f \u00b7 c \u00b7 g",
+                      [("twinkle twinkle", tw, lh, 120), ("ode to joy, same left hand", od, lh, 120)], 4, tail=1.2))
+
+
+@song
+def maj7_upgrade():
+    import chords
+    def comp(c): return f"{c}:1.5 {c}:.5 R:.5 {c}:.5 {c}:1"
+    pl = ["C4+E4+G4", "A3+C4+E4", "F3+A3+C4", "G3+B3+D4"]
+    jz = ["C4+E4+G4+B4", "A3+C4+E4+G4", "F3+A3+C4+E4", "G3+B3+D4+F4"]
+    bs = ["C2:4", "A1:4", "F1:4", "G1:4"]
+    lh = " ".join(bs)
+    s = make("Maj7 Upgrade", "add one note\nto every chord", "c \u00b7 am \u00b7 f \u00b7 g",
+             [("plain chords", " ".join(comp(c) for c in pl), lh, 100), ("add one note to each", " ".join(comp(c) for c in jz), lh, 100)], 4, tail=1.0, pedal=False)
+    s['pedal'] = []
+    return plain(chords.swing(s))
+
+
+@song
+def dreamy_14s():
+    ch = ["A3+C#4+F#4", "A3+C#4+E4", "B3+D4+F#4", "C#4+E4+G4"]
+    bs = ["D2+D3", "F#2+F#3", "G2+G3", "A2+A3"]
+    rh = " ".join(c + ":4" for c in ch)
+    lh = " ".join(b + ":4" for b in bs)
+    return plain(make("Dreamy 14s", "the dreamy loop\nin 14 seconds", "d \u00b7 f#m7 \u00b7 g \u00b7 a7",
+                      [("dmaj7 \u00b7 f#m7 \u00b7 gmaj7 \u00b7 a7", rh, lh, 84), ("again?", "A3+C#4+F#4:2", "D2+D3:2", 84)], 4, tail=0.9))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -527,6 +571,18 @@ ENTRIES += [
      "#pianochords #learnpiano #pianotutorial #easypiano #pianotok"),
     (166, 'name_that_chord', '166_tut_name-the-chord-bb-loop.mp4', "name the chords as you play. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #pianotheory #pianotok"),
+]
+
+
+ENTRIES += [
+    (167, 'saints_4notes', '167_tut_saints-first-4-notes.mp4', "4 notes, then the whole phrase. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #pianosongs"),
+    (168, 'one_left_two_songs', '168_tut_one-left-hand-two-songs.mp4', "learn the left hand once, play two songs. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano"),
+    (169, 'maj7_upgrade', '169_tut_add-one-note-jazz-upgrade.mp4', "plain chords, then the jazz upgrade. save this and try it tonight \U0001F3B9 ",
+     "#jazzpiano #pianochords #learnpiano #pianotutorial #pianotok"),
+    (170, 'dreamy_14s', '170_tut_dreamy-loop-in-14-seconds.mp4', "the whole loop, one pass. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #dreamypiano #learnpiano #pianotutorial #pianotok"),
 ]
 
 
