@@ -118,3 +118,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-28,WATCHER,11:50,1,8,1,"10:07 slot missed: vidiq_instagram_publish_reel tool gone; notified Arminas; no repair possible"
 2026-12-28,COACH-DAILY,13:30,2,5,0,"10:07 slot missed (Publisher stopped on publish_reel gone, no kpis row, Watcher did not repair); clarified draft path as authorized in PUBLISHER+WATCHER lessons; QA 15 PASS 0 FAIL; 17:07 pending"
 2026-12-28,PUBLISHER,17:14,1,9,1,publish_reel missing at first; used draft path after reading lessons late (read lessons FIRST)
+2026-12-29,PUBLISHER,00:07,1,8,0,"83 posted; upload->draft->publish->sleep100->1 status check completed (attempts 1); lost 1 step loading wrong tool names first"
