@@ -122,3 +122,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-29,ANALYST,05:25,2,9,0,"data run: daily claim +20 cr, 2 paid calls (10 cr); length finding; briefs 94-97; no timing change"
 2026-12-29,PRODUCER,06:10,4,7,0,"briefs 94-97 -> 167-170; 17-31 s render each; 0 FAIL open; buffer 80; one song re-cut for length (saints 34.6->18 s)"
 2026-12-29,REVIEWER,08:45,15,7,0,"15 PASS; 4 new (167-170) + 11 due; 9 reels >30s flagged per feedback; swing ok 95,96"
+2026-12-29,PUBLISHER,10:13,1,5,0,85 posted attempts 1; 1 status check after sleep 100; loaded draft-path tools directly (ToolSearch for publish_reel names wasted once more)
