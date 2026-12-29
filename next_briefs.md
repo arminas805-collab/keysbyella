@@ -719,3 +719,31 @@ Basis: blind (vidIQ 0 credits, Windsor TikTok only, no search). Capped at 2 brie
 - Hook: "make your left hand walk"
 - Caption: "root note vs walking bass. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #jazzpiano #pianotok
+
+## 2026-12-29 (daily run)
+Basis: real data (12-29). Winners: short (19-21 s) and "two things in one reel" / 4-note / left-hand structures. **Hard rule for all briefs: final file 14-22 s (check ffprobe), one pass or two short loops, no 40 s loops.** Evergreen, plain theme, no decor, new song/technique only.
+
+### Brief 94 (priority 1, winner structure "4 notes on repeat" = 135, 1,261 views): When the Saints Go Marching In (public domain), first 4 notes
+- Format: 4 notes C E F G shown, repeated, then the full first phrase; C major; 16-20 s
+- Hook: "4 notes. that's the whole song"
+- Caption: "4 notes, then the whole phrase. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #pianosongs
+
+### Brief 95 (priority 1, winner structure "get two songs" = 129, 1,311 views): one left hand, two songs
+- Format: left hand C F G C pattern, right hand plays Twinkle Twinkle then Ode to Joy over it; C major; 18-22 s
+- Hook: "one left hand, two songs"
+- Caption: "learn the left hand once, play two songs. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano
+
+### Brief 96 (priority 2, winner family jazz chord trick, 75 = 1,192 views): maj7 upgrade technique
+- Format: C Am F G plain, then the same loop with maj7/m7 voicings (Cmaj7 Am7 Fmaj7 G7), swing feel; C major; 18-22 s
+- Hook: "add one note to every chord"
+- Caption: "plain chords, then the jazz upgrade. save this and try it tonight 🎹"
+- Hashtags: #jazzpiano #pianochords #learnpiano #pianotutorial #pianotok
+
+### Brief 97 (priority 2, today's experiment): length test
+- Hypothesis: a single-pass 14 s version of a proven loop has higher watched % and views than the same family at 20 s. Measure after 5 Jan vs 74/78 (Dm/D loops).
+- Format: dreamy loop (Dmaj7 F#m7 Gmaj7 A7) played once, no repeat, no outro hold; D major; 13-15 s; end text yellow lowercase "again?"
+- Hook: "the dreamy loop in 14 seconds"
+- Caption: "the whole loop, one pass. save this and try it tonight 🎹"
+- Hashtags: #pianochords #dreamypiano #learnpiano #pianotutorial #pianotok

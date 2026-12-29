@@ -3,9 +3,12 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
 ## Standing improvements (the COACH promotes proven items here)
+- CREDITS (12-29): FIRST call vidiq_daily_credits_claim (free, +20/day, resets 00:00 UTC), then vidiq_balance. >=10 -> the two paid calls (10 cr/day cap). So analytics is NOT blind: ignore "blind until 5 Jan" text. Saved JSON: use tool-results path with jq/python; reels have views, saves, shares, skipRate, durationSeconds, avgWatchedPct.
+- LENGTH (12-29): <=30 s reels median 1,258 vs 353 (n=5 vs 23). Every brief must demand 14-22 s measured by ffprobe. Re-test after 5 Jan with more short reels.
+- SLOTS (12-29): A 885, C 472, B 240 (n=9-10) but reversed vs 12-10; do not move a slot until the ranking holds 2 weeks or reels are length-matched.
 - FEEDBACK (12-27, Arminas): read feedback.md every run. Turn each new line into a lesson + brief. Comments: on the first credit day (5 Jan) and then weekly (Mon) call vidiq_instagram_comment_list (5 cr) on the 3 newest reels with most reach (15 cr/week; budget 150/month: 5 analytics + 60 comments + reserve); append quotes to feedback.md. Until then only Arminas' pasted comments exist: say so, don't invent.
 - REPETITION (12-27, Arminas): queue mix is pop-loop 5, canon 5, 50s 4, rock 4, blues 4 ... (`python3 tools/pick_next.py`). New briefs must be a NEW song or NEW technique (swing comping, walking bass, left-hand ostinato, rhythm patterns, famous melody in 3 steps), never a new key of an existing progression, until the queue family mix has no family above 3.
-- Blind runs (credits 0 until 2027-01-05 renewal): balance check + Windsor connector check only, no web search (12-18..12-27 searches were generic), reuse the last-known block. Cap 2 briefs/run, keep >=10 unrendered briefs ahead of Producer (held 7 runs, ~2 min each: proven).
+- Blind runs (only if the daily claim fails and balance <10): balance check + Windsor connector check only, no web search (12-18..12-27 searches were generic), reuse the last-known block. Cap 2 briefs/run, keep >=10 unrendered briefs ahead of Producer (held 7 runs, ~2 min each: proven).
 - Blind runs: append ONE line to analytics.md ("12-28 blind, posted X, briefs N-M"), not the full repeated block (analytics.md is 566 lines, mostly copies).
 - Timing of a briefed or dated reel: `python3 tools/queue_count.py --project <numbers>`.
 - Brief evergreen only: new briefs land late January; year-specific hooks are done (all 15 NY/2027 reels post by ~01-10).
@@ -19,6 +22,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 Hypothesis: with no data, briefs that copy the only proven winners (Fur Elise 3 steps 2,348 views, Pachelbel chords 1,885, 4 chords 1,608) beat novelty briefs. Change: 1 of the 2 daily briefs reuses a winner's structure (3 labelled steps on a famous tune or the canon/4-chord loop in a new key), the other stays free. Measure: after 5 Jan, views of those reels vs median. Source: own last-known data (12-10).
 
 ## Run notes (dated, short)
+- 2026-12-29: ~9 min with data. Slowed: python one-offs for slot/length stats. Next run: save them as tools/analyst_stats.py (read newest tool-results JSON path as arg).
 - 2026-12-28: ~2 min, briefs 92-93 (new song + new technique). Next run: briefs 94-95, different songs/techniques (e.g. rhythm pattern, pedal technique, left-hand ostinato).
 - 2026-12-27: ~2 min, briefs 90-91, cap held. Next run: same, one winner-structure brief.
 - 2026-12-26: ~2 min; year hooks land late Jan, brief evergreen only.

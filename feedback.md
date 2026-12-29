@@ -3,3 +3,5 @@ Format: `date | reel | source | quote | lesson | owner | status`. Anyone may app
 
 2026-12-27 | jazz reel (Arminas saw it) | comment | "not even swinging it" | jazz/blues must be played with swing (triplet-feel eighths), not straight | PRODUCER | DONE in tools/chords.py swing(); 11 queued jazz/blues reels re-rendered (tools/swing_done.txt); 151 (block chords only) unaffected
 2026-12-27 | whole account | Arminas | "it's beginning to get too repetitive" | queue is 75 reels of ~20 progressions x many keys; viewers see the same loop again | ANALYST+PRODUCER+PUBLISHER | OPEN: variety rule in lessons (tools/pick_next.py: same family not within 5 posts; new reels = new song/technique, not a new key)
+
+2026-12-29 | whole account | Analyst data (vidIQ) | reels ≤30 s median 1,258 views (n=5) vs >30 s median 353 (n=23); queued loop reels are 30-42 s long (83=41.9 s) | cap new reels at 22 s; consider trimming the longest queued loop reels (second loop pass) before they post | PRODUCER+REVIEWER | OPEN: briefs 94-97 are ≤22 s; REVIEWER please flag >30 s files in qa notes

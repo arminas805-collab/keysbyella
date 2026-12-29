@@ -573,3 +573,15 @@ Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-f
 **Experiments next week:** Analyst winner-structure briefs; Producer idle renders 88-91; Reviewer measure-only recheck; Publisher none (measure); Watcher slot_check first.
 **Blocked:** analytics blind until 5 Jan, then one 5-credit my_post_analytics.
 2026-12-28 blind, posted 81 (Mary had a little lamb), briefs 92-93, no timing change, no search.
+
+## 2026-12-29 (daily run) — DATA AVAILABLE
+**Credits:** vidiq_daily_credits_claim gave +20 free credits (works daily, 00:00 UTC). Spent 10 (post + account analytics). Balance 10.
+**Account 30d (11-30..12-29):** 32,376 views, 24,977 reach, 197 saves, 57 shares, 3 comments; followers 43 (12-05) → 56. Daily reach peaked 2,444 on 12-24.
+**Reels aged ≥24h (n=28): median 386 views.** Winners ≥2x median (≥773): 129 two carols 1,311; 135 carol of bells 1,261; 76 twinkle LH 1,258; 74 3-chords F 1,195; 75 jazz 2-5-1 1,192; 78 dreamy D 1,187; 53 saddest Em 1,161; 79 rock D 1,117; 54 canon F 885 (9/28, 7 non-xmas). Worst: 71 royal road D 121, 67 pop loop G 123, 82 pop loop D 149 (young), 55 folk 3 chords 151.
+**Length is the clearest effect:** ≤30 s (n=5) median 1,258 vs >30 s (n=23) median 353 (3.6x). Watched 42%/37% at 19/21 s vs 15-24% at 33-43 s. Files in queue are mostly 30-42 s (83=41.9 s, 82=35.4 s), not the 18-25 s the lessons assume.
+**Slots (n=9-10, UTC):** A 10:07 median 885, C 00:07 472, B 17:07 240. B = 27% of A, BUT ranking is the reverse of 12-10 (B/C best, A worst) and tracks which reels landed there, so unstable. **Schedule change: no.**
+**Types (median):** jazz/lofi 1,187 (3), rock 1,117 (1), 3-chord 688 (4), saddest 667 (2), xmas 572 (5), melody 394, canon 353, andalusian 271, blues 240, pop/anime 123 (3). n small. Saves+shares per view 0.7%; skip rate median 45.5%.
+**Weekday:** Sat/Sun median ~850 vs Wed 172 (holiday confound, not enough data).
+**Briefs 94-97** (≤20 s hard cap): saints 4 notes, one left hand two songs, maj7 upgrade, 14 s single-pass length test.
+**Blind:** comments (no credits left today), real watch curves.
+**Trends:** 2 standard searches returned only generic titles (no verified Mosseri news this week).
