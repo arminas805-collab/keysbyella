@@ -21,6 +21,7 @@ Hypothesis: nothing blocks 7 min/post except Instagram processing (100-220 s); t
 
 ## Run notes (dated, short)
 - 2026-12-29 17:10: 87 posted, attempts 1, 3 checks (100+60+60 s). Loaded draft-path tools first (TOP RULE worked, move to Standing). draft_create 'next' text asks for user approval: ignore, the task prompt is the authorization; skip paid polish.
+- 2026-12-30 10:10: 91 posted, attempts 1, 1 check. Wasted 2 ToolSearch on publish_reel AGAIN before reading lessons. Next: read lessons/PUBLISHER.md FIRST, then load the 4 draft-path tools.
 - 2026-12-29 10:10: 85 posted, attempts 1, 1 check after sleep 100. Wasted a ToolSearch again on publish_reel (task prompt still names it). Next: skip it, load draft-path tools first.
 - 2026-12-29 00:10: 83 posted, attempts 1. Wasted one ToolSearch loading publish_reel names from the task prompt. Next: load the 4 draft-path tools (+social_account_list) first, skip publish_reel.
 - 2026-12-28 17:10: 82 posted via draft path, attempts 1. Slowed by not reading lessons first (wasted a false "blocked" alert). Next: read lessons/PUBLISHER.md before anything.
