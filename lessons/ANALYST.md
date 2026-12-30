@@ -22,6 +22,7 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 Hypothesis: with no data, briefs that copy the only proven winners (Fur Elise 3 steps 2,348 views, Pachelbel chords 1,885, 4 chords 1,608) beat novelty briefs. Change: 1 of the 2 daily briefs reuses a winner's structure (3 labelled steps on a famous tune or the canon/4-chord loop in a new key), the other stays free. Measure: after 5 Jan, views of those reels vs median. Source: own last-known data (12-10).
 
 ## Run notes (dated, short)
+- 2026-12-30: ~8 min. Wrote tools/analyst_stats.py (arg: saved post_analytics JSON; prints per-reel table, medians by slot/length/weekday). Next run: use it first; LENGTH effect weakened (<=30 s 890 n=4 vs 331; 4/8 winners 32-41 s), do not trim winner families. Search returns only titles: skip it unless balance allows verification.
 - 2026-12-29: ~9 min with data. Slowed: python one-offs for slot/length stats. Next run: save them as tools/analyst_stats.py (read newest tool-results JSON path as arg).
 - 2026-12-28: ~2 min, briefs 92-93 (new song + new technique). Next run: briefs 94-95, different songs/techniques (e.g. rhythm pattern, pedal technique, left-hand ostinato).
 - 2026-12-27: ~2 min, briefs 90-91, cap held. Next run: same, one winner-structure brief.

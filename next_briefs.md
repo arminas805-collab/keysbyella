@@ -747,3 +747,31 @@ Basis: real data (12-29). Winners: short (19-21 s) and "two things in one reel" 
 - Hook: "the dreamy loop in 14 seconds"
 - Caption: "the whole loop, one pass. save this and try it tonight 🎹"
 - Hashtags: #pianochords #dreamypiano #learnpiano #pianotutorial #pianotok
+
+## 2026-12-30 (daily run)
+Basis: real data (12-30, n=27 reels aged >=24h, median 354 views). Winners (>=2x = 708): 135 4-notes (1,261), 76 twinkle LH (1,263), 74 folk 3 chords F (1,197), 75 jazz chord trick (1,194), 78 dreamy (1,188), 53 saddest Em (1,161), 79 rock D (1,123), 54 canon F (885). Length still helps but weaker: <=30 s median 890 (n=4) vs 331 (n=23); 3 of 7 winners were 34-41 s, so keep 14-22 s but do not trim queued winners' families. Plain theme, evergreen, new song/technique only, final file 14-22 s (ffprobe).
+
+### Brief 98 (priority 1, winner structure "4 notes / famous melody"): Brahms' Lullaby (public domain), first phrase
+- Format: 3/4; show the 4 opening notes, then the full first phrase, then a root-position left-hand under it; C major; 18-22 s
+- Hook: "the lullaby everyone knows. 4 notes first"
+- Caption: "4 notes, then the whole phrase. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #pianosongs
+
+### Brief 99 (priority 1, winner structure "one left hand, two songs" = 129/168): 2 chords, many songs
+- Format: only C and G chords (generic I-V), rocking left hand, right hand plays Hot Cross Buns then Row Row Row Your Boat on top; C major; 16-20 s
+- Hook: "2 chords. 2 songs"
+- Caption: "only C and G under both songs. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano
+
+### Brief 100 (priority 2, family jazz chord trick = 75): sus4 technique
+- Format: C F G C plain, then the same loop with sus4 on each chord (Csus4 to C, Fsus2 to F, Gsus4 to G), gentle swing; C major; 18-22 s
+- Hook: "make plain chords sound like a movie"
+- Caption: "plain, then sus. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok
+
+### Brief 101 (priority 2, today's experiment): pedal technique, new angle
+- Hypothesis: a before/after of sustain-pedal timing (pedal down after the chord, up on the change) lifts watched % vs plain loops; 4th technique reel in a row, compare vs median after 5 Jan.
+- Format: Am F C G block chords, pass 1 no pedal / pass 2 pedal on every change, yellow lowercase end text "hear the difference"; A minor; 16-20 s
+- Hook: "same chords. pedal or no pedal?"
+- Caption: "pedal down after the chord, up on the change. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotechnique #pianotok

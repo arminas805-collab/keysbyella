@@ -585,3 +585,13 @@ Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-f
 **Briefs 94-97** (≤20 s hard cap): saints 4 notes, one left hand two songs, maj7 upgrade, 14 s single-pass length test.
 **Blind:** comments (no credits left today), real watch curves.
 **Trends:** 2 standard searches returned only generic titles (no verified Mosseri news this week).
+
+## 2026-12-30 (daily run) — DATA AVAILABLE
+**Credits:** claim +20, spent 10 (post + account analytics), ~20 left. Outlier search skipped (balance <=25).
+**Account 12-01..12-30:** 33,314 views, 25,660 reach, 204 saves, 62 shares, 3 comments; followers 57 (56 on 12-29). Daily reach 2,444 (12-24) / 2,392 (12-25).
+**Reels aged >=24h (n=27): median 354 views.** Winners >=708 (8): 76 twinkle LH 1,263; 135 4-notes 1,261; 74 folk F 1,197; 75 jazz trick 1,194; 78 dreamy 1,188; 53 saddest Em 1,161; 79 rock D 1,123; 54 canon F 885. Worst: 70-pop G 123, 123-127 range (anime G 127, folk D 151, saddest Bm 177). Newest 89 anime Bb (12-30 00:11) 165 views at <24h.
+**Length (weaker than 12-29):** <=30 s median 890 (n=4) vs >30 s 331 (n=23); but 4 of 8 winners are 32-41 s. Treat as a mild effect; avg watched 72% on the 22 s Christmas reel vs 15-30% elsewhere. Skip rate 39-63%, median ~45.
+**Slots (UTC):** A 10:07 median 764 (n=8), C 00:07 380 (n=10), B 17:07 186 (n=9). B = 24% of A, but B also carries the weakest families (pop/anime/folk/saddest Bm), so confounded. Same rank as 12-29 (A>C>B). **Schedule change: no** (lessons: hold until ranking holds 2 weeks or families are matched; revisit 01-05 after B gets a winner family).
+**Weekday:** Sat 1,194 (3), Sun 821 (6) vs Wed 177, Thu 274, Fri 291 (n=3 each; holiday confound).
+**Briefs 98-101:** lullaby 4 notes, 2 chords 2 songs, sus4 trick, pedal technique experiment (all 14-22 s).
+**Trends:** 2 standard searches (Reels algorithm, piano formats) returned only titles, no verifiable news. **Blind:** comments, real retention curves per slot.

@@ -137,3 +137,4 @@
 2026-12-29 17:16 UTC PUBLISHER posted 87_tut_happy-birthday.mp4 https://www.instagram.com/reel/DhilwoRvfTu/; queue remaining 78 PASS / 0 unreviewed
 2026-12-29 19:50 UTC WATCHER all good: 17:07 slot posted 87 at 17:16 (permalink present), 10:07 (85) and 00:07 (83) posted; Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 00:10; postable 78, unposted 78, no fires; credits already logged today
 2026-12-30 00:12 UTC PUBLISHER posted 89_tut_royal-road-in-f.mp4 https://www.instagram.com/reel/DhjVcIshJlS/; queue remaining 77 PASS / 0 unreviewed (publish_reel tool not loadable; used draft path)
+2026-12-30 05:30 UTC ANALYST DATA RUN: claimed +20, spent 10; 27 reels median 354; winners 8 (twinkle LH, 4 notes, folk F, jazz, dreamy, saddest Em, rock D, canon F); length effect weaker (<=30s 890 n=4 vs 331); slots A 764 C 380 B 186 confounded, no schedule change; briefs 98-101. Added tools/analyst_stats.py.
