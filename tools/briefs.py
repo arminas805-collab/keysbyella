@@ -458,6 +458,63 @@ def dreamy_14s():
                       [("dmaj7 \u00b7 f#m7 \u00b7 gmaj7 \u00b7 a7", rh, lh, 84), ("again?", "A3+C#4+F#4:2", "D2+D3:2", 84)], 4, tail=0.9))
 
 
+
+# ---- 2026-12-30 PRODUCER: briefs 98-101 (files 171-174) ----
+@song
+def brahms_4notes():
+    four = "E4:.5 E4:.5 G4:3"
+    ph = ("E4:.5 E4:.5 G4:2 E4:.5 E4:.5 G4:2 E4:.5 G4:.5 C5:2 B4:.5 A4:.5 A4:3 G4:3")
+    lh = "R:1 C3:1 E3+G3:2 C3:1 E3+G3:2 F2:1 A2+C3:2 F2:1 A2+C3:2 C3:1 E3+G3:2"
+    s = make("Brahms Lullaby", "the lullaby everyone knows.\n4 notes first", "c major \u00b7 brahms' lullaby \u00b7 3/4",
+             [("the first 4 notes", four + " " + four, '', 112), ("the whole phrase", ph, '', 112), ("add the left hand", ph, lh, 112)], 3, tail=1.2, pedal=False)
+    return plain(_bar_pedal(s, 1, 3))
+
+
+@song
+def two_chords_two_songs():
+    lh1 = "C2+G2:4 C2+G2:4 C2+G2:2 G2+D3:2 C2+G2:4"
+    hcb = "E4:1 D4:1 C4:2 E4:1 D4:1 C4:2 C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5 E4:1 D4:1 C4:2"
+    lh2 = " ".join(["C2+G2:6"] * 6 + ["G2+D3:6", "C2+G2:6"])
+    row = ("C4:3 C4:3 C4:2 D4:1 E4:3 E4:2 D4:1 E4:2 F4:1 G4:6 "
+           "C5:1 C5:1 C5:1 G4:1 G4:1 G4:1 E4:1 E4:1 E4:1 C4:1 C4:1 C4:1 G4:2 F4:1 E4:2 D4:1 C4:6")
+    s = make("Two Chords", "2 chords.\n2 songs", "c \u00b7 g",
+             [("hot cross buns", hcb, lh1, 120), ("row row row your boat, same chords", row, lh2, 240)], 4, tail=1.2, pedal=False)
+    ped = []
+    for (a0, b0, _c), bar_s in zip(s['caps'], (2.0, 1.5)):
+        t = a0
+        while t + 0.2 < b0:
+            ped.append((t + 0.03, min(b0, t + bar_s) - 0.03)); t += bar_s
+    s['pedal'] = ped
+    return plain(s)
+
+
+@song
+def sus_movie():
+    import chords
+    def comp(a, b): return f"{a}:1.5 {a}:.5 R:.5 {b}:.5 {b}:1"
+    C, F, G = "C4+E4+G4", "F3+A3+C4", "G3+B3+D4"
+    Cs, Fs, Gs = "C4+F4+G4", "F3+G3+C4", "G3+C4+D4"
+    bs = "C2:4 F2:4 G2:4 C2:4"
+    plainc = " ".join(comp(c, c) for c in (C, F, G, C))
+    susc = " ".join(comp(a, b) for a, b in ((Cs, C), (Fs, F), (Gs, G), (Cs, C)))
+    s = make("Sus Movie", "make plain chords\nsound like a movie", "c \u00b7 f \u00b7 g \u00b7 c",
+             [("plain chords", plainc, bs, 100), ("sus, then resolve", susc, bs, 100)], 4, tail=1.0, pedal=False)
+    s['pedal'] = []
+    return plain(chords.swing(s))
+
+
+@song
+def pedal_ab():
+    ch = ["A3+C4+E4", "A3+C4+F4", "G3+C4+E4", "G3+B3+D4"]
+    bs = ["A2", "F2", "C3", "G2"]
+    rh = " ".join(c + ":3 R:1" for c in ch)
+    lh = " ".join(b + ":3 R:1" for b in bs)
+    s = make("Pedal AB", "same chords.\npedal or no pedal?", "am \u00b7 f \u00b7 c \u00b7 g",
+             [("no pedal", rh, lh, 100), ("pedal down after the chord", rh, lh, 100), ("hear the difference", "A3+C4+E4+A4:4", "A2+A3:4", 100)], 4, tail=1.0, pedal=False)
+    spb = 60.0 / 100; a, b, _ = s['caps'][1]
+    s['pedal'] = [(a + k * 4 * spb + 0.12, a + (k + 1) * 4 * spb - 0.03) for k in range(4)] + [(s['caps'][2][0] + 0.1, s['caps'][2][1])]
+    return plain(s)
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -583,6 +640,18 @@ ENTRIES += [
      "#jazzpiano #pianochords #learnpiano #pianotutorial #pianotok"),
     (170, 'dreamy_14s', '170_tut_dreamy-loop-in-14-seconds.mp4', "the whole loop, one pass. save this and try it tonight \U0001F3B9 ",
      "#pianochords #dreamypiano #learnpiano #pianotutorial #pianotok"),
+]
+
+
+ENTRIES += [
+    (171, 'brahms_4notes', '171_tut_brahms-lullaby-4-notes.mp4', "4 notes, then the whole lullaby. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #pianosongs"),
+    (172, 'two_chords_two_songs', '172_tut_2-chords-2-songs.mp4', "only c and g under both songs. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano"),
+    (173, 'sus_movie', '173_tut_sus-chords-movie-sound.mp4', "plain, then sus. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianotheory #pianotok"),
+    (174, 'pedal_ab', '174_tut_pedal-or-no-pedal.mp4', "pedal down after the chord, up on the change. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianotechnique #pianotok"),
 ]
 
 
