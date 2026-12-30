@@ -21,6 +21,7 @@ Latest rows: 114 reels, 114 PASS, 0 FAIL/HOLD in qa.csv; graphics = 5 on 101/114
 Hypothesis: for recheck-only reels (already PASSed, no change since) a measure-only pass (no montage) catches the same defects and saves ~2 min/run. Change: montage only for reels without a PASS row or edited since; measure: minutes/reel (now 0.45) and any defect found later by Watcher/humans (target 0).
 
 ## Run notes (dated, short)
+- 2026-12-30: 15 reels ~6 min, 1 FAIL (172 subtitle overflow, only visible in montage frame 4). Mistake: my python rewrite dropped old qa rows (restored via git checkout): ALWAYS append-only to qa.csv. Try next run: check subtitle width automatically in qa_measure (text bbox vs 1080).
 - 2026-12-29: 15 reels ~7 min, all PASS. Added >30 s flag to notes (feedback). Try next run: add a length column to qa_measure output flags (dur>30) so it is automatic.
 - 2026-12-28: 15 reels ~6 min, all PASS; measure-only recheck of 12 due reels clean (experiment ok so far). Mistake: nearly HOLDed 90 without checking posted.csv; try next run: build the due list from tools/queue_count.py output, not by hand.
 - 2026-12-27: 13 reels ~6 min, all PASS, 105 fix verified.

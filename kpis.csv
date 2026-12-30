@@ -129,3 +129,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-30,PUBLISHER,00:12,1,6,1,publish_reel tool absent from ToolSearch; used draft_create+publish path
 2026-12-30,ANALYST,05:23,4,8,0,"data run: claim+2 paid calls; tools/analyst_stats.py written; briefs 98-101; no timing change"
 2026-12-30,PRODUCER,06:10,4,10,1,"briefs 98-101 -> 171-174; 25-31 s render each; 0 FAIL open; buffer 81; 1 syntax slip from sed (fixed)"
+2026-12-30,REVIEWER,08:55,15,7,1,"14 PASS 1 FAIL (172 subtitle overflow); qa.csv rewrite slip fixed by checkout, append-only now"
