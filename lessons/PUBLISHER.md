@@ -22,6 +22,7 @@ REMINDER: always append the kpis row and a run note, even when the run fails or 
 Hypothesis: nothing blocks 7 min/post except Instagram processing (100-220 s); the tool work itself is ~3 min. Change: none to the path; record 'minutes start->PUBLISHED' and 'waits' in kpis notes. Measure: median minutes (now 7.2). Result goes to Coach.
 
 ## Run notes (dated, short)
+- 2026-12-30 17:10: 92 posted, attempts 2, 2 checks (100+60 s). Read lessons first, loaded draft tools (publish_reel not needed): worked, 0 wasted ToolSearch. Note: add social_account_list to the select line is unnecessary; account id is in AGENTS.md. Next: 93 is time-sensitive (2027), post by 12-31.
 - 2026-12-29 17:10: 87 posted, attempts 1, 3 checks (100+60+60 s). Loaded draft-path tools first (TOP RULE worked, move to Standing). draft_create 'next' text asks for user approval: ignore, the task prompt is the authorization; skip paid polish.
 - 2026-12-30 10:10: 91 posted, attempts 1, 1 check. Wasted 2 ToolSearch on publish_reel AGAIN before reading lessons. Next: read lessons/PUBLISHER.md FIRST, then load the 4 draft-path tools.
 - 2026-12-29 10:10: 85 posted, attempts 1, 1 check after sleep 100. Wasted a ToolSearch again on publish_reel (task prompt still names it). Next: skip it, load draft-path tools first.
