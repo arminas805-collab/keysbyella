@@ -136,3 +136,4 @@
 2026-12-29 COACH-DAILY Added tools/long_queue.py (33 unposted PASS reels >30 s, first 87,89,91,94-99): Producer lesson says trim earliest when idle. Publisher lesson top rule: ignore publish_reel in task prompt (wasted ToolSearch 12-29 00:07 and 10:07). All roles ran; posts 83,85; 0 QA FAIL.
 2026-12-29 17:16 UTC PUBLISHER posted 87_tut_happy-birthday.mp4 https://www.instagram.com/reel/DhilwoRvfTu/; queue remaining 78 PASS / 0 unreviewed
 2026-12-29 19:50 UTC WATCHER all good: 17:07 slot posted 87 at 17:16 (permalink present), 10:07 (85) and 00:07 (83) posted; Publisher/Producer/Reviewer/Analyst/Coach enabled, last runs SUCCEEDED, Publisher next 00:10; postable 78, unposted 78, no fires; credits already logged today
+2026-12-30 00:12 UTC PUBLISHER posted 89_tut_royal-road-in-f.mp4 https://www.instagram.com/reel/DhjVcIshJlS/; queue remaining 77 PASS / 0 unreviewed (publish_reel tool not loadable; used draft path)

@@ -126,3 +126,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-29,WATCHER,11:41,1,3,0,all good no repairs
 2026-12-29,COACH-DAILY,13:25,2,5,0,"all roles ran+logged through Watcher 11:41; posts 83,85 (17:07 pending); 0 QA FAIL; tools/long_queue.py (33 queued reels >30s); Publisher top rule (skip publish_reel search), Producer long-queue line"
 2026-12-29,PUBLISHER,17:10,1,8,0,87 posted attempts 1; 3 status checks (100+60+60s); draft path loaded first try
+2026-12-30,PUBLISHER,00:12,1,6,1,publish_reel tool absent from ToolSearch; used draft_create+publish path
