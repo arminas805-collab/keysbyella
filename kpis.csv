@@ -136,3 +136,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-30,PUBLISHER,17:10,1,6,1 (attempts 2; 2 status checks; 0 wasted ToolSearch),posted 92; used lessons select line first; 93 next (2027 hook, post by 31 Dec)
 2026-12-31,ANALYST,05:23,4,7,0,"data run: claim+2 paid calls; analyst_stats.py worked first try; briefs 102-105; no timing change"
 2026-12-31,PRODUCER,06:10,4,9,0,"172 fix + briefs 103,104 + au clair -> 175-177; ~25 s render each; buffer 82; 102/105 skipped (melody unverifiable)"
+2026-12-31,REVIEWER,08:55,15,7,0,"15 PASS; measure+montage as usual; flagged NY-hook expiry"
