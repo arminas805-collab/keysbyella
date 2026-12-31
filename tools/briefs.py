@@ -478,7 +478,7 @@ def two_chords_two_songs():
     row = ("C4:3 C4:3 C4:2 D4:1 E4:3 E4:2 D4:1 E4:2 F4:1 G4:6 "
            "C5:1 C5:1 C5:1 G4:1 G4:1 G4:1 E4:1 E4:1 E4:1 C4:1 C4:1 C4:1 G4:2 F4:1 E4:2 D4:1 C4:6")
     s = make("Two Chords", "2 chords.\n2 songs", "c \u00b7 g",
-             [("hot cross buns", hcb, lh1, 120), ("row row row your boat, same chords", row, lh2, 240)], 4, tail=1.2, pedal=False)
+             [("hot cross buns", hcb, lh1, 120), ("row your boat", row, lh2, 240)], 4, tail=1.2, pedal=False)
     ped = []
     for (a0, b0, _c), bar_s in zip(s['caps'], (2.0, 1.5)):
         t = a0
@@ -514,6 +514,36 @@ def pedal_ab():
     spb = 60.0 / 100; a, b, _ = s['caps'][1]
     s['pedal'] = [(a + k * 4 * spb + 0.12, a + (k + 1) * 4 * spb - 0.03) for k in range(4)] + [(s['caps'][2][0] + 0.1, s['caps'][2][1])]
     return plain(s)
+
+
+# ---- 2026-12-31 PRODUCER: briefs 103,104 + au clair (substitute for 102, melody verifiable) (files 175-177) ----
+@song
+def inversions_smooth():
+    root = " ".join(c + ":4" for c in ["C4+E4+G4", "G3+B3+D4", "A3+C4+E4", "F3+A3+C4"])
+    inv = " ".join(c + ":4" for c in ["C4+E4+G4", "B3+D4+G4", "C4+E4+A4", "C4+F4+A4"])
+    bs = "C2:4 G1:4 A1:4 F1:4"
+    return plain(make("Smooth Chords", "stop jumping\naround the piano", "c \u00b7 g \u00b7 am \u00b7 f",
+                      [("big jumps", root, bs, 120), ("inversions, no jumps", inv, bs, 120)], 4, tail=1.2))
+
+
+@song
+def alberti_3steps():
+    one = "C4+E4+G4:4 C4+E4+G4:4"
+    pat = " ".join(["C3:.5 G3:.5 E3:.5 G3:.5"] * 2)
+    lh3 = pat + " " + " ".join(["F2:.5 C3:.5 A2:.5 C3:.5"] * 2)
+    lh2 = pat * 1 + " " + pat + " " + pat
+    rh3 = "C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2"
+    return plain(make("Alberti Bass", "the left hand pattern\nbehind classical piano", "3 steps \u00b7 c major",
+                      [("1. one chord", one, "C2:8", 88), ("2. low high mid high", '', lh2, 88), ("3. add the melody", rh3, lh3, 88)], 4, tail=1.2))
+
+
+@song
+def au_clair_lh():
+    mel = "C4:1 C4:1 C4:1 D4:1 E4:2 D4:2 C4:1 E4:1 D4:1 D4:1 C4:4"
+    lh = "C3+G3:4 G2+D3:4 C3+G3:2 G2+D3:2 C3+G3:4"
+    return plain(make("Au Clair", "au clair de la lune\nwith a left hand", "c major \u00b7 french folk song",
+                      [("melody first", mel, '', 100), ("add the left hand", mel, lh, 100)], 4, tail=1.2))
+
 
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
@@ -652,6 +682,15 @@ ENTRIES += [
      "#pianochords #learnpiano #pianotutorial #pianotheory #pianotok"),
     (174, 'pedal_ab', '174_tut_pedal-or-no-pedal.mp4', "pedal down after the chord, up on the change. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #pianotechnique #pianotok"),
+]
+
+ENTRIES += [
+    (175, 'inversions_smooth', '175_tut_smooth-chord-changes-inversions.mp4', "same 4 chords, hand barely moves. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianotechnique #pianotok"),
+    (176, 'alberti_3steps', '176_tut_alberti-bass-3-steps.mp4', "3 steps, one pattern. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #classicalpiano #pianotechnique #pianotok"),
+    (177, 'au_clair_lh', '177_tut_au-clair-de-la-lune-left-hand.mp4', "melody first, then a simple left hand. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano"),
 ]
 
 
