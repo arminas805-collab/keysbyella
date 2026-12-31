@@ -137,3 +137,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-31,ANALYST,05:23,4,7,0,"data run: claim+2 paid calls; analyst_stats.py worked first try; briefs 102-105; no timing change"
 2026-12-31,PRODUCER,06:10,4,9,0,"172 fix + briefs 103,104 + au clair -> 175-177; ~25 s render each; buffer 82; 102/105 skipped (melody unverifiable)"
 2026-12-31,REVIEWER,08:55,15,7,0,"15 PASS; measure+montage as usual; flagged NY-hook expiry"
+2026-12-31,WATCHER,11:41,1,12,1,Publisher cron found once-daily; restore blocked; repair post 93
