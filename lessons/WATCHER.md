@@ -2,6 +2,8 @@
 Rules here override the task prompt wherever they conflict, except safety rules (no paid vidIQ calls in PUBLISHER, no copyrighted audio, one post per run, posted.csv is the truth).
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 
+- 12-31 COACH: check Publisher cron in list_triggers first (must be '7 0,10,17 * * *'); '7 17 * * *' at updated_at 12-30 19:43 cost 2 slots. update_trigger is blocked in auto mode: do not retry, PushNotification Arminas once with the exact cron to restore, then repair-post 1 reel. Commit with kpis row written even on repair runs.
+
 ## Standing improvements (the COACH promotes proven items here)
 - 12-28: a MISSING slot with the Publisher blocked by 'publish_reel gone' IS repairable: same vidIQ draft path as below (ToolSearch select video_upload, social_post_draft_create, social_post_publish, social_post_status; check posted.csv first, one post, >=3 h gap, PASS file via tools/pick_next.py), append posted.csv note 'published by WATCHER repair'. Not authorized: Windsor or any paid tool. Still message Arminas only if the repair fails.
 - 12-27: read the tail of feedback.md; if Arminas pasted a new comment/note with owner unclear or a role did not act within 2 days, say so in ops_log. After 5 Jan check the Analyst really pulled comments (feedback.md grows weekly).
