@@ -775,3 +775,31 @@ Basis: real data (12-30, n=27 reels aged >=24h, median 354 views). Winners (>=2x
 - Hook: "same chords. pedal or no pedal?"
 - Caption: "pedal down after the chord, up on the change. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianotechnique #pianotok
+
+## 2026-12-31 (daily run)
+Basis: real data (12-31, n=28 reels aged >=24h, median 343 views, winners >=685: twinkle LH 1,263; jazz trick 1,197; folk F 1,197; dreamy 1,189; saddest Em 1,161; rock D 1,123; canon F 885). All winners are 28-43 s, so length is NOT the driver (<=30 s n=2). Winners are 'plain 3-4 chord loop in a clear key' or 'famous tune + left hand'. Plain theme, evergreen (New Year done), new song/technique only, 16-22 s measured by ffprobe.
+
+### Brief 102 (priority 1, winner structure "tune + left hand" = 76 twinkle LH 1,263): Scarborough Fair (traditional, public domain) with a left hand
+- Format: right-hand melody first (first 2 lines, A dorian/A minor), then add left hand Am / G / Am (root + fifth, half notes); A minor; 18-22 s
+- Hook: "scarborough fair with a left hand"
+- Caption: "melody first, then a simple left hand. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano
+
+### Brief 103 (priority 1, new technique, family jazz trick/dreamy = chord upgrade): smooth chord changes with inversions
+- Format: C then G then Am then F in root position (big jumps), then the same loop with inversions (C, G/B, Am, F/A style, hand barely moves), block chords; C major; 18-22 s
+- Hook: "stop jumping around the piano"
+- Caption: "same 4 chords, hand barely moves. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotechnique #pianotok
+
+### Brief 104 (priority 2, new technique): Alberti bass in 3 steps
+- Format: step 1 one chord C, step 2 low-high-mid-high (C G E G pattern) left hand alone, step 3 add right hand Twinkle first line over it; labelled 1 2 3 in yellow lowercase; C major; 18-22 s
+- Hook: "the left hand pattern behind every classical piece"
+- Caption: "3 steps, one pattern. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #classicalpiano #pianotechnique #pianotok
+
+### Brief 105 (priority 2, today's experiment): Danny Boy / Londonderry Air first phrase, 4 notes first (4-notes structure = 1,261)
+- Hypothesis: the '4 notes first' structure works on a second famous slow tune, not only lullabies. Measure after 5 Jan vs 171 (Brahms) and the median.
+- Format: show the first 4 notes, then the first phrase (traditional tune, public domain), simple left-hand roots under it; key of C; 18-22 s; reviewer: verify melody against the known tune
+- Hook: "the saddest tune everyone knows. 4 notes first"
+- Caption: "4 notes, then the whole phrase. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #pianosongs

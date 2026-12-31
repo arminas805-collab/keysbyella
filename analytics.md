@@ -595,3 +595,13 @@ Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-f
 **Weekday:** Sat 1,194 (3), Sun 821 (6) vs Wed 177, Thu 274, Fri 291 (n=3 each; holiday confound).
 **Briefs 98-101:** lullaby 4 notes, 2 chords 2 songs, sus4 trick, pedal technique experiment (all 14-22 s).
 **Trends:** 2 standard searches (Reels algorithm, piano formats) returned only titles, no verifiable news. **Blind:** comments, real retention curves per slot.
+
+## 2026-12-31 (daily run) — DATA AVAILABLE
+**Credits:** claim +20, spent 10 (post + account analytics), 30 left. Outlier search skipped (balance <=25 rule).
+**Account 12-02..12-31:** 34,333 views, 26,455 reach, 210 saves, 66 shares, 3 comments; followers 57. 86 posts.
+**Reels aged >=24h (n=28): median 343 views.** Winners >=685 (8): twinkle LH 1,263; jazz trick 1,197; folk F 1,197; dreamy 1,189; saddest Em 1,161; rock D 1,123; canon F 885 (anime G 643 just under). Worst: pop loop G 123, anime G(12-24) 127, folk D 151, saddest Bm 177.
+**Length:** nearly all reels are 28-43 s now (<=30 s n=2), so no test possible; winners are 28-43 s, length effect not confirmed. Briefs stay 16-22 s as an experiment; judge after 5 Jan.
+**Slots (UTC):** A 10:07 median 561 (n=8), C 00:07 367 (n=10), B 17:07 184 (n=10). B = 33% of A (<60%), 11 days, but ranking flipped vs 12-10 and B carries the weakest families. **Schedule change: no** (lessons: hold until ranking holds 2 weeks or families matched; revisit 01-05).
+**Weekday:** Sat 1,197 (3), Sun 739 (4) vs Fri 291, Thu 274 (holiday confound).
+**Briefs 102-105:** Scarborough Fair + left hand, inversions, Alberti bass, Danny Boy 4 notes (experiment).
+**Trends:** 2 standard searches, titles only, nothing verifiable this week. **Blind:** comments, retention curves.
