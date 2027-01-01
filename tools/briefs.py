@@ -545,6 +545,47 @@ def au_clair_lh():
                       [("melody first", mel, '', 100), ("add the left hand", mel, lh, 100)], 4, tail=1.2))
 
 
+# ---- 2027-01-01 PRODUCER: briefs 106-109 (files 178-181) ----
+@song
+def susanna_lh():
+    mel = "C4:.5 D4:.5 E4:1 G4:1 G4:.5 A4:.5 G4:1 E4:1 C4:.5 D4:.5 E4:1 E4:1 D4:1 C4:1 D4:1"
+    lh = "C3:2 C3:2 C3:4 F2:2 G2:2"
+    return plain(make("Oh Susanna", "oh susanna\nwith a left hand", "c major \u00b7 stephen foster",
+                      [("melody first", mel, '', 84), ("add the left hand", mel, lh, 84)], 4, tail=1.2))
+
+
+@song
+def octave_pump():
+    ch = [("D4+F#4+A4", "D2+D3"), ("C4+E4+G4", "C2+C3"), ("B3+D4+G4", "G1+G2"), ("D4+F#4+A4", "D2+D3")]
+    plainc = " ".join(c + ":4" for c, _ in ch)
+    pump = " ".join(" ".join([c + ":1"] * 4) for c, _ in ch)
+    lh = " ".join(" ".join([b + ":.5"] * 8) for _, b in ch)
+    s = make("Octave Pump", "make plain chords\nhit like a rock band", "d \u00b7 c \u00b7 g \u00b7 d",
+             [("plain chords", plainc, '', 112), ("octave pump left hand", pump, lh, 112)], 4, tail=1.0, pedal=False)
+    s['pedal'] = []
+    return plain(s)
+
+
+@song
+def hcb_3notes():
+    three = "E4:1 D4:1 C4:2"
+    hcb = "E4:1 D4:1 C4:2 E4:1 D4:1 C4:2 C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5 E4:1 D4:1 C4:2"
+    lh = "C2+G2:4 C2+G2:4 C2+G2:2 G2+D3:2 C2+G2:4"
+    return plain(make("3 Notes", "3 notes.\nthe first song everyone learns", "c major \u00b7 hot cross buns",
+                      [("the first 3 notes", three + " " + three, '', 120), ("the whole song", hcb, '', 120), ("add c and g", hcb, lh, 120)], 4, tail=1.2))
+
+
+@song
+def three_moods():
+    bs = "C2:3 F2:3 G2:3 C2:3"
+    hp = ["C4+E4+G4", "F3+A3+C4", "G3+B3+D4", "C4+E4+G4"]
+    sd = ["C4+Eb4+G4", "F3+Ab3+C4", "G3+Bb3+D4", "C4+Eb4+G4"]
+    dr = ["C4+D4+G4", "F3+G3+C4", "G3+C4+D4", "C4+E4+G4"]
+    f = lambda L: " ".join(c + ":3" for c in L)
+    return plain(make("3 Moods", "same 4 chords.\n3 moods", "c \u00b7 f \u00b7 g \u00b7 c",
+                      [("happy", f(hp), bs, 104), ("sad", f(sd), bs, 104), ("dreamy", f(dr), bs, 104)], 3, tail=1.2))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -691,6 +732,17 @@ ENTRIES += [
      "#pianotutorial #learnpiano #classicalpiano #pianotechnique #pianotok"),
     (177, 'au_clair_lh', '177_tut_au-clair-de-la-lune-left-hand.mp4', "melody first, then a simple left hand. save this and try it tonight \U0001F3B9 ",
      "#pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano"),
+]
+
+ENTRIES += [
+    (178, 'susanna_lh', '178_tut_oh-susanna-left-hand.mp4', "melody first, then a simple left hand. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano"),
+    (179, 'octave_pump', '179_tut_octave-pump-rock-chords.mp4', "same chords, left hand octaves. save this and try it tonight \U0001F3B8 ",
+     "#pianochords #learnpiano #rockpiano #pianotutorial #pianotok"),
+    (180, 'hcb_3notes', '180_tut_hot-cross-buns-3-notes.mp4', "3 notes first, then the whole song. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #beginnerpiano"),
+    (181, 'three_moods', '181_tut_same-chords-3-moods.mp4', "happy, sad, dreamy: one loop. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianotheory #pianotok"),
 ]
 
 

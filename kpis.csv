@@ -141,3 +141,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2026-12-31,COACH-DAILY,13:25,1,4,0,"Publisher cron once-daily since 12-30 19:43 (00:07+10:07 missed, Watcher repaired 93); Watcher lesson line; Arminas pushed; 0 QA FAIL; 15 PASS"
 2026-12-31,PUBLISHER,17:10,1,6,1,publish_reel tool missing -> draft path; ~2min processing
 2027-01-01,ANALYST,05:23,4,8,0,"data run: claim+2 paid calls; analyst_stats.py worked first try; briefs 106-109; B<60% of A but held (confounded, cron once-daily)"
+2027-01-01,PRODUCER,06:10,4,6,0,"briefs 106-109 -> 178-181; render 29-41 s each; buffer 84"
