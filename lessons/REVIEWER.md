@@ -1,6 +1,7 @@
 # REVIEWER lessons (read at start, update at end of every run)
 Rules here override the task prompt wherever they conflict, except safety rules (no paid vidIQ calls in PUBLISHER, no copyrighted audio, one post per run, posted.csv is the truth).
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
+- 01-01 COACH: NY-hook reels (99,101,103,105, 'post by ~5 Jan'): on a run dated 2027-01-08 or later, write HOLD (not PASS) for any still unposted, note 'NY hook stale', so Publisher skips them; before that leave PASS.
 
 ## Standing improvements (the COACH promotes proven items here)
 - SWING (12-27): jazz/blues files (jazz-251, minor-jazz, 12-bar-blues, christmas-jazz) must be listed in tools/swing_done.txt (re-rendered with swing); if one is missing treat it as FAIL ('straight eighths, viewers noticed'). Listen via qa_measure only for defects; the swing itself is a code property.

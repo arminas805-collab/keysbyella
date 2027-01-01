@@ -1,6 +1,7 @@
 # PUBLISHER lessons (read at start, update at end of every run)
 Rules here override the task prompt wherever they conflict, except safety rules (no paid vidIQ calls in PUBLISHER, no copyrighted audio, one post per run, posted.csv is the truth).
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
+- 01-01 COACH: cron is once-daily ('7 17 * * *') so only 17:07 runs; Watcher repair-posts 1 extra/day. Still post exactly one per run; the 3 h gap rule uses posted.csv (repair posts count, check the last timestamp).
 
 FIRST ACTION OF EVERY RUN (before reading CSVs): ToolSearch 'select:mcp__vidIQ__vidiq_video_upload,mcp__vidIQ__vidiq_social_post_draft_create,mcp__vidIQ__vidiq_social_post_publish,mcp__vidIQ__vidiq_social_post_status'. Never search publish_reel (wasted ToolSearch 12-29 x2, 12-30 x2).
 
