@@ -22,6 +22,7 @@ Hypothesis: for recheck-only reels (already PASSed, no change since) a measure-o
 
 ## Run notes (dated, short)
 - 2026-12-31: 15 reels ~7 min, all PASS; 172 fix verified (label fits). NY-hook reels (93,99,101,103) go stale after ~5 Jan: check hook date words when reviewing. Try next run: add hook-date-expiry warning to qa_measure notes.
+- 2027-01-01: 15 reels ~5 min, all PASS; pipeline (qa_measure xargs -P4 + montage + append CRLF python) smooth. Try next run: auto-build batch list with the snippet (unreviewed + first 11 PASS non-xmas by number) into tools/ (did by hand again).
 - 2026-12-30: 15 reels ~6 min, 1 FAIL (172 subtitle overflow, only visible in montage frame 4). Mistake: my python rewrite dropped old qa rows (restored via git checkout): ALWAYS append-only to qa.csv. Try next run: check subtitle width automatically in qa_measure (text bbox vs 1080).
 - 2026-12-29: 15 reels ~7 min, all PASS. Added >30 s flag to notes (feedback). Try next run: add a length column to qa_measure output flags (dur>30) so it is automatic.
 - 2026-12-28: 15 reels ~6 min, all PASS; measure-only recheck of 12 due reels clean (experiment ok so far). Mistake: nearly HOLDed 90 without checking posted.csv; try next run: build the due list from tools/queue_count.py output, not by hand.
