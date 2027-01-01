@@ -18,5 +18,6 @@ Keep this file under 60 lines: merge and delete old items, keep only what still 
 Hypothesis: slot_check.py cuts a clean run from ~4 min to <=2 min (kpis: 12 runs, 4.7 min avg). Change: use it as the first and, when clean, only check besides list_triggers. Measure: minutes/run (target <=2.5), problems found before Arminas notices (keep 100%).
 
 ## Run notes (dated, short)
+- 2027-01-01 11:41: cron still once-daily, repair-posted 95; each Watcher run repairs max 1, so 19:41 will not repair unless slot missed; Arminas must restore cron.
 - 2026-12-27 11:41: clean ~3 min; 00:07/10:07 posted. 2 of 14 watcher runs missing from kpis last week: always append the row.
 - 2026-12-23: second Publisher miss in 2 days was repaired in ~13 min; since 12-24 no misses.

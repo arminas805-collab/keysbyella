@@ -143,3 +143,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2027-01-01,ANALYST,05:23,4,8,0,"data run: claim+2 paid calls; analyst_stats.py worked first try; briefs 106-109; B<60% of A but held (confounded, cron once-daily)"
 2027-01-01,PRODUCER,06:10,4,6,0,"briefs 106-109 -> 178-181; render 29-41 s each; buffer 84"
 2027-01-01,REVIEWER,08:50,15,5,0,"all PASS; measure+montage 4 images; qa.csv append-only binary CRLF worked"
+2027-01-01,WATCHER,11:41,1,11,1,Publisher cron still once-daily; repair post 95 via draft path (~7 min)
