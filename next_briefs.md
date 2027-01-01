@@ -803,3 +803,31 @@ Basis: real data (12-31, n=28 reels aged >=24h, median 343 views, winners >=685:
 - Hook: "the saddest tune everyone knows. 4 notes first"
 - Caption: "4 notes, then the whole phrase. save this and try it tonight 🎹"
 - Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #pianosongs
+
+## 2026-01-01 (daily run)
+Basis: real data (n=28 reels aged >=24h, median 390 views; winners >=779: twinkle LH 1,264; jazz trick 1,198; folk F 1,198; dreamy 1,190; saddest Em 1,161; rock D 1,125; canon F 885). Winners = plain loop in a clear key or famous tune + left hand. Length still unproven (<=30 s n=3, median 570 vs 383), keep 16-22 s as experiment. Evergreen, plain theme, NEW song or technique only (queue has no family above 5). Reviewer: verify melodies against the known tune.
+
+### Brief 106 (priority 1, winner structure "tune + left hand" = twinkle LH 1,264): Oh! Susanna with a left hand
+- Format: right-hand melody first (C D E G G A G E C D E E D C D, "i come from alabama"), then add left hand C / F / G roots (half notes); C major; 18-22 s
+- Hook: "oh susanna with a left hand"
+- Caption: "melody first, then a simple left hand. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano
+
+### Brief 107 (priority 1, family rock D = 1,125): octave pump left hand
+- Format: rock chords D C G D with plain block chords, then the same with left-hand octaves pumping eighth notes under right-hand chords; D major; 16-20 s
+- Hook: "make plain chords hit like a rock band"
+- Caption: "same chords, left hand octaves. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #rockpiano #pianotutorial #pianotok
+
+### Brief 108 (priority 2, 4-notes/3-notes-first structure = 1,261): Hot Cross Buns, 3 notes first
+- Format: show the first 3 notes (E D C), then the whole tune (E D C / E D C / C C C C D D D D E D C), then simple left hand C + G roots; C major; 16-20 s
+- Hook: "3 notes. the first song everyone learns"
+- Caption: "3 notes first, then the whole song. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #beginnerpiano
+
+### Brief 109 (priority 2, today's experiment): same chords, 3 moods
+- Hypothesis: a major/minor/sus "mood swap" on one loop (saddest + dreamy families both won) lifts watched % vs single-sound loops. Measure after 5 Jan vs median and vs 173 (sus movie sound).
+- Format: C F G C happy (major), then Cm Fm Gm Cm sad (minor), then Csus2 Fsus2 Gsus4 C dreamy; labelled in yellow lowercase happy / sad / dreamy; C; 18-22 s
+- Hook: "same 4 chords. 3 moods"
+- Caption: "happy, sad, dreamy: one loop. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok

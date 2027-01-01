@@ -605,3 +605,13 @@ Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-f
 **Weekday:** Sat 1,197 (3), Sun 739 (4) vs Fri 291, Thu 274 (holiday confound).
 **Briefs 102-105:** Scarborough Fair + left hand, inversions, Alberti bass, Danny Boy 4 notes (experiment).
 **Trends:** 2 standard searches, titles only, nothing verifiable this week. **Blind:** comments, retention curves.
+
+## 2027-01-01 (daily run) — DATA AVAILABLE
+**Credits:** claim +20, spent 10 (post + account analytics), 40 left. Outlier search skipped (balance <=25 rule at start was 50 but lessons keep 5 Jan reserve; comments planned 5 Jan).
+**Account 12-03..01-01:** 35,446 views, 27,129 reach, 221 saves, 71 shares, 3 comments; followers 59 (57 on 12-31), 88 posts.
+**Reels aged >=24h (n=28): median 390 views.** Winners >=779 (7): twinkle LH 1,264; jazz trick 1,198; folk F 1,198; dreamy 1,190; saddest Em 1,161; rock D 1,125; canon F 885. Worst: pop loop G 123, anime G (12-24) 127, folk D 151, saddest Bm 177. Newest: 3-chords A (12-31 17:12) in first day.
+**Length:** <=30 s median 570 (n=3) vs >30 s 383 (n=25): not testable. Skip rate 39-63% (median ~45); watched 15-30%.
+**Slots (UTC):** A 10:07 median 516 (n=9), C 00:07 404 (n=9), B 17:07 186 (n=10). B = 36% of A, so the literal move rule (10+ days, 4+ reels, <60%) is met, but **schedule change: no**: B carries the weakest families, the ranking flipped vs 12-10, and the Publisher cron is currently `7 17 * * *` (once daily since 12-30 19:43; 00:07 and 10:07 slots on 12-31 and 01-01 missed), so slot data after 12-30 is not a clean slot test. Arminas must restore `7 0,10,17 * * *`.
+**Weekday:** Sat 1,198 / Sun 1,125 (n=3 each) vs Thu 274, Fri 291 (holiday confound).
+**Briefs 106-109:** Oh! Susanna + left hand, rock octave pump, Hot Cross Buns 3 notes, same-chords-3-moods (experiment).
+**Trends:** 2 standard searches returned titles only (no verifiable Mosseri/format news). **Blind:** comments, retention curves (planned 5 Jan, renewal).
