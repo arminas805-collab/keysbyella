@@ -615,3 +615,13 @@ Briefs 90-91 (evergreen, plain theme): jazz 2-5-1 in 3 steps; wrong-chord-then-f
 **Weekday:** Sat 1,198 / Sun 1,125 (n=3 each) vs Thu 274, Fri 291 (holiday confound).
 **Briefs 106-109:** Oh! Susanna + left hand, rock octave pump, Hot Cross Buns 3 notes, same-chords-3-moods (experiment).
 **Trends:** 2 standard searches returned titles only (no verifiable Mosseri/format news). **Blind:** comments, retention curves (planned 5 Jan, renewal).
+
+## 2027-01-02 (daily run) — DATA AVAILABLE
+**Credits:** claim +20 (balance 60), spent 10 (post + account analytics), 50 left. Outlier search skipped (5 Jan reserve for comments).
+**Account 12-04..01-02:** 37,625 views, 28,483 reach, 233 saves, 79 shares, 3 comments; followers 59; 90 posts. Reach 12-31: 1,808 (NY hook).
+**Reels aged >=24h (n=28): median 390.** Winners >=779 (7): twinkle LH 1,264; NY hook 93 1,220 (21 s); jazz trick 1,202; folk F 1,198; dreamy 1,190; saddest Em 1,161; rock D 1,125 (canon F 885 also). Worst: pop G 123, anime G 127, folk D 151, saddest Bm 177.
+**Length:** <=30 s median 895 (n=4) vs >30 s 357 (n=24); the two best recent short reels (93 at 21 s, twinkle 28 s) are winners. Still n=4; the 17 queued <=22 s reels (167-181) sit behind long loops.
+**Slots (UTC):** A 517 (n=9), C 411 (n=9), B 217 (n=10). B = 42% of A (<60%), but B carries weak families and the Publisher cron is still `7 17 * * *`. **Schedule change: no.**
+**Weekday:** Sat 1,202 / Sun 1,125 vs Fri 291 (holiday confound).
+**Briefs 110-113:** Yankee Doodle + left hand, lofi chords 3 steps, descending bass line, "any major chord 4 then 3" (experiment). Note left for Publisher: prefer <=22 s reels next.
+**Trends:** searches skipped (titles only for 5 runs). **Blind:** comments, retention curves (5 Jan).

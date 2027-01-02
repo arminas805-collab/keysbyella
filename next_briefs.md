@@ -831,3 +831,34 @@ Basis: real data (n=28 reels aged >=24h, median 390 views; winners >=779: twinkl
 - Hook: "same 4 chords. 3 moods"
 - Caption: "happy, sad, dreamy: one loop. save this and try it tonight 🎹"
 - Hashtags: #pianochords #learnpiano #pianotutorial #pianotheory #pianotok
+
+## 2027-01-02 (daily run)
+Basis: real data (n=28 aged >=24h, median 390; winners >=779: twinkle LH 1,264; NY hook 93 1,220 (21 s, posted 12-31 11:44 slot A); jazz trick 1,202; folk F 1,198; dreamy 1,190; saddest Em 1,161; rock D 1,125; canon F 885). Length is supported again: <=30 s median 895 (n=4) vs 357 (n=24), 2 of the top 2 are 21-28 s. Evergreen, plain theme, NEW song or technique only, 16-22 s by ffprobe. Reviewer: verify melodies against the known tune.
+
+### Brief 110 (priority 1, winner structure "tune + left hand" = twinkle LH 1,264): Yankee Doodle with a left hand
+- Format: right-hand melody first (C C D E C E D G, "yankee doodle went to town"), then add left hand C / G roots (half notes); C major; 18-22 s
+- Hook: "yankee doodle with a left hand"
+- Caption: "melody first, then a simple left hand. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano
+
+### Brief 111 (priority 1, new technique, family jazz/dreamy = chord upgrade): lofi chords in 3 steps
+- Format: step 1 plain C Am F G triads, step 2 add the 7th (Cmaj7 Am7 Fmaj7 G7), step 3 add the 9th (Cmaj9 Am9 Fmaj9 G13-ish, keep voicings simple); labelled 1 2 3 in yellow lowercase; C major; 18-22 s
+- Hook: "plain chords to lofi in 3 steps"
+- Caption: "same 4 chords, one note added each step. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #lofipiano #pianotutorial #pianotok
+
+### Brief 112 (priority 2, new technique): descending bass line
+- Format: C, G/B, Am, Am/G, F with the left hand walking down C B A G F under held right-hand triads; right hand barely moves; C major; 18-22 s
+- Hook: "the left hand trick behind every ballad"
+- Caption: "bass walks down, chords stay put. save this and try it tonight 🎹"
+- Hashtags: #pianochords #learnpiano #pianotutorial #pianotechnique #pianotok
+
+### Brief 113 (priority 2, today's experiment): any major chord in 2 steps (4 then 3)
+- Hypothesis: a teach-once rule ("any major chord = root, 4 keys up, 3 keys up") gets more saves/shares per view than loop reels (saves+shares/view median ~0.8%). Measure after 5 Jan vs median and saves+shares/view.
+- Format: show C (C E G), count the steps on the keyboard 4 then 3, then apply to F, G, D one after another; labelled 4 and 3 in yellow lowercase; 16-20 s
+- Hook: "play any major chord. count 4 then 3"
+- Caption: "works on every key. save this and try it tonight 🎹"
+- Hashtags: #pianotutorial #learnpiano #pianotheory #beginnerpiano #pianotok
+
+### Note to PUBLISHER/Coach (data, 01-02)
+Queue order is by number, so the 17 short reels (<=22 s, 167-181) sit behind ~30 long loops; with the Publisher cron once daily they may not post for weeks. If the pick rule allows, prefer a <=22 s reel for the next slots to test length properly.
