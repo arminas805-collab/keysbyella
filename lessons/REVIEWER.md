@@ -22,6 +22,7 @@ Latest rows: 114 reels, 114 PASS, 0 FAIL/HOLD in qa.csv; graphics = 5 on 101/114
 Hypothesis: for recheck-only reels (already PASSed, no change since) a measure-only pass (no montage) catches the same defects and saves ~2 min/run. Change: montage only for reels without a PASS row or edited since; measure: minutes/reel (now 0.45) and any defect found later by Watcher/humans (target 0).
 
 ## Run notes (dated, short)
+- 2027-01-02: 15 reels ~9 min, 1 FAIL (107 decor visible only in montage top strip; old PASS row existed). Try next run: auto-flag decor in qa_measure (top-strip colour variance).
 - 2026-12-31: 15 reels ~7 min, all PASS; 172 fix verified (label fits). NY-hook reels (93,99,101,103) go stale after ~5 Jan: check hook date words when reviewing. Try next run: add hook-date-expiry warning to qa_measure notes.
 - 2027-01-01: 15 reels ~5 min, all PASS; pipeline (qa_measure xargs -P4 + montage + append CRLF python) smooth. Try next run: auto-build batch list with the snippet (unreviewed + first 11 PASS non-xmas by number) into tools/ (did by hand again).
 - 2026-12-30: 15 reels ~6 min, 1 FAIL (172 subtitle overflow, only visible in montage frame 4). Mistake: my python rewrite dropped old qa rows (restored via git checkout): ALWAYS append-only to qa.csv. Try next run: check subtitle width automatically in qa_measure (text bbox vs 1080).
