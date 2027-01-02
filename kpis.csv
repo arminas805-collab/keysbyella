@@ -152,3 +152,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2027-01-02,REVIEWER,08:50,15,9,0,"1 FAIL (107 xmas lights); measure+montage smooth; 4 new + 11 due"
 2027-01-02,WATCHER,11:41,1,17,1,Publisher cron still once-daily; repair post 97 via draft path (~6 min processing)
 2027-01-02,COACH-DAILY,13:25,2,4,0,"Publisher 00:07+10:07 missed again (cron once-daily, Arminas notified 12-31/01-01/01-02); Watcher repaired 97; Analyst/Producer/Reviewer/Watcher ran+logged; 1 QA FAIL (107 decor); Producer lesson: fix_fail 107 first; Publisher lesson: latest qa row wins"
+2027-01-02,PUBLISHER,17:10,1,6,0,draft path; 1 status check after sleep 100 completed; 0 wasted ToolSearch (first search missed draft tools, 2nd fixed)
