@@ -150,3 +150,4 @@ date,role,run_utc,items_done,minutes,defects_or_retries,notes
 2027-01-02,ANALYST,05:23,4,7,0,"data run: claim+2 paid calls; analyst_stats.py first try; briefs 110-113; no timing change; searches skipped"
 2027-01-02,PRODUCER,06:10,4,7,0,"briefs 110-113 -> 182-185; render 19-29 s each; label width fixed before render; buffer 86"
 2027-01-02,REVIEWER,08:50,15,9,0,"1 FAIL (107 xmas lights); measure+montage smooth; 4 new + 11 due"
+2027-01-02,WATCHER,11:41,1,17,1,Publisher cron still once-daily; repair post 97 via draft path (~6 min processing)
