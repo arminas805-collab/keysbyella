@@ -586,6 +586,46 @@ def three_moods():
                       [("happy", f(hp), bs, 104), ("sad", f(sd), bs, 104), ("dreamy", f(dr), bs, 104)], 3, tail=1.2))
 
 
+# ---- 2027-01-02 PRODUCER: briefs 110-113 (files 182-185) ----
+@song
+def yankee_lh():
+    mel = "C4:1 C4:1 D4:1 E4:1 C4:1 E4:1 D4:1 G3:2"
+    lh = "C3+G3:4 C3+G3:2 G2+D3:3"
+    return plain(make("Yankee Doodle", "yankee doodle\nwith a left hand", "c major \u00b7 american folk tune",
+                      [("melody first", mel, '', 108), ("add the left hand", mel, lh, 108), ("both hands again", mel, lh, 108)], 4, tail=1.2))
+
+
+@song
+def lofi_3steps():
+    bs = "C2:3 A1:3 F1:3 G1:3"
+    t1 = ["C4+E4+G4", "A3+C4+E4", "F3+A3+C4", "G3+B3+D4"]
+    t2 = ["C4+E4+G4+B4", "A3+C4+E4+G4", "F3+A3+C4+E4", "G3+B3+D4+F4"]
+    t3 = ["E4+G4+B4+D5", "C4+E4+G4+B4", "A3+C4+E4+G4", "B3+D4+F4+A4"]
+    f = lambda L: " ".join(c + ":3" for c in L)
+    return plain(make("Lofi Chords", "plain chords\nto lofi in 3 steps", "c \u00b7 am \u00b7 f \u00b7 g",
+                      [("1. plain triads", f(t1), bs, 108), ("2. add the 7th", f(t2), bs, 108), ("3. add the 9th", f(t3), bs, 108)], 3, tail=1.2))
+
+
+@song
+def desc_bass():
+    rh = "C4+E4+G4:2 B3+D4+G4:2 A3+C4+E4:2 A3+C4+E4:2 A3+C4+F4:2"
+    lh = "C3:2 B2:2 A2:2 G2:2 F2:2"
+    return plain(make("Walking Bass", "the left hand trick\nbehind every ballad", "c \u00b7 g/b \u00b7 am \u00b7 am/g \u00b7 f",
+                      [("1. bass walks down", '', lh, 96), ("2. chords stay put", rh, '', 96), ("3. together", rh, lh, 96)], 2, tail=1.2))
+
+
+@song
+def major_4_3():
+    def ch(a, b, c, root):
+        return (a + ":1 " + b + ":1 " + c + ":1 " + a + "+" + b + "+" + c + ":3", root + ":6")
+    secs = []
+    for lab, a, b, c, r in [("c: 4 keys, then 3", "C4", "E4", "G4", "C3"), ("f: 4 keys, then 3", "F4", "A4", "C5", "F2"),
+                            ("g: 4 keys, then 3", "G3", "B3", "D4", "G2"), ("d: 4 keys, then 3", "D4", "F#4", "A4", "D3")]:
+        m, l = ch(a, b, c, r)
+        secs.append((lab, m, l, 100))
+    return plain(make("Any Major Chord", "play any major chord\ncount 4 then 3", "root \u00b7 +4 \u00b7 +3", secs, 6, tail=1.2))
+
+
 # (queue number, lib name, file name, caption, hashtags)
 ENTRIES = [
     (139, 'elise_next', '139_tut_fur-elise-next-part.mp4', "3 steps past the part everyone knows. save this and try it tonight \U0001F3B9 ",
@@ -743,6 +783,17 @@ ENTRIES += [
      "#pianotutorial #learnpiano #easypiano #pianotok #beginnerpiano"),
     (181, 'three_moods', '181_tut_same-chords-3-moods.mp4', "happy, sad, dreamy: one loop. save this and try it tonight \U0001F3B9 ",
      "#pianochords #learnpiano #pianotutorial #pianotheory #pianotok"),
+]
+
+ENTRIES += [
+    (182, 'yankee_lh', '182_tut_yankee-doodle-left-hand.mp4', "same song, one hand then two. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #easypiano #pianotok #lefthandpiano"),
+    (183, 'lofi_3steps', '183_tut_lofi-chords-3-steps.mp4', "same 4 chords, one note added each step. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #lofipiano #pianotutorial #pianotok"),
+    (184, 'desc_bass', '184_tut_descending-bass-ballad-trick.mp4', "bass walks down, chords stay put. save this and try it tonight \U0001F3B9 ",
+     "#pianochords #learnpiano #pianotutorial #pianotechnique #pianotok"),
+    (185, 'major_4_3', '185_tut_any-major-chord-4-then-3.mp4', "works on every key. save this and try it tonight \U0001F3B9 ",
+     "#pianotutorial #learnpiano #pianotheory #beginnerpiano #pianotok"),
 ]
 
 
