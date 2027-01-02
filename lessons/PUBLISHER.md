@@ -3,6 +3,8 @@ Rules here override the task prompt wherever they conflict, except safety rules 
 Keep this file under 60 lines: merge and delete old items, keep only what still helps. Newest insight at the top.
 - 01-01 COACH: cron is once-daily ('7 17 * * *') so only 17:07 runs; Watcher repair-posts 1 extra/day. Still post exactly one per run; the 3 h gap rule uses posted.csv (repair posts count, check the last timestamp).
 
+- 01-02 COACH: 107 has an old PASS row plus a newer FAIL row: the LATEST qa row is the verdict, skip 107 (use tools/pick_next.py, it does). NY-hook reels 99,101,103,105 go first, HOLD from 01-08.
+
 FIRST ACTION OF EVERY RUN (before reading CSVs): ToolSearch 'select:mcp__vidIQ__vidiq_video_upload,mcp__vidIQ__vidiq_social_post_draft_create,mcp__vidIQ__vidiq_social_post_publish,mcp__vidIQ__vidiq_social_post_status'. Never search publish_reel (wasted ToolSearch 12-29 x2, 12-30 x2).
 
 TOP RULE (12-29, wasted ToolSearch 2 runs in a row): the task prompt still names vidiq_instagram_publish_reel. IGNORE that name. Call ToolSearch ONCE with the 4-tool select line below, nothing else first.
